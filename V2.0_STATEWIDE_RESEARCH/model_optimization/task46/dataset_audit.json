@@ -1,0 +1,21 @@
+{
+  "rows": 2983,
+  "columns": [
+    "system:index",
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "label",
+    "landcover_original",
+    "source_crs",
+    "source_file",
+    ".geo"
+  ],
+  "target_col": "label",
+  "class_counts": {
+    "1": 1706,
+    "0": 1277
+  },
+  "has_spatial_metadata": false
+}

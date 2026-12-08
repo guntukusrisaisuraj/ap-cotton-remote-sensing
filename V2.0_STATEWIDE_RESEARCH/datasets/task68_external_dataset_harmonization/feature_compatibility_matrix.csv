@@ -1,0 +1,4 @@
+feature,xinjiang,ap_s2_74,ap_fused_94,compatibility
+"B2, B3, B4, B8",Raw/Exported,Surface Reflectance (0-1),Surface Reflectance (0-1),REQUIRES_SCALING_VERIFICATION
+"Red-Edge & SWIR (B5-B7, B8A, B11, B12)",UNAVAILABLE,Available,Available,DO_NOT_FABRICATE
+"Sentinel-1 VV, VH",UNAVAILABLE,UNAVAILABLE,Available (20 bands),PATHWAY_C_ONLY

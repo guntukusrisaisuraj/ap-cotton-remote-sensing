@@ -1,0 +1,60 @@
+{
+  "zenodo_record_id": 7315090,
+  "download_inventory": [
+    {
+      "filename": "india_10k_fields.cpg",
+      "size_bytes": 5,
+      "sha256": "3AD3031F5503A4404AF825262EE8232CC04D4EA6683D42C5DD0A2F2A27AC9824",
+      "downloaded": true
+    },
+    {
+      "filename": "india_10k_fields.shp",
+      "size_bytes": 15376116,
+      "sha256": "2AA270FEF348F2BAA7D7DA4327E4C8597E17F566268A76852CFF7E877750FC79",
+      "downloaded": true
+    },
+    {
+      "filename": "india_10k_fields.dbf",
+      "size_bytes": 230396,
+      "sha256": "155C05C5CB39E30DE5F9BC2846716A230FF788E76D6660352504022DD8625D87",
+      "downloaded": true
+    },
+    {
+      "filename": "india_10k_fields.shx",
+      "size_bytes": 80204,
+      "sha256": "5C0173EBB2075AEE1D1F4344AA0C2BDD9F03B158E9E39A20A095788ABBC35401",
+      "downloaded": true
+    },
+    {
+      "filename": "india_10k_fields.prj",
+      "size_bytes": 335,
+      "sha256": "DE5C1395A1FFC517EE2112B217C89595D01A7944EB65374C06547D4771B29167",
+      "downloaded": true
+    },
+    {
+      "filename": "india_Airbus_SPOT_model.params",
+      "size_bytes": 256667091,
+      "sha256": null,
+      "downloaded": false,
+      "reason": "Skipped >100MB"
+    },
+    {
+      "filename": "india_10k_fields.fix",
+      "size_bytes": 120169,
+      "sha256": "0AC6A41AA1F99C38FD3FBFA4ABBC0773625FFC8D84F402B90EA93BCD70E33D45",
+      "downloaded": true
+    }
+  ],
+  "vector_files_found": [
+    "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\datasets\\external_pretraining\\india_10k_fields_zenodo_7315090\\india_10k_fields.shp"
+  ],
+  "total_polygons": 10013,
+  "valid_polygons": 10013,
+  "polygons_intersecting_andhra_pradesh": 549,
+  "area_stats_ha": {
+    "min_ha": 0.0002,
+    "median_ha": 0.2367,
+    "mean_ha": 0.4287,
+    "max_ha": 10.8631
+  }
+}

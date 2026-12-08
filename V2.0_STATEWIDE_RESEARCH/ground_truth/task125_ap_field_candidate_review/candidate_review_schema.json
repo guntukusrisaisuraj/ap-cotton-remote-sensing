@@ -1,0 +1,14 @@
+{
+  "allowed_crop_labels": [
+    "COTTON_PENDING_EVIDENCE",
+    "NON_COTTON_PENDING_EVIDENCE",
+    "UNKNOWN_UNVERIFIED",
+    "BOUNDARY_UNCERTAIN"
+  ],
+  "required_fields": [
+    "evidence_source",
+    "reviewer",
+    "review_date",
+    "confidence"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "task20_integrity": "PASS",
+  "polygons_inspected": 15,
+  "spatially_aligned": 15,
+  "manually_accepted": 0,
+  "mask_readiness_status": "BLOCKED_ZERO_ACCEPTED_REFERENCE_POLYGONS",
+  "qgis_project_created": true,
+  "protected_baseline_status": "PASS"
+}

@@ -1,0 +1,4 @@
+{
+  "recommended_login_free_route": "Microsoft Planetary Computer STAC (sentinel-2-l2a & sentinel-1-rtc/grd via planetary-computer SAS signing)",
+  "cdse_direct_download_without_login": false
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "splits": [
+    {
+      "split": "train",
+      "cotton": 1820,
+      "non_cotton_ag": 309,
+      "total": 2129,
+      "cotton_pct": 85.49
+    },
+    {
+      "split": "val",
+      "cotton": 4851,
+      "non_cotton_ag": 149,
+      "total": 5000,
+      "cotton_pct": 97.02
+    },
+    {
+      "split": "test",
+      "cotton": 8916,
+      "non_cotton_ag": 1084,
+      "total": 10000,
+      "cotton_pct": 89.16
+    }
+  ]
+}

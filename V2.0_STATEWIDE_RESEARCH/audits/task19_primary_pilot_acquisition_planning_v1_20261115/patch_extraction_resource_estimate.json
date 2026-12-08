@@ -1,0 +1,9 @@
+{
+  "grid_pixels": "1000 x 1000",
+  "patch_size": 256,
+  "overlap": 32,
+  "stride": 224,
+  "expected_patches": 25,
+  "full_cell_74band_float32_mb": 282.29,
+  "rtx_3050_compatible": true
+}

@@ -1,0 +1,6 @@
+{
+  "final_decision": "ONLY_NATIONAL_10M_ARCHIVE_AVAILABLE",
+  "verified_10m_archive_url": "https://www.nass.usda.gov/Research_and_Science/Cropland/Release/datasets/2024_10m_cdls.zip",
+  "expected_size_gb": 9.0,
+  "texas_only_10m_available": false
+}

@@ -1,0 +1,6 @@
+{
+  "decision": "PASS_TASK118_REPRODUCIBLE",
+  "approved_feature_tif": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\models\\task118_ap_native_feature_engineering\\ap_native_engineered_features.tif",
+  "num_bands": 45,
+  "valid_pixels": 995957
+}

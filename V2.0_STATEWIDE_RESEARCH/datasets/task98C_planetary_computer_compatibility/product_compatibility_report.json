@@ -1,0 +1,5 @@
+{
+  "s2_l2a_compatible": true,
+  "s1_rtc_vs_grd_identical": false,
+  "s1_note": "RTC (gamma0) requires documented radiometric distinction from GRD (sigma0)."
+}

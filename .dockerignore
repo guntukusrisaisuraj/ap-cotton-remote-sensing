@@ -1,0 +1,11 @@
+node_modules
+dist
+.env*.local
+*.log
+.git
+android/.gradle
+android/app/build
+android/build
+.venv
+__pycache__
+*.pyc

@@ -1,0 +1,17 @@
+{
+  "primary_pilot_grid_id": "AP_GRID_10K_R075_C073",
+  "crs": "EPSG:6933",
+  "bounds_epsg6933": [
+    8130000.0,
+    2340000.0,
+    8140000.0,
+    2350000.0
+  ],
+  "intersecting_s2_tiles": "AP_TILE_R0074_C0072,AP_TILE_R0074_C0073,AP_TILE_R0074_C0074,AP_TILE_R0075_C0072,AP_TILE_R0075_C0073,AP_TILE_R0075_C0074,AP_TILE_R0076_C0072,AP_TILE_R0076_C0073,AP_TILE_R0076_C0074",
+  "reference_polygon_count": 15,
+  "completely_contained_count": 15,
+  "expected_feature_stack": "74-band Sentinel-2 L2A (W1-W4, 10m)",
+  "patch_size_px": 256,
+  "patch_overlap_px": 32,
+  "status": "READY_FOR_CONTROLLED_DATA_ACQUISITION_AWAITING_APPROVAL"
+}

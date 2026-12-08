@@ -1,0 +1,41 @@
+{
+  "aoi_id": "AP_GRID_10K_R075_C073",
+  "sar_band_count": 20,
+  "fused_band_count": 94,
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "crs": "EPSG:6933",
+  "manifest": [
+    {
+      "aoi_id": "AP_GRID_10K_R075_C073",
+      "window": "W1_JUN_JUL",
+      "scene_count": 5,
+      "valid_pixel_percentage": 100.0,
+      "file": "AP_GRID_10K_R075_C073_S1_W1_JUN_JUL_VV_VH_EPSG6933_10m.tif"
+    },
+    {
+      "aoi_id": "AP_GRID_10K_R075_C073",
+      "window": "W2_AUG_SEP",
+      "scene_count": 5,
+      "valid_pixel_percentage": 100.0,
+      "file": "AP_GRID_10K_R075_C073_S1_W2_AUG_SEP_VV_VH_EPSG6933_10m.tif"
+    },
+    {
+      "aoi_id": "AP_GRID_10K_R075_C073",
+      "window": "W3_OCT_NOV",
+      "scene_count": 4,
+      "valid_pixel_percentage": 100.0,
+      "file": "AP_GRID_10K_R075_C073_S1_W3_OCT_NOV_VV_VH_EPSG6933_10m.tif"
+    },
+    {
+      "aoi_id": "AP_GRID_10K_R075_C073",
+      "window": "W4_DEC_JAN",
+      "scene_count": 5,
+      "valid_pixel_percentage": 100.0,
+      "file": "AP_GRID_10K_R075_C073_S1_W4_DEC_JAN_VV_VH_EPSG6933_10m.tif"
+    }
+  ],
+  "protected_baseline_status": "PASS"
+}

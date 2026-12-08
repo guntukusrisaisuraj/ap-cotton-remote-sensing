@@ -1,0 +1,5 @@
+{
+  "has_spatial_metadata": false,
+  "split_method": "Stratified 80/20 holdout (random_state=42); spatial blocking not possible due to missing coordinate/field_id columns in Xinjiang CSV.",
+  "ap_transferability": "NOT_VALIDATED_ON_AP (0 verified AP cotton/non-cotton labels)"
+}

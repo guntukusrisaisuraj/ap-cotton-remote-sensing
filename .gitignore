@@ -1,0 +1,87 @@
+# Auto-generated .gitignore for AP Cotton V2.0 project
+# -------------------------------------------------
+# Virtual environments (any depth)
+**/.venv*/
+# Environment files
+.env
+.env.*
+!.env.example
+# Deployment folder – keep manifest
+deployment/
+!deployment/protected_hashes_baseline.tsv
+# SQLite databases (any depth)
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.db-journal
+# Raster and satellite imagery files
+**/*.tif
+**/*.tiff
+**/*.jp2
+**/*.img
+# Log files
+*.log
+logs/
+# Backup ignore files
+*.gitignore.backup_*
+*.gitattributes.backup_*
+# Exclude this .gitignore and .gitattributes from being ignored themselves
+!.gitignore
+!.gitattributes
+
+# === AP Cotton Safe GitHub Exclusions (Research Data, Secrets, Caches, Active Acquisition) ===
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*secret*
+*credential*
+
+# Virtual environments & caches
+.venv/
+.venv_gis/
+V2.0_STATEWIDE_RESEARCH/.venv_gis/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+web_app/dist/
+web_app/android/
+
+# Satellite imagery, large geospatial rasters, archives & local databases
+*.tif
+*.tiff
+*.geotiff
+*.jp2
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Model weights, checkpoints, logs & active acquisition mutable outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+*.log
+*.tmp
+*.part
+V2.0_STATEWIDE_RESEARCH/data/
+V2.0_STATEWIDE_RESEARCH/results/
+outputs/

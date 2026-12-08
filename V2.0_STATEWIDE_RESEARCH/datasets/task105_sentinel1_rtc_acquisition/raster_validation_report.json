@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "assets": 16,
+  "downloaded_bytes": 79829049,
+  "stack_bytes": 40107047,
+  "stack_shape": [
+    8,
+    1066,
+    1075
+  ]
+}

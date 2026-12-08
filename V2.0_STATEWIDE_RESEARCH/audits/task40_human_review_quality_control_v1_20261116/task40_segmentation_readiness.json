@@ -1,0 +1,10 @@
+{
+  "grid_id": "AP_GRID_10K_R075_C073",
+  "accepted_count": 0,
+  "rejected_count": 0,
+  "uncertain_count": 0,
+  "needs_high_res_count": 0,
+  "unreviewed_count": 15,
+  "verified_reference_area_ha": 0.0,
+  "segmentation_readiness_decision": "BLOCKED_ZERO_ACCEPTED_REFERENCE_POLYGONS"
+}

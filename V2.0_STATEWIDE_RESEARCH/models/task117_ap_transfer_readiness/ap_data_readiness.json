@@ -1,0 +1,10 @@
+{
+  "decision": "PARTIAL_AP_GROUND_TRUTH_REQUIRED",
+  "ap_94band_stack_exists": true,
+  "ap_94band_shape": [
+    1000,
+    1000
+  ],
+  "ap_crs": "EPSG:6933",
+  "verified_ap_training_labels_ready": false
+}

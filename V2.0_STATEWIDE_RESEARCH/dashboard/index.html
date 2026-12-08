@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AP Cotton Detection & Monitoring System V2.0</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Leaflet CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    #map { height: calc(100vh - 80px); width: 100%; }
+    .legend-box { background: rgba(255, 255, 255, 0.95); padding: 10px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.3); }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-100 flex flex-col h-screen font-sans">
+
+  <!-- Header -->
+  <header class="bg-gray-800 border-b border-gray-700 px-6 py-3 flex items-center justify-between shadow-md">
+    <div class="flex items-center space-x-3">
+      <div class="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center font-bold text-gray-900 text-lg">🌾</div>
+      <div>
+        <h1 class="text-lg font-bold tracking-tight text-white">AP Cotton Detection & Monitoring System <span class="text-emerald-400 text-xs px-2 py-0.5 rounded bg-emerald-950 border border-emerald-800 ml-2">V2.0 STATEWIDE</span></h1>
+        <p class="text-xs text-gray-400">Scientific Geospatial Architecture & Satellite Crop Intelligence</p>
+      </div>
+    </div>
+    <div class="flex items-center space-x-6 text-sm">
+      <div><span class="text-gray-400">Total Statewide Grid:</span> <span class="font-semibold text-emerald-400">1,872 Tiles</span></div>
+      <div><span class="text-gray-400">Covered State Area:</span> <span class="font-semibold text-white">15,971,619 ha</span></div>
+      <div><span class="text-gray-400">API Status:</span> <span id="api-status-badge" class="px-2 py-0.5 rounded text-xs bg-amber-900 text-amber-200 border border-amber-700">Connecting...</span></div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="flex flex-1 overflow-hidden">
+    <!-- Sidebar Controls -->
+    <aside class="w-96 bg-gray-800 border-r border-gray-700 p-4 flex flex-col space-y-4 overflow-y-auto">
+      <div>
+        <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">District Filter</label>
+        <select id="district-select" class="w-full bg-gray-900 border border-gray-700 rounded px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-emerald-500">
+          <option value="ALL">All Districts (Statewide)</option>
+          <option value="Kurnool">Kurnool (Pilot)</option>
+          <option value="Guntur">Guntur (Pilot)</option>
+          <option value="Anantapur">Anantapur (Pilot)</option>
+          <option value="Prakasam">Prakasam (Pilot)</option>
+          <option value="Chittoor">Chittoor (Pilot)</option>
+          <option value="East Godavari">East Godavari</option>
+          <option value="West Godavari">West Godavari</option>
+          <option value="Krishna">Krishna</option>
+          <option value="Kadapa(YSR)">Kadapa (YSR)</option>
+          <option value="Sri Potti Sriramulu Nellore">SPSR Nellore</option>
+          <option value="Visakhapatnam">Visakhapatnam</option>
+          <option value="Vizianagaram">Vizianagaram</option>
+          <option value="Srikakulam">Srikakulam</option>
+        </select>
+      </div>
+
+      <!-- Tile Info Card -->
+      <div class="bg-gray-900 border border-gray-700 rounded-lg p-4 space-y-2">
+        <h3 class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Selected Tile Inspector</h3>
+        <div id="tile-info" class="text-sm space-y-1 text-gray-300">
+          <p class="text-gray-500 italic">Click any tile boundary on the map to inspect specifications.</p>
+        </div>
+      </div>
+
+      <!-- Geometry Accounting Summary -->
+      <div class="bg-gray-900 border border-gray-700 rounded-lg p-4 space-y-2">
+        <h3 class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Equal-Area Accounting (EPSG:6933)</h3>
+        <div class="text-xs space-y-1">
+          <div class="flex justify-between"><span class="text-gray-400">State Total Polygon:</span> <span class="font-mono text-white">16,315,384 ha</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">Sum of 14 Districts:</span> <span class="font-mono text-white">16,038,553 ha</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">District Overlap:</span> <span class="font-mono text-emerald-400">0.00 ha (0.00%)</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">Yanam UT Enclave:</span> <span class="font-mono text-amber-400">5,854 ha (Excluded)</span></div>
+          <div class="flex justify-between"><span class="text-gray-400">Coastal Discrepancy:</span> <span class="font-mono text-gray-300">35 Tiles</span></div>
+        </div>
+      </div>
+
+      <!-- Layers & Overlays -->
+      <div class="bg-gray-900 border border-gray-700 rounded-lg p-4 space-y-2">
+        <h3 class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Display Layers</h3>
+        <label class="flex items-center space-x-2 text-xs text-gray-300">
+          <input type="checkbox" id="layer-grid" checked class="rounded text-emerald-500 focus:ring-0">
+          <span>Statewide 10km Equal-Area Tiles</span>
+        </label>
+        <label class="flex items-center space-x-2 text-xs text-gray-300">
+          <input type="checkbox" id="layer-fields" checked class="rounded text-emerald-500 focus:ring-0">
+          <span>Extracted Cotton Field Polygons</span>
+        </label>
+      </div>
+
+      <!-- Footer / Provenance -->
+      <div class="mt-auto text-xs text-gray-500 space-y-1 border-t border-gray-700 pt-3">
+        <p>Canonical Manifest: <span class="font-mono text-gray-400">47bce5904b...</span></p>
+        <p>V1 Baseline: <span class="text-emerald-400 font-semibold">113/113 Verified</span></p>
+      </div>
+    </aside>
+
+    <!-- Map View -->
+    <main class="flex-1 relative">
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <script>
+    // Initialize Leaflet Map centered over Andhra Pradesh
+    const map = L.map('map').setView([15.9129, 79.7400], 7);
+
+    // OpenStreetMap Dark Base Layer
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; <a href="https://carto.com/">CARTO</a> &copy; OpenStreetMap contributors',
+      maxZoom: 18,
+    }).addTo(map);
+
+    // Check API Health
+    fetch('http://127.0.0.1:8000/api/v2/health')
+      .then(res => res.json())
+      .then(data => {
+        const badge = document.getElementById('api-status-badge');
+        badge.textContent = 'ONLINE (v2.0.0)';
+        badge.className = 'px-2 py-0.5 rounded text-xs bg-emerald-950 text-emerald-300 border border-emerald-800';
+      })
+      .catch(() => {
+        const badge = document.getElementById('api-status-badge');
+        badge.textContent = 'STANDALONE MODE';
+        badge.className = 'px-2 py-0.5 rounded text-xs bg-gray-800 text-gray-400 border border-gray-600';
+      });
+
+    // Populate Tile Info Card on selection
+    function showTileInfo(tile) {
+      const container = document.getElementById('tile-info');
+      container.innerHTML = `
+        <div class="font-mono text-emerald-400 font-bold">${tile.tile_id}</div>
+        <div><span class="text-gray-400">District:</span> ${tile.dominant_district_name} (${tile.dominant_district_pct}%)</div>
+        <div><span class="text-gray-400">Status:</span> ${tile.state_boundary_status}</div>
+        <div><span class="text-gray-400">10m / 20m Res:</span> <span class="font-mono text-xs text-white">${tile.dim_10m} / ${tile.dim_20m}</span></div>
+        <div><span class="text-gray-400">Equal-Area:</span> ${tile.authoritative_area_epsg6933_ha} ha</div>
+        <div><span class="text-gray-400">Cotton Monitoring:</span> <span class="text-amber-400 font-semibold">${tile.cotton_monitoring_status}</span></div>
+      `;
+    }
+  </script>
+</body>
+</html>

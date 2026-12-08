@@ -1,0 +1,10 @@
+crop_class,code,key_visual_indicators
+Cotton,COTTON,"Bolls/squares, lobed leaves, woody stem"
+Paddy,PADDY,"Bunded flooded/moist field, tillers, panicles"
+Maize,MAIZE,"Tall stalk, broad leaves, tassel/cob"
+Chilli,CHILLI,"Bushy rows, white flowers, red/green pods"
+Groundnut,GROUNDNUT,"Low spreading canopy, yellow flowers"
+Redgram,REDGRAM,"Tall woody shrub, trifoliate leaves, pods"
+Other crop,OTHER_CROP,Specify crop name in notes
+Fallow,FALLOW,"Bare soil or dry stubble, no active crop"
+Unknown,UNKNOWN,Insufficient evidence; exclude from training

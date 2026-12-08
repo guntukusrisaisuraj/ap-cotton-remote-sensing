@@ -1,0 +1,5 @@
+{
+  "train_patches": 570,
+  "val_patches": 271,
+  "overlap": 0
+}

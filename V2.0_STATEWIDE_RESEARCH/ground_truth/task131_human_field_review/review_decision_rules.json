@@ -1,0 +1,16 @@
+{
+  "boundary_decisions": [
+    "NOT_REVIEWED",
+    "BOUNDARY_ACCEPTED",
+    "BOUNDARY_NEEDS_CORRECTION",
+    "BOUNDARY_UNCERTAIN"
+  ],
+  "crop_identity_decisions": [
+    "UNKNOWN_UNVERIFIED",
+    "COTTON_PENDING_EVIDENCE",
+    "NON_COTTON_PENDING_EVIDENCE"
+  ],
+  "prohibit_ai_auto_promotion": true,
+  "prohibit_cluster_or_ndvi_crop_labeling": true,
+  "training_eligible_default": false
+}

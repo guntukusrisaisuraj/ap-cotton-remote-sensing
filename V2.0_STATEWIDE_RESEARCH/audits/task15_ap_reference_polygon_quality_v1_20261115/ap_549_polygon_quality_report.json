@@ -1,0 +1,16 @@
+{
+  "total_ap_polygons": 549,
+  "valid_geometries": 549,
+  "empty_geometries": 0,
+  "duplicate_geometries": 0,
+  "area_ha_min": 0.0152,
+  "area_ha_median": 0.192,
+  "area_ha_mean": 0.4005,
+  "area_ha_max": 5.2158,
+  "very_small_lt_0_04ha_count": 15,
+  "large_gt_20ha_count": 0,
+  "intersecting_10km_grid_cells": 109,
+  "kadapa_t43phs_overlap_count": 0,
+  "nellore_t44pku_overlap_count": 0,
+  "temporal_compatibility": "POTENTIALLY_COMPATIBLE_REQUIRES_MANUAL_QGIS_CHECK (SPOT pre-2022 vs 2024-2025 S2)"
+}

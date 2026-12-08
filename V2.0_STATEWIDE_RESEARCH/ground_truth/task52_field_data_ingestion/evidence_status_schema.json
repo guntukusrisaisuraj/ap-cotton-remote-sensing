@@ -1,0 +1,13 @@
+{
+  "allowed_statuses": [
+    "RECEIVED",
+    "PENDING_REVIEW",
+    "VERIFIED_BOUNDARY",
+    "VERIFIED_COTTON",
+    "VERIFIED_NON_COTTON",
+    "REJECTED",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "auto_promotion_allowed": false,
+  "requires_human_approval_for_verified": true
+}

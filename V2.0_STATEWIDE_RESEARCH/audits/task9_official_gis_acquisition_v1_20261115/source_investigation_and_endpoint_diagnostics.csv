@@ -1,0 +1,6 @@
+source_id,organization,portal_or_endpoint_url,formats_checked,live_test_status,reflects_28_districts_dec2025,downloadable_vector_available,blocker_reason
+GIS_SRC_01,"Andhra Pradesh Space Applications Centre (APSAC) / APSSDI","https://apsac.ap.gov.in/geoserver/gatishakti1/wfs",WFS / WMS,HTTP 404 Not Found,UNCONFIRMED,False,"GeoServer workspace endpoint returns HTTP 404"
+GIS_SRC_02,"APSAC / APSSDI Administrative Services","https://apsac.ap.gov.in/geoserver/Andhra-DistrictBnd/wfs (and MandalBnd, VillageBnd)",WFS / WMS,HTTP 404 Not Found,UNCONFIRMED,False,"All 6 WMS/WFS endpoints return HTTP 404"
+GIS_SRC_03,"Andhra Pradesh State Disaster Management Authority (APSDMA)","https://apsdma.ap.gov.in/",GPKG / SHP / Internal GIS,AUTH_REQUIRED,UNCONFIRMED,False,"Bulk vector download requires departmental request"
+GIS_SRC_04,"AP State GIS Portal (NIC / BharatMaps)","https://stategisportal.nic.in/",Web GIS / SHP,AUTH_REQUIRED,UNCONFIRMED,False,"Interactive portal; bulk vector export requires authorized login"
+GIS_SRC_05,"Survey of India (SoI) Online Maps Portal","https://onlinemaps.surveyofindia.gov.in/",SHP,REGISTRATION_REQUIRED,UNCONFIRMED,False,"Requires user registration; may lag 31-Dec-2025 state bifurcation"

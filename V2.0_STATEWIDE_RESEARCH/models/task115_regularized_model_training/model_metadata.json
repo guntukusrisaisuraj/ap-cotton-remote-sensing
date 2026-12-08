@@ -1,0 +1,43 @@
+{
+  "best_model": "ET_n500_d20_l10",
+  "features": [
+    "W1_NDVI",
+    "W1_EVI",
+    "W1_NDMI",
+    "W1_NDWI",
+    "W1_SAVI",
+    "W1_BSI",
+    "W1_VV_VH_ratio",
+    "W2_NDVI",
+    "W2_EVI",
+    "W2_NDMI",
+    "W2_NDWI",
+    "W2_SAVI",
+    "W2_BSI",
+    "W2_VV_VH_ratio",
+    "W3_NDVI",
+    "W3_EVI",
+    "W3_NDMI",
+    "W3_NDWI",
+    "W3_SAVI",
+    "W3_BSI",
+    "W3_VV_VH_ratio",
+    "W4_NDVI",
+    "W4_EVI",
+    "W4_NDMI",
+    "W4_NDWI",
+    "W4_SAVI",
+    "W4_BSI",
+    "W4_VV_VH_ratio",
+    "NDVI_temporal_std",
+    "VV_temporal_std",
+    "VH_temporal_std"
+  ],
+  "classes": [
+    0,
+    1
+  ],
+  "frozen_threshold": 0.3,
+  "seed": 42,
+  "dataset": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\datasets\\task114_expanded_lubbock_pipeline"
+}

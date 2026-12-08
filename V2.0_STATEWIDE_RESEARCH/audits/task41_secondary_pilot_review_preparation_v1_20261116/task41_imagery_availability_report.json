@@ -1,0 +1,7 @@
+{
+  "grid_id": "AP_GRID_10K_R041_C038",
+  "sentinel2_w1_w4_local": "MISSING_LOCAL_NOT_YET_ACQUIRED",
+  "sentinel1_w1_w4_local": "MISSING_LOCAL_NOT_YET_ACQUIRED",
+  "fused_stack_local": "MISSING_LOCAL_NOT_YET_ACQUIRED",
+  "planetscope_local": "MISSING_LOCAL_PENDING_APPROVAL"
+}

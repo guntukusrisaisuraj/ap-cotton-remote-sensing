@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-11-15T13:58:10.553491+00:00",
+  "endpoint": "https://apsac.ap.gov.in/geoserver/gatishakti1/wfs",
+  "dns_resolution": {
+    "status": "SUCCESS",
+    "ips": [
+      "117.252.80.39"
+    ]
+  },
+  "tls_handshake": {
+    "status": "SUCCESS",
+    "tls_version": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  "wfs_get_capabilities": {
+    "1.0.0": {
+      "http_status": 404,
+      "error": "HTTP Error 404: ",
+      "auth_required": false
+    },
+    "1.1.0": {
+      "http_status": 404,
+      "error": "HTTP Error 404: ",
+      "auth_required": false
+    },
+    "2.0.0": {
+      "http_status": 404,
+      "error": "HTTP Error 404: ",
+      "auth_required": false
+    }
+  }
+}

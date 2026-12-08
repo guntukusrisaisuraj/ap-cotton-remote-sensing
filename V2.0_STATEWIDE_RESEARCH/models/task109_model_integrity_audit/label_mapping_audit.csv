@@ -1,0 +1,4 @@
+cdl_code,description,binary_label,category,valid_ag
+2,Cotton,1,Cotton (Target),True
+"1, 3..60",Other USDA CDL Agricultural Crops (excluding code 2),0,Non-Cotton Agricultural Crop,True
+"0, >60","Non-agricultural, developed, water, barren, forest, NoData",255,Excluded,False

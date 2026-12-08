@@ -1,0 +1,23 @@
+{
+  "source_stack": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\controlled_acquisitions\\task36_primary_sentinel1_R075_C073_20261116\\AP_GRID_10K_R075_C073_S1_S2_94band_fused_stack_EPSG6933_10m.tif",
+  "crs": "EPSG:6933",
+  "resolution_m": 10,
+  "base_bands": 94,
+  "proposed_engineered_features": [
+    "Kharif_Early_NDVI",
+    "Kharif_Peak_NDVI",
+    "Kharif_Late_NDVI",
+    "Kharif_Peak_EVI",
+    "Kharif_Peak_NDMI",
+    "Kharif_Peak_NDWI",
+    "Kharif_Peak_SAVI",
+    "Kharif_Peak_BSI",
+    "Kharif_VV_mean",
+    "Kharif_VH_mean",
+    "Kharif_VV_VH_ratio",
+    "NDVI_temporal_std",
+    "VV_temporal_std",
+    "VH_temporal_std"
+  ],
+  "nodata_convention": "NaN for Float32 engineered bands; 255 for UInt8 masks"
+}

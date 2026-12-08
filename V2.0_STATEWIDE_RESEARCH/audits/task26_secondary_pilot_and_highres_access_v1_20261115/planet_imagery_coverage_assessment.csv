@@ -1,0 +1,2 @@
+grid_cell_id,requested_period,spatial_resolution_m,availability_status,verified_scene_count,notes
+AP_GRID_10K_R041_C038,2024-06-01 to 2025-01-31,3.0,PENDING_PLANET_API_ACCESS,UNKNOWN_WITHOUT_API_KEY,"PlanetScope 3m provides global routine coverage, but exact cloud-free scene dates require E&R account approval."

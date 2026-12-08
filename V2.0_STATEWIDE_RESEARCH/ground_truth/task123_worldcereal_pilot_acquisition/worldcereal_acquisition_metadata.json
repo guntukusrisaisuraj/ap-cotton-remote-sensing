@@ -1,0 +1,6 @@
+{
+  "collection": "ESA/WorldCereal/2021/MODELS/v100",
+  "product": "temporarycrops",
+  "native_file_bytes": 28458,
+  "temporal_mismatch_note": "2021 WorldCereal vs 2024-25 AP imagery; auxiliary cropland mask only."
+}

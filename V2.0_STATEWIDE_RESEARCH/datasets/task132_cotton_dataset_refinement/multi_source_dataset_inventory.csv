@@ -1,0 +1,8 @@
+dataset,region,year,sensor,resolution,labels,training_suitability
+AP_GRID_10K_R075_C073 (94/45-band),Andhra Pradesh (Srikakulam/Coastal),2024-25,S2 L2A + S1 GRD sigma0,10m,None (0 verified),FEATURE_STACK_READY_LABELS_REQUIRED
+"Task 125 Field Candidates (2,144)",AP_GRID_10K_R075_C073,2024-25,Derived from PCA/S1/S2,10m polygons,UNKNOWN_UNVERIFIED,HUMAN_REVIEW_ONLY
+Lubbock 20x20km Pilot + USDA CDL,"Lubbock, Texas, USA",2024,S2 L2A + S1 RTC gamma0,10m,USDA CDL 2024 (Cotton=2),EXTERNAL_BENCHMARK_ONLY
+Xinjiang Clean External Dataset,"Xinjiang, China",Historical,External multi-temporal,10m,External cotton/non-cotton,EXTERNAL_PRETRAINING_ONLY
+AgriFieldNet India,"UP, Rajasthan, Odisha, Bihar",2021-22,Sentinel-2,10m,13 crops (NO cotton),EXTERNAL_NONCOTTON_METHODOLOGY_ONLY
+SICKLE Dataset,"Cauvery Delta, Tamil Nadu",2018-21,S2 + S1 + L8,10m/30m,"21 crops (paddy focus, NO cotton)",EXTERNAL_PHENOLOGY_BENCHMARK_ONLY
+ESA WorldCereal 2021,Global / AP Pilot R075_C073,2021,S1 + S2 + L8,10m,Temporary crops (NO cotton),AUXILIARY_CROPLAND_MASK_ONLY

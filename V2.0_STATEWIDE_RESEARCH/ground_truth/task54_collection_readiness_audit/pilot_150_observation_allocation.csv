@@ -1,0 +1,10 @@
+class_id,crop_category,training_eligible,planned_target_obs,status
+0,Unknown / Unverified,False,0,PLANNED
+1,Cotton,True,60,PLANNED
+2,Paddy,True,20,PLANNED
+3,Maize,True,15,PLANNED
+4,Chilli,True,15,PLANNED
+5,Groundnut,True,10,PLANNED
+6,Redgram,True,10,PLANNED
+7,Other crop,True,10,PLANNED
+8,Fallow,True,10,PLANNED

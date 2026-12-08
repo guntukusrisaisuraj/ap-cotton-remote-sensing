@@ -1,0 +1,2 @@
+raster,crs,width,height,bands,valid_pixels,valid_pct,timestamps
+AP_GRID_10K_R075_C073_S1_S2_94band_fused_stack_EPSG6933_10m.tif,EPSG:6933,1000,1000,94,995957,99.6,INDIVIDUAL_SOURCE_SCENE_TIMESTAMPS_UNAVAILABLE

@@ -1,0 +1,20 @@
+{
+  "KADAPA_T43PHS": {
+    "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\KADAPA_PILOT_T43PHS\\KADAPA_PILOT_T43PHS_multitemporal_10m_stack.tif",
+    "crs": "EPSG:32643",
+    "width": 128,
+    "height": 128,
+    "band_count": 74,
+    "nodata": -9999.0,
+    "dtype": "float32"
+  },
+  "NELLORE_T44PKU": {
+    "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\NELLORE_PILOT_T44PLA\\NELLORE_PILOT_T44PLA_multitemporal_10m_stack.tif",
+    "crs": "EPSG:32644",
+    "width": 128,
+    "height": 128,
+    "band_count": 74,
+    "nodata": -9999.0,
+    "dtype": "float32"
+  }
+}

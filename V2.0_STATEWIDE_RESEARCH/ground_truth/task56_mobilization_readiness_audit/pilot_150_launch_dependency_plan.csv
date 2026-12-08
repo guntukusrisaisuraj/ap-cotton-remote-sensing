@@ -1,0 +1,9 @@
+phase,activity,status,actual_observations
+1,Institutional approval,PROPOSED,0
+2,Supervisor & survey-team assignment,PROPOSED,0
+3,Landholder permissions,PROPOSED,0
+4,Survey location confirmation,PROPOSED,0
+5,Equipment preparation,PROPOSED,0
+6,Field reconnaissance,PROPOSED,0
+7,Actual survey collection (150 PLANNED),PROPOSED,0
+8,Data ingestion & evidence review,PROPOSED,0

@@ -1,0 +1,7 @@
+{
+  "final_decision": "BLOCKED_AUTHENTICATION",
+  "asset_id": "USDA/NASS/CDL/2024",
+  "target_crs": "EPSG:5070",
+  "target_scale_m": 10,
+  "aoi_wgs84": [-101.90, 33.50, -101.79, 33.59]
+}

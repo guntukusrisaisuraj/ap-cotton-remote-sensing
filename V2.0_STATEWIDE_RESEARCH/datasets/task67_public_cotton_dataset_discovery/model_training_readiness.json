@@ -1,0 +1,9 @@
+{
+  "verified_ap_cotton_labels": 0,
+  "verified_ap_non_cotton_labels": 0,
+  "cotton_external_pretraining": "READY_WITH_USDA_CDL_OR_XINJIANG",
+  "general_multicrop_pretraining": "READY_WITH_AGRIFIELDNET",
+  "field_boundary_pretraining": "READY_WITH_ZENODO_10K",
+  "ap_supervised_cotton_classification": "BLOCKED_ZERO_AP_LABELS",
+  "ap_model_validation": "BLOCKED_ZERO_AP_LABELS"
+}

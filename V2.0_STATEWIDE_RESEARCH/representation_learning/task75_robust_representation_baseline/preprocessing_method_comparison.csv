@@ -1,0 +1,5 @@
+preprocessing,pca16_train_mse,pca16_val_mse
+StandardScaler,0.0197,3140.2278
+RobustScaler,0.1241,2548.136
+PercentileClip_1_99_Std,0.024,0.0592
+QuantileTransformer,0.0483,0.1361

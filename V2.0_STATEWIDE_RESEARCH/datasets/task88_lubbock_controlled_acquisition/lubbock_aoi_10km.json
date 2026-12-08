@@ -1,0 +1,14 @@
+{
+  "aoi_name": "Lubbock_County_TX_10km_Pilot",
+  "bbox_wgs84": [
+    -101.9,
+    33.5,
+    -101.79,
+    33.59
+  ],
+  "year": 2024,
+  "cdl_collection": "USDA/NASS/CDL/2024",
+  "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "s1_collection": "COPERNICUS/S1_GRD",
+  "expected_gee_tasks": 3
+}

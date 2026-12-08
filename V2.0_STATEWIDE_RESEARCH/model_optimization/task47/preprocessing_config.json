@@ -1,0 +1,16 @@
+{
+  "imputer": "SimpleImputer(strategy='median')",
+  "scaler": "None (tree-based ExtraTreesClassifier)",
+  "epsilon": 1e-06,
+  "formulas": {
+    "NDVI": "(B8 - B4) / (B8 + B4 + 1e-6)",
+    "NDWI": "(B3 - B8) / (B3 + B8 + 1e-6)",
+    "GNDVI": "(B8 - B3) / (B8 + B3 + 1e-6)",
+    "EVI": "2.5 * (B8 - B4) / (B8 + 6.0 * B4 - 7.5 * B2 + 1.0 + 1e-6)",
+    "SAVI": "1.5 * (B8 - B4) / (B8 + B4 + 0.5 + 1e-6)",
+    "RVI": "B8 / (B4 + 1e-6)",
+    "B8_B3_ratio": "B8 / (B3 + 1e-6)",
+    "B4_B3_ratio": "B4 / (B3 + 1e-6)",
+    "Brightness": "(B2 + B3 + B4 + B8) / 4.0"
+  }
+}

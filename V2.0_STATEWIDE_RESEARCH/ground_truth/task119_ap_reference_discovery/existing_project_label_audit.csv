@@ -1,0 +1,5 @@
+dataset,classification,verified_cotton,verified_noncotton
+Task 117 AP Ground Truth Inventory,AP-native unverified candidate,0,0
+Task 118 Exploratory Clusters,Unsuitable for supervised labels,0,0
+USDA CDL Lubbock 2024 (Tasks 93-116),External-region reference,0,0
+Xinjiang Cotton Samples,External-region reference,0,0

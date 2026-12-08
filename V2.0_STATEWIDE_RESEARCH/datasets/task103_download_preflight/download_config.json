@@ -1,0 +1,5 @@
+{
+  "dry_run_default": true,
+  "aoi": [-101.90, 33.50, -101.79, 33.59],
+  "target_crs": "EPSG:5070"
+}

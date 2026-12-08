@@ -1,0 +1,7 @@
+architecture,multi_temporal_support,rtx_3050_compatible,gpu_vram_estimate,instance_separation,smallholder_suitability,transfer_learning_feasibility,recommendation_status
+"U-Net (ResNet34 / EfficientNet-B4 encoder, 3-class: interior/boundary/bg)",YES (multi-band/multi-date),YES (batch 4-8, 256x256),3-5 GB,GOOD (with boundary head + watershed),HIGH,HIGH (FTW/ImageNet pretrained),RECOMMENDED_BASELINE_ARCHITECTURE
+"FTW PRUE (U-Net + EfficientNet-B5/B7)",YES (2-date RGB+NIR),TIGHT on 4GB (use B5 / 256x256),5-8 GB,EXCELLENT (3-class boundary-aware),HIGH (India FTW pretrained),VERY_HIGH (direct FTW weights),RECOMMENDED_ALTERNATIVE_PRETRAINED_ARCHITECTURE
+"FracTAL ResUNet (Multi-task: extent + boundary + distance)",YES,YES (256x256, batch 4),4-6 GB,EXCELLENT (Tanimoto loss),VERY_HIGH (proven on India 10k),HIGH,STRONG_ALTERNATIVE_FOR_SMALLHOLDER_EDGES
+"DeepLabV3+",YES,YES,4-6 GB,MODERATE (atrous stride blurs thin edges),MODERATE,HIGH,NOT_RECOMMENDED_AS_PRIMARY
+"SegFormer (MiT-B2)",YES,YES,4-6 GB,MODERATE,MODERATE,HIGH,NOT_RECOMMENDED_AS_PRIMARY
+"SAM2-assisted extraction",NO (3-band RGB/PCA prompt),YES (inference),4-6 GB,HIGH (prompted),MODERATE (10m S2 blurs edges),ZERO_SHOT_ONLY,USE_FOR_SEMI_AUTO_QGIS_ANNOTATION_ONLY

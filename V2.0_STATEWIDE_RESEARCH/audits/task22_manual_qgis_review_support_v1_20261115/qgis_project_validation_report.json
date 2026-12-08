@@ -1,0 +1,10 @@
+{
+  "qgs_exists": true,
+  "gpkg_exists": true,
+  "csv_exists": true,
+  "polygon_count": 15,
+  "unique_polygon_ids": 15,
+  "all_linked_to_source": true,
+  "missing_required_fields": [],
+  "status": "PASS"
+}

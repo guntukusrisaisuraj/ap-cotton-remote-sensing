@@ -1,0 +1,11 @@
+{
+  "python_env": "V2.0_STATEWIDE_RESEARCH\\.venv_gis\\Scripts\\python.exe",
+  "installed": {
+    "rasterio": true,
+    "geopandas": true,
+    "requests": true,
+    "pystac_client": false
+  },
+  "free_disk_gb": 204.35,
+  "ready_with_requests": true
+}

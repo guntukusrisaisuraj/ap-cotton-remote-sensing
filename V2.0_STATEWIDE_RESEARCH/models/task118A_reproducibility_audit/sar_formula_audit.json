@@ -1,0 +1,6 @@
+{
+  "calibration": "Sentinel-1 GRD sigma0",
+  "vv_vh_ratio_source": "VV_VH_RATIO_LINEAR passed through from 94-band AP stack",
+  "gamma0_assumptions_introduced": false,
+  "status": "PASS"
+}

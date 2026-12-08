@@ -1,0 +1,12 @@
+{
+  "test_data_only": true,
+  "incomplete_row_caught": true,
+  "detected_errors": [
+    "MISSING_SURVEY_ID",
+    "MISSING_COORDINATES",
+    "MISSING_GPS_ACCURACY",
+    "MISSING_OR_DENIED_CONSENT",
+    "MISSING_PHOTOGRAPHS",
+    "UNKNOWN_CROP_IDENTITY"
+  ]
+}

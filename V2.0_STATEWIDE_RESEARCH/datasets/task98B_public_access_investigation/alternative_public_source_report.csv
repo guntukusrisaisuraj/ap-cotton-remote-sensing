@@ -1,0 +1,3 @@
+source,metadata_login_free,asset_download_login_free,status
+Copernicus Data Space STAC,True,False,AUTHENTICATION_REQUIRED
+Microsoft Planetary Computer STAC,True,True,ALTERNATIVE_PUBLIC_SOURCE_FOUND

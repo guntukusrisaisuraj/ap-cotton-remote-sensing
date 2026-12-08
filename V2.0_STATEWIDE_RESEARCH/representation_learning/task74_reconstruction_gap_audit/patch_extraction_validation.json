@@ -1,0 +1,6 @@
+{
+  "patch_size": 32,
+  "channels": 94,
+  "buffer_px": 64,
+  "valid": true
+}

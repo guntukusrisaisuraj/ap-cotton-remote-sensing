@@ -1,0 +1,1 @@
+{"status": "FAILURE", "category": "MISSING_ENV_CREDENTIALS", "note": "Run on Windows with CDSE_USER & CDSE_PASSWORD set"}

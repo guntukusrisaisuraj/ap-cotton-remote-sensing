@@ -1,0 +1,2 @@
+-- Canonical reference copy of V2.0 schema (mirrors migrations/001_initial_v2_schema.sql)
+-- See database/migrations/001_initial_v2_schema.sql for active migration script.

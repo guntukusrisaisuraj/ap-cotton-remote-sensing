@@ -1,0 +1,7 @@
+dataset_name,cotton_available,sample_count
+Xinjiang Cotton Spectral Dataset (2020),True,2983
+USDA NASS Cropland Data Layer (CDL),True,Annual 30m US-wide (Code 2 = Cotton)
+AgriFieldNet India,False,Multi-crop (non-cotton reference)
+"Zenodo India 10,000 Crop Field Boundaries",False,"10,000 polygons (549 AP)"
+"SICKLE (IIIT-Delhi, WACV 2024)",COTTON_LABEL_AVAILABILITY_UNVERIFIED_PENDING_DATASET_ACCESS,Pending access form
+CropHarvest / Sen4AgriNet / ESA WorldCereal,LIMITED_OR_UNVERIFIED,Multi-crop

@@ -1,0 +1,3 @@
+record,valid_px,status,notes
+Actual Execution (task-7836),995957,VERIFIED_ON_DISK,Only actual script execution; wrote all 12 Task 118 deliverables.
+"Prior Rejected Turn Text (999,687)",999687,REJECTED_TURN_NO_EXECUTION,From a rejected/malformed turn before task-7836 completed; never wrote to disk.

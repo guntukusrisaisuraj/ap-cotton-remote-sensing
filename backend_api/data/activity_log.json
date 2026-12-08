@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ACT-1794951051494",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:30:51Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794951051313",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:30:51Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950793163",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:26:33Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950793138",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:26:33Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950706976",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:25:06Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950706928",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:25:06Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950462444",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:21:02Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950462375",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:21:02Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950462055",
+    "action": "User Session Started",
+    "target": "agronomist@apcotton.gov.in",
+    "details": "Authenticated into Agricultural Intelligence Platform",
+    "timestamp": "2026-11-17T21:21:02Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950421694",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:20:21Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794950421661",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T21:20:21Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794935415652",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T17:10:15Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794935415574",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T17:10:15Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794934405340",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:53:25Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794934405293",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:53:25Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794934189228",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:49:49Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794934189024",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:49:49Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794932811162",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:26:51Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794932811132",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:26:51Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794932451484",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:20:51Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794932451447",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:20:51Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794932047140",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:14:07Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794932047131",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T16:14:07Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794924503293",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T14:08:23Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794924503267",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T14:08:23Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794923966161",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T13:59:26Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794923966072",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T13:59:26Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794923662284",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T13:54:22Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794923662098",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T13:54:22Z",
+    "status": "completed"
+  },
+  {
+    "id": "ACT-1794923054175",
+    "action": "Field Detection Executed",
+    "target": "YSR, Andhra Pradesh",
+    "details": "Returned 76 field polygons (39.96 ha) and 26 pilot spectral regions (32.76 ha).",
+    "timestamp": "2026-11-17T13:44:14Z",
+    "status": "completed"
+  }
+]

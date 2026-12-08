@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "deterministic": true,
+  "shape": [
+    10,
+    2
+  ]
+}

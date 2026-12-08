@@ -1,0 +1,8 @@
+{
+  "final_status": "BLOCKED_NETWORK",
+  "target_url": "https://croplandcros.scinet.usda.gov/",
+  "aoi_wgs84": [-101.90, 33.50, -101.79, 33.59],
+  "year": 2024,
+  "resolution_m": 10,
+  "downloaded_file": null
+}

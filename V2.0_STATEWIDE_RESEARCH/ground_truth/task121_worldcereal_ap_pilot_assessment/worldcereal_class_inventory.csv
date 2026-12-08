@@ -1,0 +1,5 @@
+layer,value,description,cotton_distinguished
+temporarycrops,100,Active temporary crops (excludes perennial/tree crops),False
+cereals,100,"Wheat, barley, rye",False
+maize,100,Maize,False
+irrigation,100,Irrigated cropland,False

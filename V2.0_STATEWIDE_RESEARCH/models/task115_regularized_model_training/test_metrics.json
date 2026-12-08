@@ -1,0 +1,28 @@
+{
+  "decision": "PASS_READY_FOR_LUBBOCK_SPATIAL_INFERENCE",
+  "test_metrics": {
+    "threshold": 0.3,
+    "accuracy": 0.8796,
+    "balanced_accuracy": 0.7278273538517575,
+    "cotton_precision": 0.927116704805492,
+    "cotton_recall": 0.9346020761245675,
+    "cotton_f1": 0.9308443423319931,
+    "non_cotton_precision": 0.55,
+    "non_cotton_recall": 0.5210526315789473,
+    "non_cotton_f1": 0.5351351351351351,
+    "macro_f1": 0.7329897387335641,
+    "roc_auc": 0.8340062092948635,
+    "pr_auc": 0.9690647823039306,
+    "pct_predicted_cotton": 87.4,
+    "confusion_matrix": [
+      [
+        693,
+        637
+      ],
+      [
+        567,
+        8103
+      ]
+    ]
+  }
+}

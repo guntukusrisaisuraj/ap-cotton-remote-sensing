@@ -1,0 +1,77 @@
+{
+  "generated_at_utc": "2026-11-15T12:40:34.459834+00:00",
+  "governance_policy": "Strict Zero-Leakage & Zero-Fabrication AP Ground-Truth Gate",
+  "total_workspace_records_audited": 3371,
+  "verified_ap_cotton_samples_accepted": 0,
+  "verified_ap_non_cotton_samples_accepted": 0,
+  "datasets_audited": [
+    {
+      "dataset_name": "cotton_samples_xinjiang_2983",
+      "total_records": 2983,
+      "passed_verified_count": 0,
+      "rejected_or_quarantined_count": 2983,
+      "gate_failure_counts": {
+        "G1_missing_coordinates_or_geometry": 0,
+        "G2_invalid_polygon_topology": 0,
+        "G3_duplicate_samples": 1,
+        "G4_unsupported_or_unverified_crop_label": 2983,
+        "G5_missing_date_or_source_provenance": 2983,
+        "G6_incorrect_or_missing_crs": 0,
+        "G7_outside_andhra_pradesh_boundary": 2983,
+        "G8_spatial_split_leakage": 0,
+        "G9_unmatched_seasonal_imagery_window": 2983
+      }
+    },
+    {
+      "dataset_name": "prototype_v1_candidates_386",
+      "total_records": 386,
+      "passed_verified_count": 0,
+      "rejected_or_quarantined_count": 386,
+      "gate_failure_counts": {
+        "G1_missing_coordinates_or_geometry": 0,
+        "G2_invalid_polygon_topology": 0,
+        "G3_duplicate_samples": 20,
+        "G4_unsupported_or_unverified_crop_label": 386,
+        "G5_missing_date_or_source_provenance": 386,
+        "G6_incorrect_or_missing_crs": 0,
+        "G7_outside_andhra_pradesh_boundary": 258,
+        "G8_spatial_split_leakage": 0,
+        "G9_unmatched_seasonal_imagery_window": 258
+      }
+    },
+    {
+      "dataset_name": "ap_ground_truth_template_2",
+      "total_records": 2,
+      "passed_verified_count": 0,
+      "rejected_or_quarantined_count": 2,
+      "gate_failure_counts": {
+        "G1_missing_coordinates_or_geometry": 0,
+        "G2_invalid_polygon_topology": 0,
+        "G3_duplicate_samples": 0,
+        "G4_unsupported_or_unverified_crop_label": 2,
+        "G5_missing_date_or_source_provenance": 0,
+        "G6_incorrect_or_missing_crs": 0,
+        "G7_outside_andhra_pradesh_boundary": 0,
+        "G8_spatial_split_leakage": 0,
+        "G9_unmatched_seasonal_imagery_window": 0
+      }
+    },
+    {
+      "dataset_name": "diagnostic_9_gate_stress_test",
+      "total_records": 7,
+      "passed_verified_count": 0,
+      "rejected_or_quarantined_count": 7,
+      "gate_failure_counts": {
+        "G1_missing_coordinates_or_geometry": 1,
+        "G2_invalid_polygon_topology": 1,
+        "G3_duplicate_samples": 2,
+        "G4_unsupported_or_unverified_crop_label": 1,
+        "G5_missing_date_or_source_provenance": 1,
+        "G6_incorrect_or_missing_crs": 7,
+        "G7_outside_andhra_pradesh_boundary": 1,
+        "G8_spatial_split_leakage": 3,
+        "G9_unmatched_seasonal_imagery_window": 3
+      }
+    }
+  ]
+}

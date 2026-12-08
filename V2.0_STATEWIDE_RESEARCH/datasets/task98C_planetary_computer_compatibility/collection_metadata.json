@@ -1,0 +1,6 @@
+{
+  "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1/",
+  "sentinel2_collection": "sentinel-2-l2a",
+  "sentinel1_collection": "sentinel-1-rtc (radiometrically terrain-corrected; differs from COPERNICUS/S1_GRD)",
+  "sandbox_network": "OFFLINE"
+}

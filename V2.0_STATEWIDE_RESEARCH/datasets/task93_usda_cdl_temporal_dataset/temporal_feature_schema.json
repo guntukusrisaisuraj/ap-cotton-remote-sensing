@@ -1,0 +1,12 @@
+{
+  "windows": [
+    "W1_JUN_JUL",
+    "W2_AUG_SEP",
+    "W3_OCT_NOV",
+    "W4_DEC_JAN"
+  ],
+  "sensors": [
+    "Sentinel-2",
+    "Sentinel-1"
+  ]
+}

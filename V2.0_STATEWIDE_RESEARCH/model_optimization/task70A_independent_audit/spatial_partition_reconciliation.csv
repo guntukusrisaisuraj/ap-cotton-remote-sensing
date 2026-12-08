@@ -1,0 +1,4 @@
+partition,rows
+train,1651
+buffer_excluded_5km,184
+spatial_test,344

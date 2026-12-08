@@ -1,0 +1,6 @@
+{
+  "sandbox_network": "OFFLINE",
+  "http_head_check": "BLOCKED_OFFLINE_SANDBOX",
+  "url": "https://www.nass.usda.gov/Research_and_Science/Cropland/Release/datasets/2024_10m_cdls.zip",
+  "expected_archive_size_gb": 9.0
+}

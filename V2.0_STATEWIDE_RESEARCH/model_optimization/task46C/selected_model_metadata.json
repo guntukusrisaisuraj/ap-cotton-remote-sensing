@@ -1,0 +1,20 @@
+{
+  "selected_model": "ExtraTrees",
+  "selection_criterion": "Highest mean spatial CV F1-score and worst-fold stability across repeated 5km-buffered 25km block folds",
+  "metrics": {
+    "model": "ExtraTrees",
+    "n_folds": 15,
+    "f1_mean": 0.9175,
+    "f1_std": 0.0322,
+    "f1_worst": 0.867,
+    "acc_mean": 0.9098,
+    "acc_std": 0.0274,
+    "acc_worst": 0.8696,
+    "pr_auc_mean": 0.963,
+    "roc_auc_mean": 0.9616,
+    "prec_mean": 0.9138,
+    "rec_mean": 0.9228,
+    "spec_mean": 0.8961
+  },
+  "task46b_holdout_untouched": true
+}

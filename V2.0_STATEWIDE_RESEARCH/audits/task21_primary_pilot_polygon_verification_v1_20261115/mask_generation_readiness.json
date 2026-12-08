@@ -1,0 +1,9 @@
+{
+  "grid_id": "AP_GRID_10K_R075_C073",
+  "status": "BLOCKED_ZERO_ACCEPTED_REFERENCE_POLYGONS",
+  "manually_accepted_count": 0,
+  "manually_rejected_count": 0,
+  "unreviewed_count": 15,
+  "suitable_for_10m_rasterization_count": 15,
+  "requires_human_review": true
+}

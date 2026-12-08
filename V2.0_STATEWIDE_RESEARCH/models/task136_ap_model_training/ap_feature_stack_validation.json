@@ -1,0 +1,21 @@
+{
+  "stack_94": {
+    "bands": 94,
+    "crs": "EPSG:6933",
+    "shape": [
+      1000,
+      1000
+    ],
+    "valid": true
+  },
+  "stack_45": {
+    "bands": 45,
+    "crs": "EPSG:6933",
+    "shape": [
+      1000,
+      1000
+    ],
+    "valid": true
+  },
+  "supervised_ap_training_status": "BLOCKED_PENDING_VERIFIED_AP_GROUND_TRUTH"
+}

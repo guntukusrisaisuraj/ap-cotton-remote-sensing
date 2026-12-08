@@ -1,0 +1,8 @@
+{
+  "mode": "DRY_RUN",
+  "year": 2024,
+  "aoi": [-101.9, 33.5, -101.79, 33.59],
+  "url": "https://www.nass.usda.gov/Research_and_Science/Cropland/Release/datasets/2024_10m_cdls.zip",
+  "expected_size_gb": 9.0,
+  "free_disk_gb": 204.35
+}

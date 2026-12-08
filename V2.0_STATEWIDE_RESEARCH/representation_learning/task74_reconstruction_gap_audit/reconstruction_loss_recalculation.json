@@ -1,0 +1,6 @@
+{
+  "train_mse": 0.9618,
+  "val_mse": 3775.4509,
+  "top_driver_band": "TEMP_NDVI_MAX",
+  "top_driver_band_mse": 171960.3744
+}

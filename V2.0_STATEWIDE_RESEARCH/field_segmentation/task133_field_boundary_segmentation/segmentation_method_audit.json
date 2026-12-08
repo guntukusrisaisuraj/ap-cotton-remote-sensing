@@ -1,0 +1,9 @@
+{
+  "mode": "UNSUPERVISED_GRADIENT_BOUNDARY_SEGMENTATION",
+  "pytorch_installed": false,
+  "raw_connected_interiors": 3255,
+  "filtered_polygons_025_to_25ha": 154,
+  "edge_threshold_80pct": 0.2778,
+  "verified_boundary_ground_truth_available": false,
+  "supervised_segmentation_accuracy_claimed": false
+}

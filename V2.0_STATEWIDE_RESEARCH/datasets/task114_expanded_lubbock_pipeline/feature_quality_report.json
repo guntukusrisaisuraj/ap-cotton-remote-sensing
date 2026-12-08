@@ -1,0 +1,9 @@
+{
+  "num_features": 31,
+  "shape": [
+    31,
+    2000,
+    2000
+  ],
+  "usable_pixels": 1022194
+}

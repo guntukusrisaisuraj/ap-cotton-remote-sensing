@@ -1,0 +1,7 @@
+dataset_name,tier,region,cotton_available,sample_count,sensors,resolution_m,licence,access
+Xinjiang Cotton Spectral Dataset (2020),TIER 1: VERIFIED COTTON-LABELLED SATELLITE DATASET,"Xinjiang, China",True,2983,"Sentinel-2 (B2,B3,B4,B8)",10,Project Baseline,LOCAL_AVAILABLE
+USDA NASS Cropland Data Layer (CDL),TIER 1: VERIFIED COTTON-LABELLED SATELLITE DATASET,United States,True,Annual 30m US-wide (Code 2 = Cotton),"Landsat, Sentinel-2, MODIS",30,Public Domain (USDA NASS),OPEN_GEE_CATALOG
+AgriFieldNet India,TIER 2: VERIFIED MULTI-CROP SATELLITE DATASET WITHOUT CONFIRMED COTTON,India,False,Multi-crop (non-cotton reference),Sentinel-2,10,CC-BY-4.0,LOCAL_AND_OPEN
+"Zenodo India 10,000 Crop Field Boundaries",TIER 3: FIELD-BOUNDARY DATASET WITHOUT CROP IDENTITY,India (549 in AP),False,"10,000 polygons (549 AP)",High-res / Sentinel-2,10,CC-BY-4.0,LOCAL_AVAILABLE
+"SICKLE (IIIT-Delhi, WACV 2024)",TIER 4: UNVERIFIED OR INACCESSIBLE DATASET,India (Cauvery Delta),COTTON_LABEL_AVAILABILITY_UNVERIFIED_PENDING_DATASET_ACCESS,Pending access form,"Sentinel-1, Sentinel-2, Landsat-8",10,Research-only (Request Form),REQUIRES_FORM_APPROVAL
+CropHarvest / Sen4AgriNet / ESA WorldCereal,TIER 2: VERIFIED MULTI-CROP SATELLITE DATASET WITHOUT CONFIRMED COTTON,Global / Europe,LIMITED_OR_UNVERIFIED,Multi-crop,"Sentinel-1, Sentinel-2",10,Open / CC-BY,OPEN

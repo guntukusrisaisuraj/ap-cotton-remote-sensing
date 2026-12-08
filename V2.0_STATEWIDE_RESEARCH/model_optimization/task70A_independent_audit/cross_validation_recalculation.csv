@@ -1,0 +1,6 @@
+model,cv_f1_mean,cv_f1_std,cv_f1_worst
+ExtraTrees,0.9346,0.0324,0.877
+BalancedRandomForest,0.9337,0.0329,0.874
+RandomForest,0.9318,0.0396,0.8587
+SoftVoting,0.931,0.033,0.8753
+HistGradientBoosting,0.9294,0.0317,0.8783

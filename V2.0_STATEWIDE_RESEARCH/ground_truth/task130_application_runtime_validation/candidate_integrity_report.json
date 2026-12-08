@@ -1,0 +1,10 @@
+{
+  "gpkg_count": 2144,
+  "geojson_count": 2144,
+  "id_sets_equal": true,
+  "duplicate_ids": 0,
+  "null_geometries": 0,
+  "invalid_gpkg_geometries": 0,
+  "training_eligible_true_count": 0,
+  "note": "Browser GeoJSON geometries are simplified (tolerance 0.00005 deg) for display; GPKG is the authoritative geometry."
+}

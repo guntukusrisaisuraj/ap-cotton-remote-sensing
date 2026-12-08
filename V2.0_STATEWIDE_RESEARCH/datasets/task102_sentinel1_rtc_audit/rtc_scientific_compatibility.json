@@ -1,0 +1,5 @@
+{
+  "product": "sentinel-1-rtc",
+  "radiometry": "gamma0_terrain_corrected",
+  "sigma0_equivalent": false
+}

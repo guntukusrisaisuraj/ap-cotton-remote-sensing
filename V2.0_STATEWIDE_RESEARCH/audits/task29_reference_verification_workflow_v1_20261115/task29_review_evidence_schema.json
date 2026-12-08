@@ -1,0 +1,19 @@
+{
+  "allowed_decisions": [
+    "ACCEPTED",
+    "REJECTED",
+    "UNCERTAIN",
+    "NEEDS_HIGH_RESOLUTION"
+  ],
+  "required_fields": [
+    "polygon_id",
+    "human_reviewer_decision",
+    "reviewer_id",
+    "review_date",
+    "evidence_source",
+    "evidence_date",
+    "confidence",
+    "reason",
+    "boundary_correction_status"
+  ]
+}

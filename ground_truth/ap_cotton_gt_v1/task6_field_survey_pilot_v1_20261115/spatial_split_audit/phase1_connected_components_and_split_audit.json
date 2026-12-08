@@ -1,0 +1,148 @@
+{
+  "experiment_purpose": "Evaluate connected-component sizes and class balance between Naive Mandal Grouping vs. Refined 10km Spatial Block + 1km Buffer Grouping (SYNTHETIC_DIAGNOSTIC_EXPERIMENT_ONLY)",
+  "naive_mandal_grouping_report": {
+    "mode": "NAIVE_MANDAL_UNION",
+    "block_size_m": 10000.0,
+    "min_inter_split_buffer_m": 1000.0,
+    "total_records": 100,
+    "supervised_eligible_records": 96,
+    "excluded_class_0_unverified": 4,
+    "num_connected_components": 3,
+    "component_sizes_sorted": [
+      40,
+      32,
+      24
+    ],
+    "max_component_size": 40,
+    "max_component_share_pct": 41.67,
+    "median_component_size": 32.0,
+    "oversized_component_detected_gt_35pct": true,
+    "split_record_counts": {
+      "TRAIN": 24,
+      "VAL": 32,
+      "TEST": 40
+    },
+    "split_class_distribution": {
+      "TRAIN": {
+        "Chilli": 3,
+        "Cotton": 3,
+        "Fallow": 3,
+        "Groundnut": 3,
+        "Maize": 3,
+        "Other crop": 3,
+        "Paddy": 3,
+        "Redgram": 3
+      },
+      "VAL": {
+        "Chilli": 4,
+        "Cotton": 4,
+        "Fallow": 4,
+        "Groundnut": 4,
+        "Maize": 4,
+        "Other crop": 4,
+        "Paddy": 4,
+        "Redgram": 4
+      },
+      "TEST": {
+        "Chilli": 5,
+        "Cotton": 5,
+        "Fallow": 5,
+        "Groundnut": 5,
+        "Maize": 5,
+        "Other crop": 5,
+        "Paddy": 5,
+        "Redgram": 5
+      }
+    },
+    "distinct_classes_total": 8,
+    "distinct_classes_per_split": {
+      "TRAIN": 8,
+      "VAL": 8,
+      "TEST": 8
+    },
+    "all_classes_represented_in_train_val_test": true,
+    "class_0_leaked_into_supervised": 0,
+    "shared_field_leakage_count": 0,
+    "shared_block_leakage_count": 0,
+    "inter_split_buffer_violations_count": 0,
+    "min_observed_inter_split_distance_m": 11404.68,
+    "spatial_independence_verified": true
+  },
+  "refined_10km_block_and_1km_buffer_report": {
+    "mode": "REFINED_10KM_BLOCK_AND_1KM_BUFFER",
+    "block_size_m": 10000.0,
+    "min_inter_split_buffer_m": 1000.0,
+    "total_records": 100,
+    "supervised_eligible_records": 96,
+    "excluded_class_0_unverified": 4,
+    "num_connected_components": 12,
+    "component_sizes_sorted": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "max_component_size": 8,
+    "max_component_share_pct": 8.33,
+    "median_component_size": 8.0,
+    "oversized_component_detected_gt_35pct": false,
+    "split_record_counts": {
+      "TRAIN": 64,
+      "VAL": 16,
+      "TEST": 16
+    },
+    "split_class_distribution": {
+      "TRAIN": {
+        "Chilli": 8,
+        "Cotton": 8,
+        "Fallow": 8,
+        "Groundnut": 8,
+        "Maize": 8,
+        "Other crop": 8,
+        "Paddy": 8,
+        "Redgram": 8
+      },
+      "VAL": {
+        "Chilli": 2,
+        "Cotton": 2,
+        "Fallow": 2,
+        "Groundnut": 2,
+        "Maize": 2,
+        "Other crop": 2,
+        "Paddy": 2,
+        "Redgram": 2
+      },
+      "TEST": {
+        "Chilli": 2,
+        "Cotton": 2,
+        "Fallow": 2,
+        "Groundnut": 2,
+        "Maize": 2,
+        "Other crop": 2,
+        "Paddy": 2,
+        "Redgram": 2
+      }
+    },
+    "distinct_classes_total": 8,
+    "distinct_classes_per_split": {
+      "TRAIN": 8,
+      "VAL": 8,
+      "TEST": 8
+    },
+    "all_classes_represented_in_train_val_test": true,
+    "class_0_leaked_into_supervised": 0,
+    "shared_field_leakage_count": 0,
+    "shared_block_leakage_count": 0,
+    "inter_split_buffer_violations_count": 0,
+    "min_observed_inter_split_distance_m": 11404.68,
+    "spatial_independence_verified": true
+  }
+}

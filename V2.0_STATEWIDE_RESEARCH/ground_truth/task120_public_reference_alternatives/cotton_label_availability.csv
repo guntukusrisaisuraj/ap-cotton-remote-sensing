@@ -1,0 +1,5 @@
+dataset,includes_cotton,includes_noncotton,label_type
+ESA WorldCereal 2021 (10m),False,True,Satellite-derived
+"SICKLE (Cauvery Delta, Tamil Nadu)",False,True,Field-survey verified
+AgriFieldNet India,False,True,Field-survey verified
+MNCFC FASAL / NRSC Bhuvan,True,True,Field points + Satellite-derived

@@ -1,0 +1,26 @@
+# AP Cotton Detection System V2.0 - Python Dependency Specification
+# Recorded from verified offline environment: V2.0_STATEWIDE_RESEARCH/.venv_gis (Python 3.12.14)
+# Do NOT commit .venv_gis to version control.
+
+affine==3.0.1
+attrs==26.1.0
+certifi==2026.10.23
+click==8.5.1
+earthengine-api==1.7.51
+geopandas==1.2.0
+google-api-core==2.44.0
+google-api-python-client==2.201.0
+google-auth==2.62.1
+google-auth-httplib2==0.4.4
+google-cloud-core==2.8.0
+google-cloud-storage==3.17.1
+numpy==2.5.4
+packaging==26.3
+pandas==3.1.1
+pyogrio==0.13.0
+pyproj==3.8.0
+python-dateutil==4.0.0
+rasterio==1.5.2
+requests==2.34.2
+rtree==1.4.1
+shapely==2.2.0

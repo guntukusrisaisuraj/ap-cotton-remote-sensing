@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "primary_pilot_aoi",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "grid_cell_id": "AP_GRID_10K_R075_C073", "crs_epsg": "EPSG:6933", "cell_size_m": 10000.0, "area_km2": 100.0, "area_ha": 10000.0, "intersecting_s2_tiles": "AP_TILE_R0074_C0072,AP_TILE_R0074_C0073,AP_TILE_R0074_C0074,AP_TILE_R0075_C0072,AP_TILE_R0075_C0073,AP_TILE_R0075_C0074,AP_TILE_R0076_C0072,AP_TILE_R0076_C0073,AP_TILE_R0076_C0074" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 84.364325983272266, 18.662254639286548 ], [ 84.364325983272266, 18.744897421336784 ], [ 84.26068430516014, 18.744897421336784 ], [ 84.26068430516014, 18.662254639286548 ], [ 84.364325983272266, 18.662254639286548 ] ] ] } }
+]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "farm_id": "FARM-KDP-0010",
+    "field_id": "derived_00010",
+    "name": "Kadapa Pilot Sector A-10",
+    "crop_type": "Cotton (Preliminary Candidate)",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "district": "Kadapa(YSR)",
+    "area_ha": 0.08,
+    "latitude": 14.861211,
+    "longitude": 78.299497,
+    "candidate_score": 1.0,
+    "priority_level": "High",
+    "classification": "High-priority candidate (Unverified)",
+    "ndvi": 0.2641,
+    "evi": 0.2748,
+    "savi": 0.2091,
+    "ndre": 0.1884,
+    "ndwi": -0.0621,
+    "source_scene": "S2A_T43PHS_20240616T051417_L2A",
+    "acquisition_date": "2024-06-16",
+    "added_at": "2026-11-08T09:00:00Z",
+    "notes": "Top-ranked multi-date persistence candidate in Kadapa(YSR) Sentinel-2 footprint.",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            78.29931307614872,
+            14.861303449792112
+          ],
+          [
+            78.29931033186767,
+            14.861122924511479
+          ],
+          [
+            78.29968154014233,
+            14.86111758587606
+          ],
+          [
+            78.29968428473077,
+            14.861298111088947
+          ],
+          [
+            78.29931307614872,
+            14.861303449792112
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "farm_id": "FARM-NLR-0335",
+    "field_id": "derived_00335",
+    "name": "Nellore Southern Block N-335",
+    "crop_type": "Cotton (Preliminary Candidate)",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "district": "Sri Potti Sriramulu Nellore",
+    "area_ha": 0.04,
+    "latitude": 13.978416,
+    "longitude": 79.794811,
+    "candidate_score": 0.85,
+    "priority_level": "High",
+    "classification": "High-priority candidate (Unverified)",
+    "ndvi": 0.3124,
+    "evi": 0.328,
+    "savi": 0.249,
+    "ndre": 0.214,
+    "ndwi": -0.0412,
+    "source_scene": "S2B_T44PLA_20241105T050828_L2A",
+    "acquisition_date": "2024-11-05",
+    "added_at": "2026-11-08T09:15:00Z",
+    "notes": "High spectral persistence candidate in SPSR Nellore footprint.",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            79.79471770133787,
+            13.978506305942574
+          ],
+          [
+            79.79471864226464,
+            13.978325505928678
+          ],
+          [
+            79.79490378471014,
+            13.978326424709387
+          ],
+          [
+            79.79490284392784,
+            13.978507224735631
+          ],
+          [
+            79.79471770133787,
+            13.978506305942574
+          ]
+        ]
+      ]
+    }
+  }
+]

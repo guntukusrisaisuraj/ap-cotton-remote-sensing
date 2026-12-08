@@ -1,0 +1,4 @@
+institution,department,proposal_prepared,recipient_details_verified,supervisor_approval,submission_status,response_status,follow_up_date,approval_status,remarks
+ANGRAU (RARS Lam & RARS Nandyal),Agronomy / Crop Science,True,False,PENDING,NOT_SUBMITTED,NONE,[TBD],PENDING,Placeholders retained
+APSAC,Remote Sensing & GIS,True,False,PENDING,NOT_SUBMITTED,NONE,[TBD],PENDING,Placeholders retained
+ICAR-CICR,Cotton Agronomy,True,False,PENDING,NOT_SUBMITTED,NONE,[TBD],PENDING,Placeholders retained

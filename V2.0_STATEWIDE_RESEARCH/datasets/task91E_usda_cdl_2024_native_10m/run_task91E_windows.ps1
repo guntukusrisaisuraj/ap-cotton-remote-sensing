@@ -1,0 +1,6 @@
+$py = "V2.0_STATEWIDE_RESEARCH\.venv_gis\Scripts\python.exe"
+$dir = "V2.0_STATEWIDE_RESEARCH\datasets\task91E_usda_cdl_2024_native_10m"
+& $py "$dir\download_usda_cdl_2024.py"
+& $py "$dir\verify_archive.py" "$dir\raw\2024_10m_cdls.zip"
+& $py "$dir\extract_lubbock_cdl.py" "$dir\raw\2024_10m_cdls.zip"
+& $py "$dir\validate_lubbock_raster.py" "$dir\USDA_CDL_2024_Lubbock_10m.tif"

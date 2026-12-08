@@ -1,0 +1,68 @@
+{
+  "audit_version": "2.0.0-phase1e-serialization",
+  "manifest_id": "PHASE1E_AP_COTTON_V2_PILOT_MANIFEST_001",
+  "manifest_sha256_before": "021f6ac740f36c2013f9dbd1942086db1fd0f20bc93464bd02b026488b76ac2f",
+  "manifest_sha256_after": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+  "manifest_raw_file_sha256_after": "661513256de99710d48ab6fc424de8047076964d4b16451583b09225c4259a82",
+  "serialization_policy": {
+    "source_dn_scale_factor": 0.0001,
+    "source_dn_divisor": 10000.0,
+    "reflectance_normalized_to_unit_range": true,
+    "reflectance_scaling_applied_once": true,
+    "reflectance_valid_range": [
+      0.0,
+      1.0
+    ],
+    "export_data_type": "float32",
+    "nodata_value": -9999.0,
+    "ee_format_options": {
+      "cloudOptimized": true,
+      "noData": -9999.0
+    },
+    "mask_applied_before_median": true,
+    "clipped_to_true_tile_geometry": true,
+    "unmask_expands_valid_footprint": false
+  },
+  "ee_composite_chain": "col.map(select+updateMask(SCL[4,5] & QA60 bits 10,11)).median().multiply(0.0001).toFloat().clip(tile_geom)",
+  "unmask_called": false,
+  "summary": {
+    "selected_tile_count": 5,
+    "primary_temporal_windows": [
+      "WINDOW_A",
+      "WINDOW_B"
+    ],
+    "total_primary_exports_prepared": 20,
+    "product_10m_count": 10,
+    "product_20m_count": 10,
+    "ready_for_export_preparation_count": 18,
+    "review_required_count": 2,
+    "insufficient_observations_count": 0,
+    "reference_full_window_product_count": 10,
+    "volume_estimate_summary": {
+      "volume_basis": "ESTIMATED (calculated from pixel dimensions x band_count x 4 bytes float32; not measured from disk)",
+      "total_uncompressed_bytes_estimate": 225308336,
+      "total_uncompressed_mb_estimate": 214.87,
+      "total_cog_compressed_bytes_estimate": 147761140,
+      "total_cog_compressed_mb_estimate": 140.92
+    }
+  },
+  "review_required_products": [
+    "EXP_AP_TILE_R0037_C0028_WINDOW_A_10m",
+    "EXP_AP_TILE_R0037_C0028_WINDOW_A_20m"
+  ],
+  "invariant_field_diffs": [],
+  "checks": {
+    "invariant_fields_unchanged": true,
+    "serialization_fields_present_all_20": true,
+    "manifest_sha256_recomputes": true,
+    "sqlite_sha256_matches": true,
+    "suitability_json_sha256_matches": true,
+    "suitability_live_measurements_preserved": true,
+    "inventory_csv_20_rows": true,
+    "counts_18_ready_2_review_0_insufficient": true,
+    "prakasam_window_a_review_required": true,
+    "exports_submitted_zero": true,
+    "approval_status_awaiting": true
+  },
+  "status": "EXPORT_IMPLEMENTATION_VERIFIED"
+}

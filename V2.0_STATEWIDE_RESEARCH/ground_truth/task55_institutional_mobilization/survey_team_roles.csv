@@ -1,0 +1,8 @@
+role,assigned_person,min_skills,responsibilities
+Principal Investigator / Supervisor,[UNASSIGNED],Remote sensing / agronomy PhD,"Oversight, approvals, ethics"
+Project Coordinator,[UNASSIGNED],Project management,"Scheduling, logistics"
+GIS & Remote-Sensing Analyst,[UNASSIGNED],"QGIS, Python, Sentinel-1/2","GeoPackage integration, QC"
+Field Survey Lead,[UNASSIGNED],"Field agronomy, GNSS","Lead field team, consent"
+GPS Surveyors,[UNASSIGNED],"Mobile GNSS, photography",Collect <=5m GPS & 5 photos
+Crop Identification Reviewer,[UNASSIGNED],Agronomy / crop ID,Verify crop from photos
+Data Quality Reviewer,[UNASSIGNED],Data QA/QC,Run Task 52 validation

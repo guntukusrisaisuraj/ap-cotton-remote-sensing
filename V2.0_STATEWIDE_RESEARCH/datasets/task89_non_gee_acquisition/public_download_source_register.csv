@@ -1,0 +1,3 @@
+source,url,resolution,auth_required
+USDA CroplandCROS / NASS CDL,https://croplandcros.scinet.usda.gov/,10m (2024),False
+Copernicus Data Space STAC API,https://stac.dataspace.copernicus.eu/v1/,10m S2 / 10m S1 GRD,True

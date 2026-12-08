@@ -1,0 +1,4 @@
+rank,source,score,reason
+1,AP Digital Crop Survey (e-Panta / e-Crop),9.5,"Verified Paddy, Maize, Groundnut, Chilli, Pulses in AP"
+2,MNCFC FASAL / NRSC KrishiMapper,8.5,Multi-crop ground-truth points
+3,AgriFieldNet India,4.0,"Open field-level non-cotton crops, but outside AP"

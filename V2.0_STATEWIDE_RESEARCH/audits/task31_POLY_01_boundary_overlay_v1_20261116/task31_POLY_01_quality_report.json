@@ -1,0 +1,9 @@
+{
+  "polygon_id": "POLY_01",
+  "area_ha": 0.16,
+  "crs": "EPSG:6933",
+  "human_decision": "UNREVIEWED",
+  "sentinel2_assessment": "NEEDS_HIGH_RESOLUTION",
+  "overlays_generated": 8,
+  "protected_baseline_status": "PASS"
+}

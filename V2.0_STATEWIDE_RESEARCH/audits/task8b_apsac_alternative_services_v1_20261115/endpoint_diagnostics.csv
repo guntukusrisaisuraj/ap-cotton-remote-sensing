@@ -1,0 +1,7 @@
+workspace,service,endpoint,http_status,bytes,valid_xml,error
+Andhra-DistrictBnd,WMS,https://apsac.ap.gov.in/geoserver/Andhra-DistrictBnd/wms,404,0,False,HTTP Error 404: 
+Andhra-DistrictBnd,WFS,https://apsac.ap.gov.in/geoserver/Andhra-DistrictBnd/wfs,404,0,False,HTTP Error 404: 
+Andhra-MandalBnd,WMS,https://apsac.ap.gov.in/geoserver/Andhra-MandalBnd/wms,404,0,False,HTTP Error 404: 
+Andhra-MandalBnd,WFS,https://apsac.ap.gov.in/geoserver/Andhra-MandalBnd/wfs,404,0,False,HTTP Error 404: 
+Andhra-VillageBnd,WMS,https://apsac.ap.gov.in/geoserver/Andhra-VillageBnd/wms,404,0,False,HTTP Error 404: 
+Andhra-VillageBnd,WFS,https://apsac.ap.gov.in/geoserver/Andhra-VillageBnd/wfs,404,0,False,HTTP Error 404: 

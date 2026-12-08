@@ -1,0 +1,11 @@
+{
+  "grid_cell_id": "AP_GRID_10K_R041_C038",
+  "source_file": "V2.0_STATEWIDE_RESEARCH\\audits\\task26_secondary_pilot_and_highres_access_v1_20261115\\selected_pilot_aoi.geojson",
+  "is_valid": true,
+  "crs": "EPSG:6933",
+  "area_km2": 100.0,
+  "expected_dimensions_10m": [
+    1000,
+    1000
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "POLY_01": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_01_review_sheet.png",
+    "area_ha": 0.16,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_02": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_02_review_sheet.png",
+    "area_ha": 0.0668,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_03": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_03_review_sheet.png",
+    "area_ha": 0.1252,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_04": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_04_review_sheet.png",
+    "area_ha": 0.3469,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_05": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_05_review_sheet.png",
+    "area_ha": 0.2025,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_06": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_06_review_sheet.png",
+    "area_ha": 0.0497,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_07": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_07_review_sheet.png",
+    "area_ha": 0.0982,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_08": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_08_review_sheet.png",
+    "area_ha": 0.1258,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_09": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_09_review_sheet.png",
+    "area_ha": 0.0813,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_10": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_10_review_sheet.png",
+    "area_ha": 0.3905,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_11": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_11_review_sheet.png",
+    "area_ha": 0.0722,
+    "screening_category": "LOW_IMAGE_VISIBILITY",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_12": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_12_review_sheet.png",
+    "area_ha": 0.0718,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_13": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_13_review_sheet.png",
+    "area_ha": 0.0753,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_14": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_14_review_sheet.png",
+    "area_ha": 0.0905,
+    "screening_category": "LOW_IMAGE_VISIBILITY",
+    "human_decision": "UNREVIEWED"
+  },
+  "POLY_15": {
+    "review_sheet": "task30_polygon_review_sheets/POLY_15_review_sheet.png",
+    "area_ha": 0.0886,
+    "screening_category": "HIGH_PRIORITY_FOR_MANUAL_REVIEW",
+    "human_decision": "UNREVIEWED"
+  }
+}

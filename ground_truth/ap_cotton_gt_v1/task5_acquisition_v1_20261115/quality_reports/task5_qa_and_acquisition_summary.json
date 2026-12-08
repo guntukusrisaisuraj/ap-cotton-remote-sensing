@@ -1,0 +1,105 @@
+{
+  "task_version": "task5_acquisition_v1_20261115",
+  "generated_at_utc": "2026-11-15T13:02:18.849707+00:00",
+  "phase1_task4_consistency": {
+    "overall_status": "PASS_CONSISTENT",
+    "checks": {
+      "all_18_task4_files_present": true,
+      "schema_9_classes_match": true,
+      "source_inventory_8_sources": true,
+      "coverage_report_26_districts": true,
+      "coverage_p1_p2_p3_counts": true,
+      "coverage_verified_counts_zero": true,
+      "coverage_unverified_candidates_128_in_kadapa": true,
+      "qa_report_matches_json_and_csv": true,
+      "task4_4_unit_tests_passed": true
+    },
+    "task4_unit_tests_passed": "4/4"
+  },
+  "phase2_official_source_access": {
+    "sources_investigated": 6,
+    "restricted_government_or_research_sources": 4,
+    "macro_statistics_only_sources": 2,
+    "independently_verified_cotton_records_acquired": 0,
+    "independently_verified_non_cotton_records_acquired": 0
+  },
+  "phase3_kadapa_128_candidate_verification": {
+    "total_in_state_candidates_investigated": 128,
+    "inside_128x128_pilot_chip_count": 76,
+    "on_t43phs_tile_outside_128x128_pilot_chip_count": 52,
+    "status_breakdown": {
+      "VERIFIED_COTTON": 0,
+      "VERIFIED_NON_COTTON": 0,
+      "UNVERIFIED": 127,
+      "REJECTED": 1
+    },
+    "promoted_to_verified_cotton": 0,
+    "promoted_to_verified_non_cotton": 0,
+    "output_csv": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\ground_truth\\ap_cotton_gt_v1\\task5_acquisition_v1_20261115\\candidate_verification\\kadapa_128_candidates_verification_table.csv",
+    "output_gpkg": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\ground_truth\\ap_cotton_gt_v1\\task5_acquisition_v1_20261115\\candidate_verification\\kadapa_128_candidates_verification_table.gpkg"
+  },
+  "phase5_field_boundary_annotation_gate": {
+    "verified_manual_polygons_count": 0,
+    "unet_training_gate_locked": true,
+    "pilot_grid_alignment_checks": [
+      {
+        "reference_v2_stack": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\KADAPA_PILOT_T43PHS\\KADAPA_PILOT_T43PHS_multitemporal_10m_stack.tif",
+        "crs": "EPSG:32643",
+        "shape": [
+          128,
+          128
+        ],
+        "resolution_m": [
+          10.0,
+          10.0
+        ],
+        "verified_polygons_burned": 0,
+        "eligible_for_unet_training": false,
+        "inside_field_pixels": 0,
+        "unmapped_pixels": 16384,
+        "nodata_pixels": 0
+      },
+      {
+        "reference_v2_stack": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\NELLORE_PILOT_T44PLA\\NELLORE_PILOT_T44PLA_multitemporal_10m_stack.tif",
+        "crs": "EPSG:32644",
+        "shape": [
+          128,
+          128
+        ],
+        "resolution_m": [
+          10.0,
+          10.0
+        ],
+        "verified_polygons_burned": 0,
+        "eligible_for_unet_training": false,
+        "inside_field_pixels": 0,
+        "unmapped_pixels": 16064,
+        "nodata_pixels": 320
+      }
+    ]
+  },
+  "phase6_spatial_split_engine_verification": {
+    "total_input_records": 8,
+    "excluded_class_0_unverified": 1,
+    "supervised_eligible_records": 7,
+    "train_count": 4,
+    "val_count": 1,
+    "test_count": 2,
+    "class_0_leaked_into_supervised": 0,
+    "shared_field_leakage_count": 0,
+    "shared_mandal_leakage_count": 0,
+    "shared_10km_block_leakage_count": 0,
+    "inter_split_buffer_violations_count": 0,
+    "min_observed_inter_split_distance_m": 56760.14,
+    "spatial_independence_verified": true
+  },
+  "actual_verified_inventory": {
+    "verified_cotton_records": 0,
+    "verified_non_cotton_records": 0,
+    "verified_field_boundary_polygons": 0,
+    "unverified_in_state_candidates": 127,
+    "rejected_in_state_duplicate_candidates": 1,
+    "rejected_out_of_state_candidates": 258,
+    "rejected_xinjiang_samples": 2983
+  }
+}

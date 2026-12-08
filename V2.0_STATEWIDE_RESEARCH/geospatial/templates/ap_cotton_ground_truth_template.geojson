@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "name": "ap_cotton_ground_truth_template",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "provenance": "VERIFIED_GROUND_TRUTH",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "AP_GT_SAMPLE_000001",
+        "crop_type": "COTTON",
+        "verification_status": "VERIFIED_COTTON",
+        "survey_date": "2023-10-15",
+        "crop_season": "KHARIF_2023",
+        "district_name": "Kurnool",
+        "mandal_name": "Kallur",
+        "village_name": "Nandyal_Road",
+        "surveyor_name": "FieldSurveyor_01",
+        "source_organization": "Department_of_Agriculture_AP",
+        "license_type": "CC_BY_4_0",
+        "evidence_type": "FIELD_SURVEY_GPS",
+        "confidence": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [78.037109, 15.828125]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "AP_GT_SAMPLE_000002",
+        "crop_type": "NON_COTTON_CHILLI",
+        "verification_status": "VERIFIED_NON_COTTON",
+        "survey_date": "2023-10-15",
+        "crop_season": "KHARIF_2023",
+        "district_name": "Kurnool",
+        "mandal_name": "Kallur",
+        "village_name": "Nandyal_Road",
+        "surveyor_name": "FieldSurveyor_01",
+        "source_organization": "Department_of_Agriculture_AP",
+        "license_type": "CC_BY_4_0",
+        "evidence_type": "FIELD_SURVEY_GPS",
+        "confidence": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [78.038000, 15.829000]
+      }
+    }
+  ]
+}

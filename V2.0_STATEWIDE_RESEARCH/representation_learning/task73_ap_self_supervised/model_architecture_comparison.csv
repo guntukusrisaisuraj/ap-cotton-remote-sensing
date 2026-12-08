@@ -1,0 +1,3 @@
+model,train_mse,val_mse,train_time_s
+DenoisingAutoencoder_MLP_16,0.9618,3775.4509,0.18
+PCA_16_LinearBaseline,0.0197,3140.2278,0.05

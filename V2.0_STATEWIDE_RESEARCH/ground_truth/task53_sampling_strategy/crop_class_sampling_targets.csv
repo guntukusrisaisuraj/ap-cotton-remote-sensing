@@ -1,0 +1,10 @@
+class_id,crop_category,training_eligible,pilot_target,regional_target,statewide_target
+0,Unknown / Unverified,False,0,0,0
+1,Cotton,True,60,240,1000
+2,Paddy,True,20,80,350
+3,Maize,True,15,60,250
+4,Chilli,True,15,60,250
+5,Groundnut,True,10,50,200
+6,Redgram,True,10,40,150
+7,Other crop,True,10,40,150
+8,Fallow,True,10,30,150

@@ -1,0 +1,7 @@
+method,ap_ood_pct,xj_ref_fpr_pct
+IsolationForest(cont=0.01),66.38,3.13
+IsolationForest(cont=0.05),100.0,12.11
+IsolationForest(cont=0.1),100.0,24.22
+Standardized_L2_p95,100.0,11.06
+PCA_ReconError_p95,100.0,11.06
+kNN_5_Dist_p95,100.0,32.15

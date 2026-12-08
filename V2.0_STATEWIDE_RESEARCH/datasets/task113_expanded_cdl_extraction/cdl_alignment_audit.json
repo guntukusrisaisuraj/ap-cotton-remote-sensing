@@ -1,0 +1,14 @@
+{
+  "source_zip": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\datasets\\task91E_usda_cdl_2024_native_10m\\raw\\2024_10m_cdls.zip",
+  "zip_member": "2024_10m_cdls.tif",
+  "crs": "EPSG:5070",
+  "matches_10km_crs": true,
+  "pixel_size_m": [
+    10.0,
+    10.0
+  ],
+  "shape": [
+    2000,
+    2000
+  ]
+}

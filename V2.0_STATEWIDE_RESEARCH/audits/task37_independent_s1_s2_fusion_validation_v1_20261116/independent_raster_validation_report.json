@@ -1,0 +1,13 @@
+{
+  "task36_checksums_ok": true,
+  "grid_match_exact": true,
+  "s2_74bands_preserved_exact": true,
+  "fused_band_count": 94,
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "tests_run": 2,
+  "tests_passed": true,
+  "protected_baseline_status": "PASS"
+}

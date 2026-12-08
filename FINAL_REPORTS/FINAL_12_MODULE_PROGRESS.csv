@@ -1,0 +1,13 @@
+Module_ID,Module_Name,Baseline_Percentage,Final_Verified_Percentage,Points_Gained,Implementation_Status,Test_Evidence,Remaining_Blockers
+M01,Grid & District Foundation,100,100,0,COMPLETE,28-district AP grid & API intact,None
+M02,Statewide Acquisition Engine,95,95,0,OPERATIONAL,Master CLI 7/7 PASS; 120GB/15MB/4-worker guards active,Global QA after task-11819 exits
+M03,Sentinel-2 Statewide Acquisition,60,60,0,IN_PROGRESS_TASK_11819,E2E-06 PASS (3439 COMPLETE_VALIDATED live),task-11819 running (1343 RETRY_PENDING) + 1854 PENDING + global QA NOT_RUN
+M04,Sentinel-1 SAR Auxiliary,70,70,0,SOFTWARE_READY_PILOT_ONLY,M04 3/3 PASS (Lee filter + UTM->EPSG:6933 + QC export),Pilot-only uncalibrated DN (20/1722 cells); no statewide SAR
+M05,48-Feature S2 Extraction,95,95,0,OPERATIONAL,12-mod verify + E2E canary 48-feat + 6 GLCM PASS,Full statewide extraction after M03 completes
+M06,Field-Boundary Ground Truth,55,55,0,SOFTWARE_READY_0_VERIFIED,M06 7/7 PASS (spatial QA + 28-district sampling),0 genuine verified VHR/GPS boundaries (EXT-01/02)
+M07,U-Net Field-Boundary Segmentation,80,80,0,TRAINING_NOT_READY,M07 7/7 + 3/3 PASS (UNet + optional CBAM-ASPP-UNet + 4GB VRAM est),0 verified masks; PyTorch/CUDA deferred during acquisition
+M08,Cotton Ground Truth Collection,85,85,0,OPERATIONAL_0_VERIFIED,E2E-01/05 + 5/5 exclusion + crop transitions PASS,0 genuine production verified cotton labels (EXT-01/02)
+M09,Cotton Classification Pipeline,75,85,10,MODEL_NOT_TRAINED,E2E 6/6 PASS (48-feat+GLCM wired + guarded RF/ET + raster writer),0 genuine verified labels; MODEL_NOT_TRAINED
+M10,Field-Wise Acreage Estimation,85,85,0,SOFTWARE_READY_NOT_AVAILABLE,M10 5/5 PASS (EPSG:6933 m2/ha/acres + overlap/dup + JSON/CSV),Requires trained M09 model; actual_cotton_acreage=NOT_AVAILABLE
+M11,Scientific Validation Protocol,85,85,0,PROTOCOL_READY_NOT_VALIDATED,M11 5/5 + E2E-02 PASS (10km block + 5km buffer + Wilson CI),0 independent eval samples; SCIENTIFICALLY_VALIDATED=False
+M12,Web Application,90,90,0,INTEGRATED_PROTOTYPE,tsc exit 0 + vite build 14.45s PASS; E2E pipeline card added,Port 8000 duplicate listeners (PID 20264/35780) awaiting cleanup approval

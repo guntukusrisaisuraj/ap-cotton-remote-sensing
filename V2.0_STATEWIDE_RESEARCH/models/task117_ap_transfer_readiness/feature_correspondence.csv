@@ -1,0 +1,5 @@
+feature_group,lubbock_20km,ap_pilot,compatible_directly,notes
+Optical Seasonal Bands,40 bands (4 windows x 10 S2 L2A bands),74 bands (S2 L2A Kharif/Rabi composites),False,Different seasonal windows & band count
+SAR Seasonal Bands,8 bands (4 windows x VV/VH RTC gamma0),20 bands (S1 GRD sigma0),False,gamma0 RTC vs sigma0 GRD backscatter
+Fused Stack,"48 bands (EPSG:5070, 10m)","94 bands (EPSG:6933, 10m)",False,"Different CRS, seasons, and SAR calibration"
+Engineered Spectral Indices,"NDVI, EVI, NDMI, NDWI, SAVI, BSI (W1-W4)",Proposed AP-native Kharif/Rabi indices,Formula-only,Formulas reusable; learned weights NOT transferable

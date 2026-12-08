@@ -1,0 +1,7 @@
+dataset_name,region,resolution_m
+Xinjiang Cotton Spectral Dataset (2020),"Xinjiang, China",10
+USDA NASS Cropland Data Layer (CDL),United States,30
+AgriFieldNet India,India,10
+"Zenodo India 10,000 Crop Field Boundaries",India (549 in AP),10
+"SICKLE (IIIT-Delhi, WACV 2024)",India (Cauvery Delta),10
+CropHarvest / Sen4AgriNet / ESA WorldCereal,Global / Europe,10

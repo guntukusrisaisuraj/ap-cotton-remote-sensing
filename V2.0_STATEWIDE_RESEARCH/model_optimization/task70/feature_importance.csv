@@ -1,0 +1,11 @@
+feature,importance_mean
+B8,0.0882
+Brightness,0.04773
+B2,0.02448
+B8_B3_ratio,0.01539
+GNDVI,0.01449
+NDWI,0.01277
+B4,0.00491
+B3,0.00246
+NDVI,-0.00105
+B4_B3_ratio,-0.00194

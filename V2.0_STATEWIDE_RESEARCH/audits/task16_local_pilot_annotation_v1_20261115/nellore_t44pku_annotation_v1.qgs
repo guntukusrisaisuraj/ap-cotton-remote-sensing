@@ -1,0 +1,10 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="nellore_t44pku_annotation_v1" version="3.44.15">
+  <title>Task 16 Manual Field-Boundary Annotation — NELLORE_T44PKU (EPSG:32644)</title>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <authid>EPSG:32644</authid>
+    </spatialrefsys>
+  </projectCrs>
+  <snapping-settings enabled="1" mode="2" type="2" tolerance="3.0" unit="1" intersection-snapping="1" avoid-overlap="1"/>
+</qgis>

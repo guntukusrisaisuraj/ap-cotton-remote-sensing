@@ -1,0 +1,11 @@
+feature,formula_consistent,note
+B2,True,Identical 10-feature formula
+B3,True,Identical 10-feature formula
+B4,True,Identical 10-feature formula
+B8,True,Identical 10-feature formula
+NDVI,True,Identical 10-feature formula
+NDWI,True,Identical 10-feature formula
+GNDVI,True,Identical 10-feature formula
+B8_B3_ratio,True,Identical 10-feature formula
+B4_B3_ratio,True,Identical 10-feature formula
+Brightness,True,Identical 10-feature formula

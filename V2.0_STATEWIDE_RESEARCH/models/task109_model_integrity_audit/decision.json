@@ -1,0 +1,10 @@
+{
+  "status": "FAIL_MODEL_OR_METRIC_IMPLEMENTATION",
+  "evidence": [
+    "Probability column handling is verified correct (classes_=[0, 1], pos_idx=1).",
+    "Label mapping is verified valid (CDL 2 = Cotton, CDL 1..60 excl. 2 = Non-Cotton Ag, others excluded).",
+    "However, model discrimination is below random chance: Validation ROC-AUC = 0.2671, Untouched Test ROC-AUC = 0.3705, Test Balanced Accuracy = 0.5010.",
+    "High Cotton F1 (0.9408) at threshold 0.10 is an artifact of 89.16% cotton class imbalance combined with predicting 99.5%+ of pixels as cotton (Non-Cotton Recall = 0.0065).",
+    "Therefore, the model is NOT ready for spatial inference."
+  ]
+}

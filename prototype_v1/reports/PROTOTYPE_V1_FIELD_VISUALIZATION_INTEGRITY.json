@@ -1,0 +1,70 @@
+{
+  "protected_artifacts": [
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\model_output\\cotton_spectral_random_forest.joblib",
+      "matches": true,
+      "sha256": "6b1509b73074a08c30b4d8d405280f0a7da1de386d6953a30af494cc1a67e832"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\ap_cotton_system\\dashboard\\app.py",
+      "matches": true,
+      "sha256": "96d37e25e7653e8b03ca597d894c9e064d46ddb3a290ccbbe2b7435061d70bcc"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\candidate_review_v1\\data\\review_database\\reviews.sqlite",
+      "matches": true,
+      "sha256": "ebd54f0f812166d262c43f407a831e3198b7972d817db9a829971497bc7aec30"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\candidate_review_v1\\outputs\\exports\\candidate_review.gpkg",
+      "matches": true,
+      "sha256": "5359842391b2195b041ec2158b897ad4e62c9052d314b3a59c97f07e09e873fb"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\ground_truth_v1_20261104\\outputs\\ap_ground_truth_reference.gpkg",
+      "matches": true,
+      "sha256": "6e30da08cbc119a70f1e3fbf4e86c7c4791cdbe281689868defc20e766a20579"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\ground_truth_v2_20261104\\database\\ground_truth_v2.sqlite",
+      "matches": true,
+      "sha256": "51a592497eb21ae6a9cee8af6988f728eb1175e4e4541f75cb4d4d7853038fe0"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\model\\central_asian_model_probability.tif",
+      "matches": true,
+      "sha256": "ad8b2cd91c6c54b2f1fbaf197093d95ddc8f8be0b1935bfbff8b36e3753d8e50"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\model\\central_asian_model_classification.tif",
+      "matches": true,
+      "sha256": "b23a8607bb5e859a5f3ecf3dc4e6e467b4a24059e394296de0af61bac8fe4cf3"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\candidate\\spectral_temporal_score.tif",
+      "matches": true,
+      "sha256": "c4e4ad257e5a1704ef4bc1f89bb553c055b7f46923dee5547fbb20421eb232ca"
+    },
+    {
+      "name": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\ndvi.tif",
+      "matches": true,
+      "sha256": "2bd4a6afd5e2d05ee8150b6d3381348995110eff83440e3be5b1e7ac0a4a1717"
+    },
+    {
+      "name": "master_dashboard_before_prototype_change",
+      "matches": true,
+      "sha256": "206fb1c601cf8544de29255b4483b479a000e41106c526d7ec08c3e2e50150d4"
+    }
+  ],
+  "protected_hashes_match": true,
+  "candidate_rows": 386,
+  "candidate_unique_ids": 386,
+  "ledger": {
+    "schema": "phase4_byte_ledger_v1",
+    "limit": 2147483648,
+    "accepted_bytes": 0,
+    "entries": []
+  },
+  "dashboard_http_status": 200,
+  "network_activity": "local dashboard health check only; no public requests or asset downloads"
+}

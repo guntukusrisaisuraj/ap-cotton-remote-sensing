@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:5070"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "block": "train_north_west",
+        "rows": "0..499",
+        "cols": "0..249"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "block": "val_north_east",
+        "rows": "0..499",
+        "cols": "750..999"
+      },
+      "geometry": null
+    }
+  ]
+}

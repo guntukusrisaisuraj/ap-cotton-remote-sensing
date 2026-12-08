@@ -1,0 +1,5 @@
+dataset_name,total_records,passed_verified_count,rejected_or_quarantined_count,G1_missing_coordinates_or_geometry,G2_invalid_polygon_topology,G3_duplicate_samples,G4_unsupported_or_unverified_crop_label,G5_missing_date_or_source_provenance,G6_incorrect_or_missing_crs,G7_outside_andhra_pradesh_boundary,G8_spatial_split_leakage,G9_unmatched_seasonal_imagery_window
+cotton_samples_xinjiang_2983,2983,0,2983,0,0,1,2983,2983,0,2983,0,2983
+prototype_v1_candidates_386,386,0,386,0,0,20,386,386,0,258,0,258
+ap_ground_truth_template_2,2,0,2,0,0,0,2,0,0,0,0,0
+diagnostic_9_gate_stress_test,7,0,7,1,1,2,1,1,7,1,3,3

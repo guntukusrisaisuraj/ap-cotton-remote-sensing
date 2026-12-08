@@ -1,0 +1,9 @@
+{
+  "product": "ESA WorldCereal 2021 v100",
+  "license": "CC BY 4.0",
+  "resolution_m": 10,
+  "year": 2021,
+  "gee_collection": "ESA/WorldCereal/2021/MODELS/v100",
+  "zenodo_distribution": "Large Agro-Ecological Zone (AEZ) archives (not downloaded)",
+  "cotton_class_present": false
+}

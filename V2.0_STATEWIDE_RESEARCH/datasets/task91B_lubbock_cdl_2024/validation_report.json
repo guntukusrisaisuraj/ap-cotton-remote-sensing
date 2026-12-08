@@ -1,0 +1,10 @@
+{
+  "status": "REJECTED_RESOLUTION",
+  "resolution_m": [
+    30.0,
+    30.0
+  ],
+  "crs": "EPSG:5070",
+  "source_url": "https://nassgeodata.gmu.edu/webservice/nass_data_cache/CDL_2024_clip_20261117010505_1349984184.tif",
+  "retrieved_utc": "2026-11-17T06:07:36.407306+00:00"
+}

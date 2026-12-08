@@ -1,0 +1,7 @@
+sensor,resolution_m,bands,access_type,cost,registration
+Sentinel-2 L2A (ESA Copernicus),10.0,"B2,B3,B4,B8 (10m); B5,B6,B7,B8A,B11,B12 (20m)",FREE_DOWNLOADABLE,$0,Copernicus / AWS STAC / GEE
+Sentinel-1 GRD SAR (ESA Copernicus),10.0,"VV, VH",FREE_DOWNLOADABLE,$0,Copernicus / GEE
+Resourcesat-2/2A LISS-III (ISRO Bhoonidhi),23.5,"G, R, NIR, SWIR",FREE_DOWNLOADABLE,$0,Bhoonidhi Portal Registration
+Resourcesat-2/2A AWiFS (ISRO Bhoonidhi),56.0,"G, R, NIR, SWIR",FREE_DOWNLOADABLE,$0,Bhoonidhi Portal Registration
+Bhuvan High-Res WMS (NRSC),2.5,RGB (Visualization),FREE_VISUALIZATION_ONLY,$0 (No raw download),Public WMS
+Cartosat-2S / 3 (NRSC),0.65,PAN / MX,PAID_OR_GOVT_RESTRICTED,Commercial / Institutional,NRSC Data Centre

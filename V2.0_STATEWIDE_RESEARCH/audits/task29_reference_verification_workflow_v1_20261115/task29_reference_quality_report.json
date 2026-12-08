@@ -1,0 +1,12 @@
+{
+  "grid_id": "AP_GRID_10K_R075_C073",
+  "total_polygons": 15,
+  "unique_polygon_ids": 15,
+  "valid_geometries": 15,
+  "duplicate_geometries": 0,
+  "crs": "EPSG:6933",
+  "accepted_count": 0,
+  "rejected_count": 0,
+  "uncertain_count": 0,
+  "unreviewed_count": 15
+}

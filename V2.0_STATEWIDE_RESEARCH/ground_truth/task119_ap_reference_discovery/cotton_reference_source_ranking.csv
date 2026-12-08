@@ -1,0 +1,4 @@
+rank,source,score,reason
+1,AP Digital Crop Survey (e-Panta / e-Crop),9.5,Direct AP parcel-level Kharif/Rabi cotton identity
+2,MNCFC FASAL / NRSC KrishiMapper,8.5,Authoritative geo-tagged cotton ground-truth points
+3,DES AgData District Statistics,3.0,Public district totals only; not pixel-level

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Task 49B — Primary Pilot Sequential Human Review (15 Polygons)</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; background: #0f172a; color: #e2e8f0; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.5rem; margin-bottom: 1rem; }
+  label { display: block; margin-top: 0.75rem; font-weight: 600; }
+  select, textarea, input { width: 100%; padding: 0.5rem; margin-top: 0.25rem; background: #0f172a; color: #e2e8f0; border: 1px solid #475569; border-radius: 6px; }
+  button { margin-top: 1rem; padding: 0.6rem 1.2rem; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; }
+  .btn-primary { background: #10b981; color: #062e22; }
+  .btn-sec { background: #334155; color: #e2e8f0; margin-right: 0.5rem; }
+</style>
+</head>
+<body>
+<h1>Task 49B — Primary Pilot Sequential Human Review (AP_GRID_10K_R075_C073)</h1>
+<p>Sequential human-in-the-loop review for <code>POLY_01</code> through <code>POLY_15</code>. Progress is saved in browser storage and exportable as JSON.</p>
+<div class="card" id="app"></div>
+<script>
+const initialData = [{"pilot_poly_id": "POLY_01", "area_ha": 0.16, "boundary_status": "ACCEPT_FIELD_BOUNDARY", "crop_identity": "COTTON (PENDING_EVIDENCE)", "review_date": "2026-11-16T08:31:49+05:30", "confidence_level": "LOW", "evidence_notes": "Boundary accepted by human reviewer; crop identity COTTON marked PENDING_EVIDENCE (no verified 2024-25 field/photo evidence).", "evidence_status": "PENDING_EVIDENCE", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_02", "area_ha": 0.0668, "boundary_status": "NEEDS_HIGH_RESOLUTION", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "2026-11-16T16:21:17+05:30", "confidence_level": "LOW", "evidence_notes": "Very small parcel (0.0668 ha, <7 Sentinel-2 10m pixels) with substantial mixed-pixel and boundary uncertainty; higher-resolution imagery and independent field verification required.", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_03", "area_ha": 0.1252, "boundary_status": "NEEDS_HIGH_RESOLUTION", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "2026-11-16T16:23:46+05:30", "confidence_level": "LOW", "evidence_notes": "Small parcel (0.1252 ha, ~12.5 Sentinel-2 10m pixels) with potential mixed-pixel boundary effects; higher-resolution imagery or independent field evidence required.", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_04", "area_ha": 0.3469, "boundary_status": "NEEDS_HIGH_RESOLUTION", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "2026-11-16T16:27:07+05:30", "confidence_level": "LOW", "evidence_notes": "Historical boundary (2019-2021, 0.3469 ha) not independently confirmed against 2024-25 imagery; no field-visit photos or high-resolution imagery available.", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_05", "area_ha": 0.2025, "boundary_status": "NEEDS_HIGH_RESOLUTION", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "2026-11-16T16:28:58+05:30", "confidence_level": "LOW", "evidence_notes": "Historical boundary (2019-2021, 0.2025 ha) not independently verified against 2024-25 imagery; no field-visit photos or high-resolution imagery available.", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_06", "area_ha": 0.0497, "boundary_status": "PENDING_HUMAN_CONFIRMATION", "crop_identity": "COTTON (PENDING_HUMAN_CONFIRMATION)", "review_date": "", "confidence_level": "LOW", "evidence_notes": "Previously proposed NEEDS_HIGH_RESOLUTION / COTTON (LOW); awaiting explicit human confirmation.", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_07", "area_ha": 0.0982, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_08", "area_ha": 0.1258, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_09", "area_ha": 0.0813, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_10", "area_ha": 0.3905, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_11", "area_ha": 0.0722, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_12", "area_ha": 0.0718, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_13", "area_ha": 0.0753, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_14", "area_ha": 0.0905, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}, {"pilot_poly_id": "POLY_15", "area_ha": 0.0886, "boundary_status": "UNREVIEWED", "crop_identity": "UNKNOWN_UNVERIFIED", "review_date": "", "confidence_level": "", "evidence_notes": "", "evidence_status": "UNVERIFIED", "training_eligibility": "EXCLUDED"}];
+let data = JSON.parse(localStorage.getItem('task49b_review') || 'null') || initialData;
+let idx = data.findIndex(r => r.boundary_status === 'UNREVIEWED' || r.boundary_status === 'PENDING_HUMAN_CONFIRMATION');
+if (idx < 0) idx = 0;
+
+function render() {
+  const r = data[idx];
+  document.getElementById('app').innerHTML = `
+    <h2>${r.pilot_poly_id} (${idx + 1} of ${data.length})</h2>
+    <p><strong>Area:</strong> ${r.area_ha} ha | <strong>Current Status:</strong> ${r.boundary_status} | <strong>Crop:</strong> ${r.crop_identity}</p>
+    <p><strong>Evidence:</strong> Sentinel-2 74-band seasonal composites & Sentinel-1 VV/VH 94-band stack available for AP_GRID_10K_R075_C073. No verified 2024-25 field-visit photos.</p>
+    <label>Boundary Decision</label>
+    <select id="b_dec">
+      <option value="ACCEPT_FIELD_BOUNDARY">ACCEPT_FIELD_BOUNDARY</option>
+      <option value="REJECT_FIELD_BOUNDARY">REJECT_FIELD_BOUNDARY</option>
+      <option value="UNCERTAIN">UNCERTAIN</option>
+      <option value="NEEDS_HIGH_RESOLUTION">NEEDS_HIGH_RESOLUTION</option>
+    </select>
+    <label>Crop Identity</label>
+    <select id="c_id">
+      <option value="UNKNOWN_UNVERIFIED">UNKNOWN_UNVERIFIED</option>
+      <option value="COTTON">COTTON</option><option value="PADDY">PADDY</option>
+      <option value="MAIZE">MAIZE</option><option value="CHILLI">CHILLI</option>
+      <option value="GROUNDNUT">GROUNDNUT</option><option value="REDGRAM">REDGRAM</option>
+      <option value="OTHER_CROP">OTHER_CROP</option><option value="FALLOW">FALLOW</option>
+    </select>
+    <label>Confidence</label>
+    <select id="conf"><option value="LOW">LOW</option><option value="MEDIUM">MEDIUM</option><option value="HIGH">HIGH</option></select>
+    <label>Evidence Notes</label>
+    <textarea id="notes" rows="3">${r.evidence_notes || ''}</textarea>
+    <button class="btn-sec" onclick="idx = Math.max(0, idx-1); render()">Previous</button>
+    <button class="btn-primary" onclick="saveAndNext()">Confirm & Save</button>
+    <button class="btn-sec" onclick="exportJson()">Export JSON</button>
+  `;
+}
+function saveAndNext() {
+  data[idx].boundary_status = document.getElementById('b_dec').value;
+  data[idx].crop_identity = document.getElementById('c_id').value;
+  data[idx].confidence_level = document.getElementById('conf').value;
+  data[idx].evidence_notes = document.getElementById('notes').value;
+  data[idx].review_date = new Date().toISOString();
+  localStorage.setItem('task49b_review', JSON.stringify(data));
+  if (idx < data.length - 1) idx++;
+  render();
+}
+function exportJson() {
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'task49b_decisions.json'; a.click();
+}
+render();
+</script>
+</body>
+</html>

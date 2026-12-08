@@ -1,0 +1,11 @@
+{
+  "exact_aoi_geometry": "READY",
+  "sentinel2_w1": "READY",
+  "sentinel2_w2": "READY",
+  "sentinel2_w3": "READY",
+  "sentinel2_w4": "READY",
+  "74_band_configuration": "READY",
+  "planetscope_archive": "PENDING_APPROVAL",
+  "reference_polygon_temporal_compatibility": "REQUIRES_MANUAL_REVIEW",
+  "final_acquisition_status": "READY_FOR_CONTROLLED_ACQUISITION_AWAITING_APPROVAL"
+}

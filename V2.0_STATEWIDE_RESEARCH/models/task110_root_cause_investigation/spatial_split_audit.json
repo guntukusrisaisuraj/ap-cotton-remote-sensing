@@ -1,0 +1,36 @@
+{
+  "train": {
+    "n": 2129,
+    "cotton_n": 1820,
+    "non_cotton_n": 309,
+    "cotton_pct": 85.48614372945045,
+    "row_min": 0,
+    "row_max": 282,
+    "col_min": 16,
+    "col_max": 805
+  },
+  "val": {
+    "n": 5000,
+    "cotton_n": 4851,
+    "non_cotton_n": 149,
+    "cotton_pct": 97.02,
+    "row_min": 18,
+    "row_max": 282,
+    "col_min": 806,
+    "col_max": 1074
+  },
+  "test": {
+    "n": 10000,
+    "cotton_n": 8916,
+    "non_cotton_n": 1084,
+    "cotton_pct": 89.16,
+    "row_min": 783,
+    "row_max": 1065,
+    "col_min": 105,
+    "col_max": 1074
+  },
+  "north_south_gap_px": 501,
+  "north_south_gap_km": 5.01,
+  "train_val_spatially_separated": false,
+  "train_val_note": "Train and Val are both sampled from the northern region (rows 0..499) without a spatial buffer between them."
+}

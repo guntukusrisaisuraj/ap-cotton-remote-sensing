@@ -1,0 +1,6 @@
+timestamp,pilot_poly_id,boundary_status,crop_identity,confidence_level,evidence_notes
+2026-11-16T08:31:49+05:30,POLY_01,ACCEPT_FIELD_BOUNDARY,COTTON (PENDING_EVIDENCE),LOW,"Boundary accepted by human reviewer; crop identity COTTON marked PENDING_EVIDENCE (no verified 2024-25 field/photo evidence)."
+2026-11-16T16:21:17+05:30,POLY_02,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,LOW,"Very small parcel (0.0668 ha, <7 Sentinel-2 10m pixels) with substantial mixed-pixel and boundary uncertainty; higher-resolution imagery and independent field verification required."
+2026-11-16T16:23:46+05:30,POLY_03,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,LOW,"Small parcel (0.1252 ha, ~12.5 Sentinel-2 10m pixels) with potential mixed-pixel boundary effects; higher-resolution imagery or independent field evidence required."
+2026-11-16T16:27:07+05:30,POLY_04,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,LOW,"Historical boundary (2019-2021, 0.3469 ha) not independently confirmed against 2024-25 imagery; no field-visit photos or high-resolution imagery available."
+2026-11-16T16:28:58+05:30,POLY_05,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,LOW,"Historical boundary (2019-2021, 0.2025 ha) not independently verified against 2024-25 imagery; no field-visit photos or high-resolution imagery available."

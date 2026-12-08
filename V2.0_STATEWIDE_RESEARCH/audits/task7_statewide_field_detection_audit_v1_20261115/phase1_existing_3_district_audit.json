@@ -1,0 +1,41 @@
+{
+  "generated_at_utc": "2026-11-15T13:46:57.569034+00:00",
+  "currently_implemented_3_districts": [
+    {
+      "district_name": "YSR Kadapa",
+      "implementation_scope": "V1 experimental model polygons (13) + V2 74-band 10m pilot stack (T43PHS, 128x128) + 127 unverified scouting waypoints",
+      "verified_agricultural_field_polygons": 0
+    },
+    {
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "implementation_scope": "V1 experimental model polygons (36) + V2 74-band 10m pilot stack (T44PKU, 128x128) + 26 unverified scouting waypoints",
+      "verified_agricultural_field_polygons": 0
+    },
+    {
+      "district_name": "Kurnool",
+      "implementation_scope": "V2 Phase 1G dry-run workflow (execute_phase1g_kurnool_dry_run.py) \u2014 pre-export dry run only, 0 local GeoTIFFs, 0 model polygons",
+      "verified_agricultural_field_polygons": 0
+    }
+  ],
+  "experimental_model_polygons_total": 49,
+  "experimental_model_polygons_by_district": {
+    "Sri Potti Sriramulu Nellore": 44,
+    "YSR Kadapa": 5
+  },
+  "kadapa_v2_stack": {
+    "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\KADAPA_PILOT_T43PHS\\KADAPA_PILOT_T43PHS_multitemporal_10m_stack.tif",
+    "crs": "EPSG:32643",
+    "bands": 74,
+    "width": 128,
+    "height": 128,
+    "dtype": "float32"
+  },
+  "nellore_v2_stack": {
+    "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\NELLORE_PILOT_T44PLA\\NELLORE_PILOT_T44PLA_multitemporal_10m_stack.tif",
+    "crs": "EPSG:32644",
+    "bands": 74,
+    "width": 128,
+    "height": 128,
+    "dtype": "float32"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "grid_id": "AP_GRID_10K_R075_C073",
+  "seasonal_outputs_present": true,
+  "stack_exists": true,
+  "dimensions_1000x1000": true,
+  "band_count_74": true,
+  "crs_epsg6933": true,
+  "nodata_minus9999": true,
+  "dtype_float32": true,
+  "sha256_mismatches": [],
+  "gee_task_ids": {
+    "W1_JUN_JUL": "WFBJJDYKVYWZWD7HMWWSR76O",
+    "W2_AUG_SEP": "XGWA77NYD4ECGUJPRYSMQ6K6",
+    "W3_OCT_NOV": "YM6CRC65LZEEPRHQP3KRV5W7",
+    "W4_DEC_JAN": "EU2BYDMQPWYL44MA7KUJ674B"
+  },
+  "stack_bounds_epsg6933": [
+    8129999.999999999,
+    2339999.9999999995,
+    8139999.999999999,
+    2350000.0000000005
+  ]
+}

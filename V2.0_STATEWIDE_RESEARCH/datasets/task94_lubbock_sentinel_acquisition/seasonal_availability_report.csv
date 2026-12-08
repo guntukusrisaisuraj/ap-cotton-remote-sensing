@@ -1,0 +1,9 @@
+window,collection,scenes_found
+W1_JUN_JUL,sentinel-1-grd,15
+W1_JUN_JUL,sentinel-2-l2a,48
+W2_AUG_SEP,sentinel-1-grd,19
+W2_AUG_SEP,sentinel-2-l2a,46
+W3_OCT_NOV,sentinel-1-grd,17
+W3_OCT_NOV,sentinel-2-l2a,50
+W4_DEC_JAN,sentinel-1-grd,15
+W4_DEC_JAN,sentinel-2-l2a,50

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HighResolutionImageryMetadata",
+  "type": "object",
+  "required": [
+    "image_id",
+    "provider",
+    "product_level",
+    "acquisition_date",
+    "crs",
+    "pixel_resolution_m",
+    "band_names",
+    "radiometric_scale_factor",
+    "nodata_value"
+  ],
+  "properties": {
+    "image_id": { "type": "string" },
+    "provider": { "type": "string" },
+    "product_level": { "type": "string" },
+    "acquisition_date": { "type": "string", "format": "date" },
+    "crs": { "type": "string" },
+    "pixel_resolution_m": { "type": "number", "minimum": 0.1, "maximum": 10.0 },
+    "band_names": { "type": "array", "items": { "type": "string" }, "minItems": 3 },
+    "radiometric_scale_factor": { "type": "number", "exclusiveMinimum": 0 },
+    "nodata_value": { "type": "number" },
+    "cloud_cover_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+    "quality_mask_path": { "type": ["string", "null"] }
+  }
+}

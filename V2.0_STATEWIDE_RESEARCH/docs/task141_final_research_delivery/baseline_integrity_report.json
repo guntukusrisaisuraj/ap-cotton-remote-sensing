@@ -1,0 +1,461 @@
+{
+  "total": 113,
+  "matched": 113,
+  "mismatched": [],
+  "missing": [],
+  "status": "PASS",
+  "files": [
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\candidate_review_v1\\outputs\\exports\\candidate_review.gpkg",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\prototype_v1\\outputs\\PROTOTYPE_V1_CANDIDATES.csv",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\candidate_review_v1\\outputs\\exports\\candidate_field_metrics.csv",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\candidate_review_v1\\data\\review_database\\reviews.sqlite",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\ground_truth_v2_20261104\\database\\ground_truth_v2.sqlite",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\model_output\\cotton_spectral_random_forest.joblib",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\model_output\\evaluation_report.json",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\data\\reference_boundaries\\andhra_pradesh_districts_geoboundaries_2021.geojson",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\data\\reference_boundaries\\andhra_pradesh_state_geoboundaries_2021.geojson",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\prototype_v1\\outputs\\candidate_point_validation.json",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\dashboard\\app.py",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\candidate\\spectral_candidate_class.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\candidate\\spectral_temporal_score.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\evi.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\ndbi.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\ndre.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\ndvi.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\ndwi_gao.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\ndwi_mcfeeters.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\indices\\savi.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\model\\central_asian_model_classification.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\model\\central_asian_model_probability.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\evi_trend.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndbi_trend.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndre_trend.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndvi_trend.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_gao_trend.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\ndwi_mcfeeters_trend.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_auc.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_cv.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_delta_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_max.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_mean.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_median.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_min.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_n_valid.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_range.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_roc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_rtc_last.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_sd.tif",
+      "status": "MATCH"
+    },
+    {
+      "path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\experimental_sentinel2_detection\\pilot_outputs\\temporal\\savi_trend.tif",
+      "status": "MATCH"
+    }
+  ]
+}

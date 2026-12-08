@@ -1,0 +1,16 @@
+{
+  "original_script": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\02_train_baseline.py",
+  "original_usable_rows": 2983,
+  "original_train_rows": 2386,
+  "original_test_rows": 597,
+  "split_reconstructed": true,
+  "split_params": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  },
+  "reproduced_accuracy": 0.9481,
+  "recorded_accuracy_in_eval_report": 0.9011725293132329,
+  "leakage_into_597_holdout": false,
+  "conclusion": "Original baseline was trained on the exact same 80% training partition (2,387 rows) and NOT on the 597-sample holdout set. Task 46's discrepancy was due to feature-set/hyperparameter differences."
+}

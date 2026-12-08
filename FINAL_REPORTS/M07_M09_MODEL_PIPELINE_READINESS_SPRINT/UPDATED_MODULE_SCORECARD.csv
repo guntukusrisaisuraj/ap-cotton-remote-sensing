@@ -1,0 +1,13 @@
+Module_ID,Module_Name,Previous_Score,New_Score,Points_Gained,Status
+M01,Grid & District Foundation,100,100,0,COMPLETE
+M02,Statewide Acquisition Engine,100,100,0,COMPLETE_VERIFIED
+M03,Sentinel-2 Statewide Acquisition,70,70,0,IN_PROGRESS_TASK_11819
+M04,Sentinel-1 SAR Auxiliary,90,90,0,SOFTWARE_READY_PILOT_ONLY
+M05,48-Feature S2 Extraction,100,100,0,COMPLETE_VERIFIED
+M06,Field-Boundary Ground Truth,90,90,0,SOFTWARE_READY_0_VERIFIED
+M07,U-Net Field-Boundary Segmentation,85,90,5,TRAINING_NOT_READY
+M08,Cotton Ground Truth Collection,95,95,0,OPERATIONAL_0_VERIFIED
+M09,Cotton Classification Pipeline,95,100,5,COMPLETE_SOFTWARE_MODEL_NOT_TRAINED
+M10,Field-Wise & Statewide Acreage Estimation,100,100,0,COMPLETE_SOFTWARE_NOT_AVAILABLE
+M11,Scientific Validation Protocol,100,100,0,COMPLETE_SOFTWARE_NOT_VALIDATED
+M12,Web Application,100,100,0,COMPLETE_VERIFIED

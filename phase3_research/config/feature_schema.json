@@ -1,0 +1,17 @@
+{
+  "schema_version": "ap_cotton_field_features_v1",
+  "target": "normalized_label",
+  "excluded_from_training": ["field_id", "district", "crop_season", "observation_date", "source_name", "verification_method", "reviewer_id", "confidence", "license", "research_use", "evidence_description", "geometry", "split"],
+  "spectral_date_features": ["B2", "B3", "B4", "B5", "B8", "B8A", "B11", "B12", "NDVI", "EVI", "SAVI", "NDWI_Gao", "NDWI_McFeeters", "NDRE", "NDBI"],
+  "temporal_features": ["NDVI_mean", "NDVI_median", "NDVI_min", "NDVI_max", "NDVI_sd", "NDVI_range", "NDVI_auc", "NDVI_trend", "NDVI_n_valid", "EVI_mean", "EVI_max", "EVI_auc", "NDRE_mean", "NDRE_max", "NDRE_auc", "NDWI_Gao_mean", "NDBI_mean"],
+  "minimum_valid_observations": 3,
+  "reflection_scale": 10000,
+  "spatial_resolution_m": 20,
+  "mask": "SCL keep classes 4,5,6; exclude nodata/cloud/shadow/cirrus/snow",
+  "scl_mask_policy": {
+    "keep_classes": [4, 5, 6],
+    "cloud_classes": [8, 9, 10],
+    "shadow_classes": [3],
+    "other_excluded_classes": [0, 1, 2, 7, 11]
+  }
+}

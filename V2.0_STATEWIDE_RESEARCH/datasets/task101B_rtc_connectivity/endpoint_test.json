@@ -1,0 +1,29 @@
+{
+  "outcome": "A_RTC_DISCOVERY_REACHABLE_AND_CANDIDATES_FOUND",
+  "tests": [
+    {
+      "window": "W1_JUN_JUL",
+      "status": 200,
+      "elapsed_s": 0.88,
+      "found": 2
+    },
+    {
+      "window": "W2_AUG_SEP",
+      "status": 200,
+      "elapsed_s": 0.64,
+      "found": 2
+    },
+    {
+      "window": "W3_OCT_NOV",
+      "status": 200,
+      "elapsed_s": 0.58,
+      "found": 2
+    },
+    {
+      "window": "W4_DEC_JAN",
+      "status": 200,
+      "elapsed_s": 0.62,
+      "found": 2
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "total_grid_cells": 1872,
+  "cell_size_m": 10000.0,
+  "crs": "EPSG:6933",
+  "duplicate_grid_ids": 0,
+  "total_grid_area_km2": 187200.0,
+  "gpkg_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\audits\\task11_independent_boundary_and_grid_preparation_v1_20261115\\ap_statewide_10km_equal_area_grid_epsg6933.gpkg",
+  "validation_status": "PASS"
+}

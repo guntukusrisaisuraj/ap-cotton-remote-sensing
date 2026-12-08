@@ -1,0 +1,1 @@
+{"build_command": "tsc -b && vite build", "exit_code": 0, "modules_transformed": 1598, "build_time_s": 9.95, "status": "PASS"}

@@ -1,0 +1,21 @@
+{
+  "raster_path": "V2.0_STATEWIDE_RESEARCH\\controlled_acquisitions\\task20_primary_pilot_R075_C073_20261115\\AP_GRID_10K_R075_C073_74band_feature_stack.tif",
+  "crs": "EPSG:6933",
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "resolution_m": [
+    10.0,
+    10.00000000000093
+  ],
+  "band_count": 74,
+  "bounds": [
+    8129999.999999999,
+    2339999.9999999995,
+    8139999.999999999,
+    2350000.0000000005
+  ],
+  "nodata": -9999.0,
+  "status": "PASS"
+}

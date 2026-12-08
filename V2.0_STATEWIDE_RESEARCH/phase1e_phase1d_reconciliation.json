@@ -1,0 +1,345 @@
+{
+  "audit_version": "2.0.0-phase1e-scientific-audit",
+  "audit_timestamp_utc": "2026-11-10T12:25:00+00:00",
+  "manifest_id": "PHASE1E_AP_COTTON_V2_PILOT_MANIFEST_001",
+  "manifest_sha256": "021f6ac740f36c2013f9dbd1942086db1fd0f20bc93464bd02b026488b76ac2f",
+  "phase1d_recommended_json_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\geospatial\\outputs\\phase1d_ee_preflight_recommended_tiles.json",
+  "phase1d_recommended_timestamp_utc": "2026-11-10T11:28:18.195927+00:00",
+  "phase1e_suitability_json_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\geospatial\\outputs\\phase1e_temporal_suitability.json",
+  "phase1e_suitability_timestamp_utc": "2026-11-10T12:09:06.341839+00:00",
+  "all_5_tiles_phase1d_vs_phase1e_full_window_identical": true,
+  "all_5_tiles_subwindow_scene_partition_exact": true,
+  "all_5_tiles_subwindow_mean_obs_additive_within_rounding": true,
+  "reconciled_tiles": {
+    "AP_TILE_R0036_C0019": {
+      "tile_id": "AP_TILE_R0036_C0019",
+      "district_name": "Kurnool",
+      "actual_tile_area_epsg6933_ha": 10000.0,
+      "phase1d_live_json_metrics": {
+        "timestamp_utc": "2026-11-10T11:28:18.195927+00:00",
+        "date_window": "2024-09-01..2024-11-30 (ee.Filter.date('2024-09-01', '2024-11-30') in Phase 1D vs '2024-12-01' in Phase 1E; zero scenes on 2024-11-30 so granule sets are identical)",
+        "scene_count": 15,
+        "unique_acquisition_date_count": 8,
+        "max_temporal_gap_days": 25,
+        "clear_pixel_coverage_fraction": 1.0,
+        "mean_usable_clear_observations_per_pixel": 8.49,
+        "cloud_pct_min": 0.37,
+        "cloud_pct_median": 27.34,
+        "cloud_pct_max": 58.6
+      },
+      "phase1e_full_window_ref_metrics": {
+        "timestamp_utc": "2026-11-10T12:09:06.341839+00:00",
+        "query_mode": "LIVE_EE_SUBWINDOW_QUERY",
+        "scene_count": 15,
+        "unique_acquisition_date_count": 8,
+        "max_temporal_gap_days": 25,
+        "max_window_gap_days": 25,
+        "leading_gap_days": 18,
+        "trailing_gap_days": 2,
+        "clear_pixel_coverage_fraction": 1.0,
+        "mean_usable_clear_observations_per_pixel": 8.49,
+        "cloud_pct_min": 0.37,
+        "cloud_pct_median": 27.34,
+        "cloud_pct_max": 58.6
+      },
+      "phase1e_subwindow_partition_verification": {
+        "window_a_scene_count": 5,
+        "window_b_scene_count": 10,
+        "scene_count_sum_equals_full": true,
+        "scene_sets_disjoint": true,
+        "scene_sets_union_equals_full": true,
+        "window_a_unique_dates": 3,
+        "window_b_unique_dates": 5,
+        "unique_dates_sum_equals_full": true,
+        "date_sets_disjoint": true,
+        "date_sets_union_equals_full": true,
+        "window_a_clear_coverage": 0.999884,
+        "window_b_clear_coverage": 1.0,
+        "full_window_clear_coverage": 1.0,
+        "clear_coverage_union_inequality_holds": true,
+        "window_a_mean_usable_obs": 2.11,
+        "window_b_mean_usable_obs": 6.39,
+        "sum_of_subwindow_mean_usable_obs": 8.5,
+        "full_window_mean_usable_obs": 8.49,
+        "additivity_rounding_delta": 0.01,
+        "additivity_verified_within_0_01_rounding": true
+      },
+      "phase1d_json_vs_phase1e_full_window_exact_match": true,
+      "earlier_offline_markdown_report_discrepancy_explanation": {
+        "stale_markdown_values_in_PHASE_1E_EXPORT_PREPARATION_REPORT_md": {
+          "clear_coverage": 1.0,
+          "mean_usable_obs": 6.1404
+        },
+        "actual_live_ee_values": {
+          "clear_coverage": 1.0,
+          "mean_usable_obs": 8.49
+        },
+        "root_cause": "docs/PHASE_1E_EXPORT_PREPARATION_REPORT.md was written at 11:41:59Z during the offline sandbox implementation step before the user ran `phase1e-prepare --enable-live-ee` in authenticated PowerShell at 12:09:06Z. Furthermore, that markdown table cited pre-refresh summary numbers, whereas BOTH the actual live Phase 1D JSON (`phase1d_ee_preflight_recommended_tiles.json` at 11:28:18Z) and the live Phase 1E JSON (`phase1e_temporal_suitability.json` at 12:09:06Z) executed identical `ee.Reducer.mean()` queries in `EPSG:32644` at `scale=20` and produced 100% identical FULL_WINDOW_REF results."
+      }
+    },
+    "AP_TILE_R0046_C0034": {
+      "tile_id": "AP_TILE_R0046_C0034",
+      "district_name": "Guntur",
+      "actual_tile_area_epsg6933_ha": 10000.0,
+      "phase1d_live_json_metrics": {
+        "timestamp_utc": "2026-11-10T11:28:18.195927+00:00",
+        "date_window": "2024-09-01..2024-11-30 (ee.Filter.date('2024-09-01', '2024-11-30') in Phase 1D vs '2024-12-01' in Phase 1E; zero scenes on 2024-11-30 so granule sets are identical)",
+        "scene_count": 16,
+        "unique_acquisition_date_count": 16,
+        "max_temporal_gap_days": 10,
+        "clear_pixel_coverage_fraction": 0.999432,
+        "mean_usable_clear_observations_per_pixel": 8.53,
+        "cloud_pct_min": 0.15,
+        "cloud_pct_median": 24.86,
+        "cloud_pct_max": 47.82
+      },
+      "phase1e_full_window_ref_metrics": {
+        "timestamp_utc": "2026-11-10T12:09:06.341839+00:00",
+        "query_mode": "LIVE_EE_SUBWINDOW_QUERY",
+        "scene_count": 16,
+        "unique_acquisition_date_count": 16,
+        "max_temporal_gap_days": 10,
+        "max_window_gap_days": 18,
+        "leading_gap_days": 18,
+        "trailing_gap_days": 2,
+        "clear_pixel_coverage_fraction": 0.999432,
+        "mean_usable_clear_observations_per_pixel": 8.53,
+        "cloud_pct_min": 0.15,
+        "cloud_pct_median": 24.86,
+        "cloud_pct_max": 47.82
+      },
+      "phase1e_subwindow_partition_verification": {
+        "window_a_scene_count": 5,
+        "window_b_scene_count": 11,
+        "scene_count_sum_equals_full": true,
+        "scene_sets_disjoint": true,
+        "scene_sets_union_equals_full": true,
+        "window_a_unique_dates": 5,
+        "window_b_unique_dates": 11,
+        "unique_dates_sum_equals_full": true,
+        "date_sets_disjoint": true,
+        "date_sets_union_equals_full": true,
+        "window_a_clear_coverage": 0.992948,
+        "window_b_clear_coverage": 0.999047,
+        "full_window_clear_coverage": 0.999432,
+        "clear_coverage_union_inequality_holds": true,
+        "window_a_mean_usable_obs": 2.43,
+        "window_b_mean_usable_obs": 6.1,
+        "sum_of_subwindow_mean_usable_obs": 8.53,
+        "full_window_mean_usable_obs": 8.53,
+        "additivity_rounding_delta": 0.0,
+        "additivity_verified_within_0_01_rounding": true
+      },
+      "phase1d_json_vs_phase1e_full_window_exact_match": true,
+      "earlier_offline_markdown_report_discrepancy_explanation": {
+        "stale_markdown_values_in_PHASE_1E_EXPORT_PREPARATION_REPORT_md": {
+          "clear_coverage": 1.0,
+          "mean_usable_obs": 9.2994
+        },
+        "actual_live_ee_values": {
+          "clear_coverage": 0.999432,
+          "mean_usable_obs": 8.53
+        },
+        "root_cause": "docs/PHASE_1E_EXPORT_PREPARATION_REPORT.md was written at 11:41:59Z during the offline sandbox implementation step before the user ran `phase1e-prepare --enable-live-ee` in authenticated PowerShell at 12:09:06Z. Furthermore, that markdown table cited pre-refresh summary numbers, whereas BOTH the actual live Phase 1D JSON (`phase1d_ee_preflight_recommended_tiles.json` at 11:28:18Z) and the live Phase 1E JSON (`phase1e_temporal_suitability.json` at 12:09:06Z) executed identical `ee.Reducer.mean()` queries in `EPSG:32644` at `scale=20` and produced 100% identical FULL_WINDOW_REF results."
+      }
+    },
+    "AP_TILE_R0025_C0001": {
+      "tile_id": "AP_TILE_R0025_C0001",
+      "district_name": "Anantapur",
+      "actual_tile_area_epsg6933_ha": 10000.0,
+      "phase1d_live_json_metrics": {
+        "timestamp_utc": "2026-11-10T11:28:18.195927+00:00",
+        "date_window": "2024-09-01..2024-11-30 (ee.Filter.date('2024-09-01', '2024-11-30') in Phase 1D vs '2024-12-01' in Phase 1E; zero scenes on 2024-11-30 so granule sets are identical)",
+        "scene_count": 25,
+        "unique_acquisition_date_count": 14,
+        "max_temporal_gap_days": 15,
+        "clear_pixel_coverage_fraction": 0.992461,
+        "mean_usable_clear_observations_per_pixel": 8.31,
+        "cloud_pct_min": 0.6,
+        "cloud_pct_median": 40.68,
+        "cloud_pct_max": 57.77
+      },
+      "phase1e_full_window_ref_metrics": {
+        "timestamp_utc": "2026-11-10T12:09:06.341839+00:00",
+        "query_mode": "LIVE_EE_SUBWINDOW_QUERY",
+        "scene_count": 25,
+        "unique_acquisition_date_count": 14,
+        "max_temporal_gap_days": 15,
+        "max_window_gap_days": 15,
+        "leading_gap_days": 1,
+        "trailing_gap_days": 4,
+        "clear_pixel_coverage_fraction": 0.992461,
+        "mean_usable_clear_observations_per_pixel": 8.31,
+        "cloud_pct_min": 0.6,
+        "cloud_pct_median": 40.68,
+        "cloud_pct_max": 57.77
+      },
+      "phase1e_subwindow_partition_verification": {
+        "window_a_scene_count": 10,
+        "window_b_scene_count": 15,
+        "scene_count_sum_equals_full": true,
+        "scene_sets_disjoint": true,
+        "scene_sets_union_equals_full": true,
+        "window_a_unique_dates": 6,
+        "window_b_unique_dates": 8,
+        "unique_dates_sum_equals_full": true,
+        "date_sets_disjoint": true,
+        "date_sets_union_equals_full": true,
+        "window_a_clear_coverage": 0.981774,
+        "window_b_clear_coverage": 0.980819,
+        "full_window_clear_coverage": 0.992461,
+        "clear_coverage_union_inequality_holds": true,
+        "window_a_mean_usable_obs": 3.93,
+        "window_b_mean_usable_obs": 4.38,
+        "sum_of_subwindow_mean_usable_obs": 8.31,
+        "full_window_mean_usable_obs": 8.31,
+        "additivity_rounding_delta": 0.0,
+        "additivity_verified_within_0_01_rounding": true
+      },
+      "phase1d_json_vs_phase1e_full_window_exact_match": true,
+      "earlier_offline_markdown_report_discrepancy_explanation": {
+        "stale_markdown_values_in_PHASE_1E_EXPORT_PREPARATION_REPORT_md": {
+          "clear_coverage": 1.0,
+          "mean_usable_obs": 7.3596
+        },
+        "actual_live_ee_values": {
+          "clear_coverage": 0.992461,
+          "mean_usable_obs": 8.31
+        },
+        "root_cause": "docs/PHASE_1E_EXPORT_PREPARATION_REPORT.md was written at 11:41:59Z during the offline sandbox implementation step before the user ran `phase1e-prepare --enable-live-ee` in authenticated PowerShell at 12:09:06Z. Furthermore, that markdown table cited pre-refresh summary numbers, whereas BOTH the actual live Phase 1D JSON (`phase1d_ee_preflight_recommended_tiles.json` at 11:28:18Z) and the live Phase 1E JSON (`phase1e_temporal_suitability.json` at 12:09:06Z) executed identical `ee.Reducer.mean()` queries in `EPSG:32644` at `scale=20` and produced 100% identical FULL_WINDOW_REF results."
+      }
+    },
+    "AP_TILE_R0037_C0028": {
+      "tile_id": "AP_TILE_R0037_C0028",
+      "district_name": "Prakasam",
+      "actual_tile_area_epsg6933_ha": 10000.0,
+      "phase1d_live_json_metrics": {
+        "timestamp_utc": "2026-11-10T11:28:18.195927+00:00",
+        "date_window": "2024-09-01..2024-11-30 (ee.Filter.date('2024-09-01', '2024-11-30') in Phase 1D vs '2024-12-01' in Phase 1E; zero scenes on 2024-11-30 so granule sets are identical)",
+        "scene_count": 9,
+        "unique_acquisition_date_count": 9,
+        "max_temporal_gap_days": 20,
+        "clear_pixel_coverage_fraction": 0.999732,
+        "mean_usable_clear_observations_per_pixel": 5.83,
+        "cloud_pct_min": 4.72,
+        "cloud_pct_median": 33.71,
+        "cloud_pct_max": 59.52
+      },
+      "phase1e_full_window_ref_metrics": {
+        "timestamp_utc": "2026-11-10T12:09:06.341839+00:00",
+        "query_mode": "LIVE_EE_SUBWINDOW_QUERY",
+        "scene_count": 9,
+        "unique_acquisition_date_count": 9,
+        "max_temporal_gap_days": 20,
+        "max_window_gap_days": 20,
+        "leading_gap_days": 18,
+        "trailing_gap_days": 2,
+        "clear_pixel_coverage_fraction": 0.999732,
+        "mean_usable_clear_observations_per_pixel": 5.83,
+        "cloud_pct_min": 4.72,
+        "cloud_pct_median": 33.71,
+        "cloud_pct_max": 59.52
+      },
+      "phase1e_subwindow_partition_verification": {
+        "window_a_scene_count": 4,
+        "window_b_scene_count": 5,
+        "scene_count_sum_equals_full": true,
+        "scene_sets_disjoint": true,
+        "scene_sets_union_equals_full": true,
+        "window_a_unique_dates": 4,
+        "window_b_unique_dates": 5,
+        "unique_dates_sum_equals_full": true,
+        "date_sets_disjoint": true,
+        "date_sets_union_equals_full": true,
+        "window_a_clear_coverage": 0.996407,
+        "window_b_clear_coverage": 0.999096,
+        "full_window_clear_coverage": 0.999732,
+        "clear_coverage_union_inequality_holds": true,
+        "window_a_mean_usable_obs": 1.44,
+        "window_b_mean_usable_obs": 4.39,
+        "sum_of_subwindow_mean_usable_obs": 5.83,
+        "full_window_mean_usable_obs": 5.83,
+        "additivity_rounding_delta": 0.0,
+        "additivity_verified_within_0_01_rounding": true
+      },
+      "phase1d_json_vs_phase1e_full_window_exact_match": true,
+      "earlier_offline_markdown_report_discrepancy_explanation": {
+        "stale_markdown_values_in_PHASE_1E_EXPORT_PREPARATION_REPORT_md": {
+          "clear_coverage": 1.0,
+          "mean_usable_obs": 6.1436
+        },
+        "actual_live_ee_values": {
+          "clear_coverage": 0.999732,
+          "mean_usable_obs": 5.83
+        },
+        "root_cause": "docs/PHASE_1E_EXPORT_PREPARATION_REPORT.md was written at 11:41:59Z during the offline sandbox implementation step before the user ran `phase1e-prepare --enable-live-ee` in authenticated PowerShell at 12:09:06Z. Furthermore, that markdown table cited pre-refresh summary numbers, whereas BOTH the actual live Phase 1D JSON (`phase1d_ee_preflight_recommended_tiles.json` at 11:28:18Z) and the live Phase 1E JSON (`phase1e_temporal_suitability.json` at 12:09:06Z) executed identical `ee.Reducer.mean()` queries in `EPSG:32644` at `scale=20` and produced 100% identical FULL_WINDOW_REF results."
+      }
+    },
+    "AP_TILE_R0001_C0015": {
+      "tile_id": "AP_TILE_R0001_C0015",
+      "district_name": "Chittoor",
+      "actual_tile_area_epsg6933_ha": 5783.956822242014,
+      "phase1d_live_json_metrics": {
+        "timestamp_utc": "2026-11-10T11:28:18.195927+00:00",
+        "date_window": "2024-09-01..2024-11-30 (ee.Filter.date('2024-09-01', '2024-11-30') in Phase 1D vs '2024-12-01' in Phase 1E; zero scenes on 2024-11-30 so granule sets are identical)",
+        "scene_count": 23,
+        "unique_acquisition_date_count": 8,
+        "max_temporal_gap_days": 20,
+        "clear_pixel_coverage_fraction": 0.973881,
+        "mean_usable_clear_observations_per_pixel": 5.71,
+        "cloud_pct_min": 1.77,
+        "cloud_pct_median": 39.88,
+        "cloud_pct_max": 58.77
+      },
+      "phase1e_full_window_ref_metrics": {
+        "timestamp_utc": "2026-11-10T12:09:06.341839+00:00",
+        "query_mode": "LIVE_EE_SUBWINDOW_QUERY",
+        "scene_count": 23,
+        "unique_acquisition_date_count": 8,
+        "max_temporal_gap_days": 20,
+        "max_window_gap_days": 22,
+        "leading_gap_days": 18,
+        "trailing_gap_days": 22,
+        "clear_pixel_coverage_fraction": 0.973881,
+        "mean_usable_clear_observations_per_pixel": 5.71,
+        "cloud_pct_min": 1.77,
+        "cloud_pct_median": 39.88,
+        "cloud_pct_max": 58.77
+      },
+      "phase1e_subwindow_partition_verification": {
+        "window_a_scene_count": 12,
+        "window_b_scene_count": 11,
+        "scene_count_sum_equals_full": true,
+        "scene_sets_disjoint": true,
+        "scene_sets_union_equals_full": true,
+        "window_a_unique_dates": 5,
+        "window_b_unique_dates": 3,
+        "unique_dates_sum_equals_full": true,
+        "date_sets_disjoint": true,
+        "date_sets_union_equals_full": true,
+        "window_a_clear_coverage": 0.812358,
+        "window_b_clear_coverage": 0.937688,
+        "full_window_clear_coverage": 0.973881,
+        "clear_coverage_union_inequality_holds": true,
+        "window_a_mean_usable_obs": 2.04,
+        "window_b_mean_usable_obs": 3.67,
+        "sum_of_subwindow_mean_usable_obs": 5.71,
+        "full_window_mean_usable_obs": 5.71,
+        "additivity_rounding_delta": 0.0,
+        "additivity_verified_within_0_01_rounding": true
+      },
+      "phase1d_json_vs_phase1e_full_window_exact_match": true,
+      "earlier_offline_markdown_report_discrepancy_explanation": {
+        "stale_markdown_values_in_PHASE_1E_EXPORT_PREPARATION_REPORT_md": {
+          "clear_coverage": 0.9994,
+          "mean_usable_obs": 3.3292
+        },
+        "actual_live_ee_values": {
+          "clear_coverage": 0.973881,
+          "mean_usable_obs": 5.71
+        },
+        "root_cause": "docs/PHASE_1E_EXPORT_PREPARATION_REPORT.md was written at 11:41:59Z during the offline sandbox implementation step before the user ran `phase1e-prepare --enable-live-ee` in authenticated PowerShell at 12:09:06Z. Furthermore, that markdown table cited pre-refresh summary numbers, whereas BOTH the actual live Phase 1D JSON (`phase1d_ee_preflight_recommended_tiles.json` at 11:28:18Z) and the live Phase 1E JSON (`phase1e_temporal_suitability.json` at 12:09:06Z) executed identical `ee.Reducer.mean()` queries in `EPSG:32644` at `scale=20` and produced 100% identical FULL_WINDOW_REF results."
+      }
+    }
+  }
+}

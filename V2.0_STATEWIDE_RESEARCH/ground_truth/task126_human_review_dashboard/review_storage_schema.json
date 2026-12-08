@@ -1,0 +1,15 @@
+{
+  "storage_key": "ap_field_candidate_reviews_v1",
+  "boundary_statuses": [
+    "NOT_REVIEWED",
+    "BOUNDARY_ACCEPTED",
+    "BOUNDARY_NEEDS_CORRECTION",
+    "BOUNDARY_UNCERTAIN"
+  ],
+  "crop_identities": [
+    "UNKNOWN_UNVERIFIED",
+    "COTTON_PENDING_EVIDENCE",
+    "NON_COTTON_PENDING_EVIDENCE"
+  ],
+  "training_eligible_default": false
+}

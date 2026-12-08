@@ -1,0 +1,4 @@
+provider,product,resolution_m,download_available,suitability
+PlanetScope,PSScene (3m),3.0,PENDING_EDUCATION_RESEARCH_APPROVAL,HIGH
+Airbus SPOT,SPOT 6/7 (1.5m),1.5,RESTRICTED_COMMERCIAL_OR_ESA_TPM,HIGH
+ISRO Bhuvan / NRSC,LISS-IV / Cartosat,5.8,VIEW_ONLY_OR_INSTITUTIONAL_REQUEST,MODERATE_HIGH

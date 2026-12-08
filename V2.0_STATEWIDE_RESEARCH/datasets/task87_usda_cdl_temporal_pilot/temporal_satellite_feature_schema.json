@@ -1,0 +1,13 @@
+{
+  "sensors": [
+    "Sentinel-2",
+    "Sentinel-1"
+  ],
+  "windows": [
+    "W1_APR_MAY",
+    "W2_JUN_JUL",
+    "W3_AUG_SEP",
+    "W4_OCT_NOV"
+  ],
+  "resolution_m": 30
+}

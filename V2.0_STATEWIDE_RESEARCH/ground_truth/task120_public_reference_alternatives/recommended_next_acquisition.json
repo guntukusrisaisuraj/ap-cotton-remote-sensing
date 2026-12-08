@@ -1,0 +1,10 @@
+{
+  "decision": "PARTIAL_PUBLIC_REFERENCE_ACCESS_REQUIRED",
+  "verified_ap_cotton_labels": 0,
+  "verified_ap_noncotton_labels": 0,
+  "public_ap_cropland_mask": "ESA WorldCereal 2021 (CC BY 4.0, no cotton class)",
+  "external_indian_benchmarks": [
+    "SICKLE (Tamil Nadu)",
+    "AgriFieldNet (UP/RJ/OD/BR)"
+  ]
+}

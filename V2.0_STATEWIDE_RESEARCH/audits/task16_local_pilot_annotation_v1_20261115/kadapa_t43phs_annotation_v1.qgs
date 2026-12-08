@@ -1,0 +1,10 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="kadapa_t43phs_annotation_v1" version="3.44.15">
+  <title>Task 16 Manual Field-Boundary Annotation — KADAPA_T43PHS (EPSG:32643)</title>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <authid>EPSG:32643</authid>
+    </spatialrefsys>
+  </projectCrs>
+  <snapping-settings enabled="1" mode="2" type="2" tolerance="3.0" unit="1" intersection-snapping="1" avoid-overlap="1"/>
+</qgis>

@@ -1,0 +1,5 @@
+{
+  "version": "v2.0_refined_audit",
+  "decision": "DATASET_QUALITY_IMPROVEMENT_REQUIRED",
+  "reason": "0 verified AP cotton labels and Task 114 S2 PB>=04.00 +1000 offset documented."
+}

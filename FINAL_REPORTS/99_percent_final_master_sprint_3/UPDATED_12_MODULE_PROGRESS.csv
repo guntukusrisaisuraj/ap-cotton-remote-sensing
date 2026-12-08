@@ -1,0 +1,13 @@
+Module_ID,Module_Name,Baseline_Percentage,Final_Verified_Percentage,Points_Gained,Implementation_Status,Test_Evidence,Remaining_Blockers
+M01,Grid & District Foundation,100,100,0,COMPLETE,28-district AP grid intact,None
+M02,Statewide Acquisition Engine,100,100,0,COMPLETE_VERIFIED,120GB/15MB/crash-recovery + Master CLI 7/7 PASS,None (software complete)
+M03,Sentinel-2 Statewide Acquisition,65,65,0,IN_PROGRESS_TASK_11819,"m03_raster_integrity 3/3 PASS; live: {'COMPLETE_VALIDATED': 3662, 'DOWNLOADING': 4, 'PARTIAL': 229, 'PENDING': 1854, 'RETRY_PENDING': 1106}",task-11819 running + 1854 PENDING + global QA NOT_RUN
+M04,Sentinel-1 SAR Auxiliary,80,80,0,SOFTWARE_READY_PILOT_ONLY,M04 3/3 + metadata/VV-VH 3/3 PASS,Pilot-only uncalibrated DN; no statewide SAR
+M05,48-Feature S2 Extraction,100,100,0,COMPLETE_VERIFIED,48-feat edge-case + canary 48+6 PASS,None (software complete)
+M06,Field-Boundary Ground Truth,80,85,5,SOFTWARE_READY_0_VERIFIED,M06 7/7 + intake 3/3 + empty/valid UNVERIFIED 2/2 PASS,0 genuine verified boundaries (EXT-01)
+M07,U-Net Field-Boundary Segmentation,80,80,0,TRAINING_NOT_READY,M07 7/7 + 3/3 PASS,0 verified masks; PyTorch/CUDA deferred
+M08,Cotton Ground Truth Collection,85,90,5,OPERATIONAL_0_VERIFIED,Isolated 2-reviewer agreement/conflict + reload persistence + verified-only export PASS,0 genuine production cotton labels (EXT-02)
+M09,Cotton Classification Pipeline,95,95,0,MODEL_NOT_TRAINED,E2E 6/6 + serialize/tamper/missing-sidecar PASS,0 genuine verified labels; MODEL_NOT_TRAINED
+M10,Field-Wise & Statewide Acreage Estimation,100,100,0,COMPLETE_SOFTWARE_NOT_AVAILABLE,M10 5/5 + 200-field/statewide hierarchy + NOT_AVAILABLE PASS,Actual cotton acreage awaits trained M09 model
+M11,Scientific Validation Protocol,95,95,0,PROTOCOL_READY_NOT_VALIDATED,M11 5/5 + deliberate block/field/buffer leakage rejection PASS,0 independent eval samples; SCIENTIFICALLY_VALIDATED=False
+M12,Web Application,100,100,0,COMPLETE_VERIFIED,"Port 8000 single clean PID 35780 (7/7 HTTP 200), live browser PASS, tsc+vite PASS",None (software complete)

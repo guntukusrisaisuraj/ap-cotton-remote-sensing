@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-11-15T13:46:57.968367+00:00",
+  "project_root": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system",
+  "v2_root": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH",
+  "manifest_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\deployment\\protected_hashes_baseline.tsv",
+  "manifest_exists": true,
+  "total_entries": 113,
+  "matched_files": 113,
+  "mismatched_files": 0,
+  "missing_files": 0,
+  "malformed_entries": 0,
+  "status": "VERIFIED",
+  "malformed_details": [],
+  "missing_details": [],
+  "mismatch_details": []
+}

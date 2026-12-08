@@ -1,0 +1,29 @@
+{
+  "total_polygons": 15,
+  "unique_polygon_ids": 15,
+  "all_reconciled": true,
+  "csv_counts": {
+    "NEEDS_HIGH_RESOLUTION": 9,
+    "UNREVIEWED": 5,
+    "ACCEPT_FIELD_BOUNDARY": 1
+  },
+  "summary_json_counts": {
+    "grid_cell": "AP_GRID_10K_R075_C073",
+    "total_polygons": 15,
+    "ACCEPT_FIELD_BOUNDARY": 1,
+    "REJECT_FIELD_BOUNDARY": 0,
+    "UNCERTAIN": 0,
+    "NEEDS_HIGH_RESOLUTION": 9,
+    "PENDING_HUMAN_CONFIRMATION": 0,
+    "UNREVIEWED": 5,
+    "verified_cotton_training_labels": 0
+  },
+  "unreviewed_polygon_ids": [
+    "POLY_09",
+    "POLY_12",
+    "POLY_13",
+    "POLY_14",
+    "POLY_15"
+  ],
+  "verified_cotton_training_labels": 0
+}

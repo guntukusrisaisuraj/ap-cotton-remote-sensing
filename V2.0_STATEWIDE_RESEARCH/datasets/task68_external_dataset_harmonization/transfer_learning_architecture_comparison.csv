@@ -1,0 +1,7 @@
+architecture,rtx3050_feasible,temporal_modeling,recommended
+RandomForest / ExtraTrees,True,Flattened,False
+2D CNN,True,Stacked,False
+3D CNN,True,3D Conv,False
+U-TAE / Temporal Attention,True,Attention,True
+ConvLSTM,True,Recurrent,False
+Lightweight Temporal Transformer,True,Self-Attention,True

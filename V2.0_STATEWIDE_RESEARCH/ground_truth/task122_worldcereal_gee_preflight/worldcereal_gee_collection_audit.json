@@ -1,0 +1,18 @@
+{
+  "collection": "ESA/WorldCereal/2021/MODELS/v100",
+  "intersecting_image_count": 7,
+  "products": [
+    "temporarycrops",
+    "irrigation",
+    "maize",
+    "irrigation",
+    "maize",
+    "irrigation",
+    "wintercereals"
+  ],
+  "bands": [
+    "classification",
+    "confidence"
+  ],
+  "native_resolution_m": 10
+}

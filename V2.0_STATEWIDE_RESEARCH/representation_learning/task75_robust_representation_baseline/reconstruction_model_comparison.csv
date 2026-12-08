@@ -1,0 +1,6 @@
+model,train_mse,val_mse,train_time_s
+PCA_32,0.0024,0.0119,0.022
+IncrementalPCA_16,0.0242,0.0586,0.099
+PCA_16,0.024,0.0592,0.014
+Denoising_MLP_16_Clipped,0.0921,0.2187,1.276
+Training_Mean_Baseline,1.0,1.2429,0.0

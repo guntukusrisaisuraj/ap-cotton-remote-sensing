@@ -1,0 +1,8 @@
+{
+  "clip_percentiles": [
+    1,
+    99
+  ],
+  "scaler": "StandardScaler",
+  "fitted_on": "train_only"
+}

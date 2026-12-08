@@ -1,0 +1,12 @@
+{
+  "candidate_id": "OPT_CAND_07552",
+  "batch_rank": 1,
+  "area_ha": 0.04,
+  "perimeter_m": 80.0,
+  "compactness": 0.7854,
+  "size_category": "0.04-0.10 ha",
+  "consensus_score": 0.8927,
+  "human_review_status": "UNREVIEWED",
+  "crop_identity": "UNKNOWN_UNVERIFIED",
+  "timestamps": "INDIVIDUAL_SOURCE_SCENE_TIMESTAMPS_UNAVAILABLE"
+}

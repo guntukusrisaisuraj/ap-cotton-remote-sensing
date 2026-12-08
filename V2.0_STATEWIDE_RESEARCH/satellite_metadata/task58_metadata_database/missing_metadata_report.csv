@@ -1,0 +1,3 @@
+item,status,reason
+Earth Engine catalog query,BLOCKED,Earth Engine API / network access not available in local sandbox; catalog query skipped.
+Per-scene product IDs & UTC timestamps,SOURCE_LINK_MISSING,Not stored in Task 20/36 composite exports

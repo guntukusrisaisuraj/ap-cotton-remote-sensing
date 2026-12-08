@@ -1,0 +1,6 @@
+{
+  "portal": "https://croplandcros.scinet.usda.gov/",
+  "product": "Cropland Data Layer (2024_10m_cdls)",
+  "cotton_class_code": 2,
+  "provenance": "US_CDL_REFERENCE_NOT_AP_GROUND_TRUTH"
+}

@@ -1,0 +1,8 @@
+activity,status
+Xinjiang external model reproduction,READY_EXTERNAL_ONLY
+USDA CDL external pretraining,READY_EXTERNAL_ONLY
+AgriFieldNet general crop pretraining,READY_EXTERNAL_ONLY
+Field-boundary pretraining (Zenodo 10k),READY_BOUNDARY_ONLY
+AP supervised cotton classification,BLOCKED_ZERO_AP_LABELS
+AP cotton accuracy validation,BLOCKED_ZERO_AP_LABELS
+AP acreage estimation validation,BLOCKED_ZERO_AP_LABELS

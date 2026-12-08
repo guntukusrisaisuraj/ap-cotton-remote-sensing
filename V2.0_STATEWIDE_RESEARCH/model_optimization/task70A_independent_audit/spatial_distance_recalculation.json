@@ -1,0 +1,5 @@
+{
+  "min_train_test_km": 5.083,
+  "median_train_test_km": 22.414,
+  "buffer_5km_enforced": true
+}

@@ -1,0 +1,97 @@
+{
+  "audit_schema_version": "2.0.0-phase1h-statewide-expansion",
+  "status": "STATEWIDE_EXPANSION_ARCHITECTURE_READY",
+  "timestamp_utc": "2026-11-10T10:58:49.262380+00:00",
+  "boundary_verification": {
+    "state_boundary_file": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\data\\reference_boundaries\\andhra_pradesh_state_geoboundaries_2021.geojson",
+    "state_boundary_sha256": "3c2913c29b8c30c66eea0b02aead1bf0eec63bc762f2b6d78136cb4fa8c06106",
+    "state_boundary_feature_count": 1,
+    "district_boundary_file": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\data\\reference_boundaries\\andhra_pradesh_districts_geoboundaries_2021.geojson",
+    "district_boundary_sha256": "7fc9e015f2aec71b8634d34b10c62b78a3986c18eb74b60b24e9e653d80436c9",
+    "total_districts_in_geojson": 14,
+    "pilot_districts": [
+      "Anantapur",
+      "Chittoor",
+      "Guntur",
+      "Kurnool",
+      "Prakasam"
+    ],
+    "expansion_districts": [
+      "East Godavari",
+      "Kadapa(YSR)",
+      "Krishna",
+      "Sri Potti Sriramulu Nellore",
+      "Srikakulam",
+      "Visakhapatnam",
+      "Vizianagaram",
+      "West Godavari",
+      "Yanam"
+    ],
+    "boundary_discrepancies_flagged": [
+      {
+        "issue": "PUDUCHERRY_ENCLAVE_INCLUSION",
+        "entity": "Yanam",
+        "detail": "geoBoundaries-IND-ADM2 includes Yanam (5,854.49 ha), which is administratively an enclave of the Union Territory of Puducherry, though geographically enclosed by East Godavari."
+      },
+      {
+        "issue": "STATE_VS_DISTRICT_BOUNDARY_MISALIGNMENT",
+        "detail": "The sum of district geometries in EPSG:6933 is 16,038,553 ha while the state boundary is 16,315,384 ha. 35 coastal/estuarine tiles in the state boundary lie slightly outside district boundaries, and 66,934 ha of district polygons project slightly outside the state polygon."
+      },
+      {
+        "issue": "HISTORICAL_13_VS_CURRENT_26_DISTRICT_REORGANIZATION",
+        "detail": "In April 2022, Andhra Pradesh reorganized from 13 districts into 26 districts. The authoritative 2021 geoBoundaries dataset represents the pre-bifurcation 13 districts (+ Yanam). The architecture is designed to support hierarchical mapping to the 26 new districts."
+      }
+    ]
+  },
+  "coordinate_reference_system_evaluation": {
+    "state_longitude_span_deg": [
+      76.7606,
+      84.7647
+    ],
+    "state_latitude_span_deg": [
+      12.6241,
+      19.1678
+    ],
+    "utm_zones_intersected": [
+      "UTM Zone 43N (lon < 78E)",
+      "UTM Zone 44N (78E to 84E)",
+      "UTM Zone 45N (lon > 84E)"
+    ],
+    "pilot_crs": "EPSG:32644 (UTM Zone 44N)",
+    "pilot_crs_status": "PRESERVED_WITHOUT_MODIFICATION",
+    "recommended_statewide_authoritative_acreage_crs": "EPSG:6933 (Cylindrical Equal Area)",
+    "recommended_statewide_conformal_processing_crs": "EPSG:7761 (LCC India Zone 4) or Multi-UTM (UTM 43N/44N/45N) for raster exports"
+  },
+  "tiling_architecture": {
+    "grid_crs": "EPSG:6933",
+    "nominal_tile_size_m": 10000.0,
+    "nominal_cell_area_ha": 10000.0,
+    "total_statewide_tiles": 1872,
+    "full_interior_tiles": 1397,
+    "partial_boundary_tiles": 475,
+    "multi_district_tiles": 317,
+    "dual_resolution_support": {
+      "resolutions": [
+        "10m",
+        "20m"
+      ],
+      "nesting_ratio": "2:1 integer pixel alignment",
+      "common_origin_enforced": true
+    }
+  },
+  "inventories_summary": {
+    "district_inventory_file": "geospatial/outputs/statewide_district_inventory.csv",
+    "tile_inventory_file": "geospatial/outputs/statewide_tile_inventory.csv",
+    "district_tile_intersections_file": "geospatial/outputs/statewide_district_tile_intersections.csv",
+    "total_district_tile_intersections": 2162
+  },
+  "restrictions_verified": {
+    "zero_earth_engine_tasks_submitted": true,
+    "zero_imagery_downloaded": true,
+    "zero_product_approvals_made": true,
+    "zero_paid_gcp_resources_provisioned": true,
+    "zero_fabricated_cotton_labels": true,
+    "phase1e_pilot_manifest_unmodified": true,
+    "phase1e_pilot_checksum_stable": true
+  }
+}

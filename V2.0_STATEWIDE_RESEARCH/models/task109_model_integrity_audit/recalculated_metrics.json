@@ -1,0 +1,21 @@
+{
+  "classes_": [
+    0,
+    1
+  ],
+  "positive_class_1_column_index": 1,
+  "saved_threshold": 0.1,
+  "validation": {
+    "recalc_roc_auc": 0.26709569327018995,
+    "saved_roc_auc": 0.26709569327018995,
+    "recalc_pr_auc": 0.9552996967191857,
+    "saved_pr_auc": 0.9552996967191857
+  },
+  "test": {
+    "recalc_roc_auc": 0.37048585071988,
+    "saved_roc_auc": 0.37048585071988,
+    "recalc_pr_auc": 0.854060665882463,
+    "saved_pr_auc": 0.854060665882463
+  },
+  "probability_column_bug_detected": false
+}

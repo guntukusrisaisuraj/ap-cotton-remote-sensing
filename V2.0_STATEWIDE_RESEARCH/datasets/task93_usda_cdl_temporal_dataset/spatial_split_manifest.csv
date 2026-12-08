@@ -1,0 +1,4 @@
+partition,cotton_pixels,non_cotton_pixels,total_valid
+train,27105,277120,304225
+buffer_excluded_5km,27728,509772,537500
+test,82743,221482,304225

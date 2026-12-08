@@ -1,0 +1,3 @@
+potential_cause,evidence,severity,corrective_action
+Reflectance scaling & geographic shift,AP reflectance differs from Xinjiang DN/export,CRITICAL,Do not apply Xinjiang model directly to AP
+Index formula mismatch,Formulas identical,NONE,None

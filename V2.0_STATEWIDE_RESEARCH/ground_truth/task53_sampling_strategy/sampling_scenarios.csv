@@ -1,0 +1,4 @@
+scenario,status,target_observations,spatial_blocks_10km,cotton_pct,non_cotton_pct,min_per_competing_crop
+A_Initial_Pilot,PLANNED,150,2,40,60,10
+B_Intermediate_Regional,PLANNED,600,15,40,60,30
+C_Expanded_Statewide,PLANNED,2500,60,40,60,100

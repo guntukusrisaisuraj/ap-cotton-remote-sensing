@@ -1,0 +1,46 @@
+{
+  "AP_GRID_10K_R075_C073_74band_feature_stack.tif": {
+    "size_bytes": 308162568,
+    "sha256": "e06f2b825218db45a0aa595bd927ee37aafd394eabb503225e4db59458819831"
+  },
+  "AP_GRID_10K_R075_C073_W1_JUN_JUL_10m.tif": {
+    "size_bytes": 21786987,
+    "sha256": "cdfb5ecb9d6a78d107baf6c0264fd84368f4a3c515028b6bc0a7f905522d1741"
+  },
+  "AP_GRID_10K_R075_C073_W2_AUG_SEP_10m.tif": {
+    "size_bytes": 20924119,
+    "sha256": "7103ab1b368c5b8299828c55dc4819f075f2d3c4346bf0be8e6b8e31121d5d4d"
+  },
+  "AP_GRID_10K_R075_C073_W3_OCT_NOV_10m.tif": {
+    "size_bytes": 21397116,
+    "sha256": "956e0cacfc401d5dff3bf23a823f7d8f998f8405794279d02ffce4dbc313cbfd"
+  },
+  "AP_GRID_10K_R075_C073_W4_DEC_JAN_10m.tif": {
+    "size_bytes": 20788927,
+    "sha256": "b95adec2992eeda5ad027f742349a670424fbe505ca9ee6f2140e373ef4a620b"
+  },
+  "cloud_and_valid_pixel_report.json": {
+    "size_bytes": 878,
+    "sha256": "0ff354247cc53ab9abae604793651d6f54e1fcffbdf7c6d3e26ba23a7ca469e9"
+  },
+  "gee_task_execution_log.json": {
+    "size_bytes": 2310,
+    "sha256": "4c40f26d6e0de1cbdbc5ca4bb555e0a2330dd33f0d62159951ccc8e45bb09b9c"
+  },
+  "protected_baseline_sha256_report.json": {
+    "size_bytes": 154,
+    "sha256": "9dcf823f53865f20fbcd2e0ccb97a2b2c794d83a8b551e0d8767da14745b6415"
+  },
+  "run_task20_controlled_acquisition.py": {
+    "size_bytes": 13984,
+    "sha256": "26cbddbc202e7add486658fa84049549306f17c41709d9690e3bb9738b8f0a2e"
+  },
+  "source_scene_inventory.json": {
+    "size_bytes": 7596,
+    "sha256": "52b5d0953174cec56e5acb6cf1a145a7b0ae8c99b1f8db698f5223e751316140"
+  },
+  "task20_qa_report.json": {
+    "size_bytes": 3220,
+    "sha256": "c2af0c7070571b2dab1e42f8fbd58532e300fd3d55f274286e6207a768075cd3"
+  }
+}

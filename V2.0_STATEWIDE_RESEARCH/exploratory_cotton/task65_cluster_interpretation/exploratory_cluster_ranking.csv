@@ -1,0 +1,7 @@
+cluster_id,area_ha,interpretation_category,confidence,note
+0,5292.71,AMBIGUOUS_MULTIPLE_CROP_POSSIBILITIES,LOW_EXPLORATORY,No verified AP ground-truth labels; cannot distinguish cotton from competing Kharif crops.
+1,3527.75,AMBIGUOUS_MULTIPLE_CROP_POSSIBILITIES,LOW_EXPLORATORY,No verified AP ground-truth labels; cannot distinguish cotton from competing Kharif crops.
+2,782.91,AMBIGUOUS_MULTIPLE_CROP_POSSIBILITIES,LOW_EXPLORATORY,No verified AP ground-truth labels; cannot distinguish cotton from competing Kharif crops.
+3,25.32,AMBIGUOUS_MULTIPLE_CROP_POSSIBILITIES,LOW_EXPLORATORY,No verified AP ground-truth labels; cannot distinguish cotton from competing Kharif crops.
+4,288.73,AMBIGUOUS_MULTIPLE_CROP_POSSIBILITIES,LOW_EXPLORATORY,No verified AP ground-truth labels; cannot distinguish cotton from competing Kharif crops.
+5,42.15,AMBIGUOUS_MULTIPLE_CROP_POSSIBILITIES,LOW_EXPLORATORY,No verified AP ground-truth labels; cannot distinguish cotton from competing Kharif crops.

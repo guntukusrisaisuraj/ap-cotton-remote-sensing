@@ -1,0 +1,7 @@
+{
+  "gps_accuracy_max_m": 5.0,
+  "required_photos": 5,
+  "separate_boundary_and_crop_verification": true,
+  "require_human_approval": true,
+  "unknown_class_id_0_excluded_from_training": true
+}

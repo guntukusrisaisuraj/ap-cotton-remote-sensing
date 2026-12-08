@@ -1,0 +1,19 @@
+{
+  "non_holdout_sample_count": 50,
+  "task46b_holdout_accessed": false,
+  "output_shape_preds": [
+    50
+  ],
+  "output_shape_probs": [
+    50,
+    2
+  ],
+  "unique_predicted_classes": [
+    1
+  ],
+  "prob_sums_equal_1": true,
+  "deterministic_preds": true,
+  "deterministic_probs": true,
+  "nan_imputation_succeeded": true,
+  "reproducibility_status": "PASS"
+}

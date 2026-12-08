@@ -1,0 +1,8 @@
+{
+  "total_polygons": 15,
+  "valid_geometries": 15,
+  "invalid_geometries": 0,
+  "duplicate_geometries": 0,
+  "very_small_polygons_lt_0_1ha": 9,
+  "polygons_lt_10_pixels": 0
+}

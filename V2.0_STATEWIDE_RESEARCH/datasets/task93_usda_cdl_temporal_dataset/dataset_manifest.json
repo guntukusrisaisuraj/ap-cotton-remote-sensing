@@ -1,0 +1,6 @@
+{
+  "label_raster": "cotton_binary_labels.tif",
+  "provenance": "US_CDL_2024_NOT_AP_GROUND_TRUTH",
+  "ready_for_training": false,
+  "blocker": "BLOCKED_NO_LOCAL_SENTINEL_IMAGERY"
+}

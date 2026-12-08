@@ -1,0 +1,4 @@
+source,exists,verified_cotton,verified_non_cotton,notes,accepted_boundaries,rejected_boundaries,total_polygons,unreviewed
+ground_truth/ap_cotton_gt_v1,True,0.0,0.0,No verified AP crop labels,,,,
+task39_review_status.csv,True,,,Primary pilot 15-polygon boundary review,0.0,0.0,,
+ap_549_grid_intersection.gpkg,True,,,"Historical India 10,000 Crop Field Boundaries",,,549.0,549.0

@@ -1,0 +1,9 @@
+item,estimated_qty,unit_cost,funds_approved
+GPS-enabled mobile devices,2,[ESTIMATED_UNIT_COST],False
+Camera devices,2,[ESTIMATED_UNIT_COST],False
+Power banks,2,[ESTIMATED_UNIT_COST],False
+Local transportation,1,[ESTIMATED_UNIT_COST],False
+Field personnel expenses,1,[ESTIMATED_UNIT_COST],False
+Data storage and backup,1,[ESTIMATED_UNIT_COST],False
+Printing and documentation,1,[ESTIMATED_UNIT_COST],False
+Optional high-resolution imagery,1,[ESTIMATED_UNIT_COST],False

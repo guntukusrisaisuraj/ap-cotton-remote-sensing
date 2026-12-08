@@ -1,0 +1,5 @@
+source,access,format
+AP Digital Crop Survey (e-Panta / e-Crop),Restricted (institutional / MoU required for bulk),Geo-tagged parcel polygon + survey record
+MNCFC FASAL / NRSC Krishi-DSS & KrishiMapper,Restricted (Government / Research collaboration),Geo-tagged ground-truth points & crop masks
+DES AgData Portal & UPAg,Public Open,Tabular CSV/XLS
+AgriFieldNet India Competition Dataset,Public Open (CC BY 4.0),GeoTIFF + GeoJSON

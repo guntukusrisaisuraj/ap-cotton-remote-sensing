@@ -1,0 +1,13 @@
+{
+  "state_boundary": {
+    "status_code": 200,
+    "bytes": 3205614
+  },
+  "locations": {
+    "status_code": 200,
+    "bytes": 13890
+  },
+  "login_empty_body_rejected": {
+    "status_code": 400
+  }
+}

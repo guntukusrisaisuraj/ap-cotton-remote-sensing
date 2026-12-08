@@ -1,0 +1,8 @@
+{
+  "aoi": "20x20km",
+  "s2_scenes_discovered": 20,
+  "s1_scenes_discovered": 20,
+  "estimated_clipped_s2_mb": 240,
+  "estimated_clipped_s1_mb": 240,
+  "total_estimated_mb": 480
+}

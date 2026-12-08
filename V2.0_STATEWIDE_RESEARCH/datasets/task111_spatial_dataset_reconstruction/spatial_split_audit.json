@@ -1,0 +1,14 @@
+{
+  "status": "PARTIAL_INSUFFICIENT_SPATIAL_OR_CLASS_COVERAGE",
+  "train_val_buffer_px": 500,
+  "train_val_buffer_km": 5.0,
+  "train_counts": {
+    "cotton": 1,
+    "non_cotton_ag": 1
+  },
+  "val_counts": {
+    "cotton": 4772,
+    "non_cotton_ag": 228
+  },
+  "southern_test_untouched": true
+}

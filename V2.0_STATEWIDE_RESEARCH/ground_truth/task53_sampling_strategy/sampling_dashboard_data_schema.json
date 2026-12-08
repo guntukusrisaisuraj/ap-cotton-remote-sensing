@@ -1,0 +1,13 @@
+{
+  "status_label": "PLANNED_TARGETS_NOT_COLLECTED",
+  "fields": [
+    "target_samples_by_district",
+    "target_samples_by_crop",
+    "actual_collected_samples",
+    "verified_samples",
+    "pending_review_samples",
+    "spatial_coverage_10km_blocks",
+    "class_imbalance_ratio",
+    "seasonal_coverage"
+  ]
+}

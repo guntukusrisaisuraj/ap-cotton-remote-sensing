@@ -1,0 +1,5 @@
+{
+  "login_free_technically_feasible": true,
+  "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1/",
+  "live_check_status": "BLOCKED_OFFLINE_SANDBOX"
+}

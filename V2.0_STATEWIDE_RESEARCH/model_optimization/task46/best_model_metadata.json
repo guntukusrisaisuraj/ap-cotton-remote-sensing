@@ -1,0 +1,32 @@
+{
+  "best_model": "Baseline_RF_4band",
+  "features": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "NDVI",
+    "GNDVI",
+    "SAVI",
+    "NDWI_GREEN_NIR",
+    "RATIO_B8_B4",
+    "RATIO_B8_B3",
+    "RATIO_B4_B2",
+    "RATIO_B3_B2"
+  ],
+  "metrics": {
+    "model": "Baseline_RF_4band",
+    "accuracy": 0.9481,
+    "precision": 0.9586,
+    "recall": 0.9501,
+    "f1_score": 0.9543,
+    "roc_auc": 0.9883,
+    "pr_auc": 0.9886,
+    "specificity": 0.9453,
+    "fpr": 0.0547,
+    "fnr": 0.0499,
+    "train_time_s": 0.0
+  },
+  "training_origin": "Xinjiang, China",
+  "ap_validated": false
+}

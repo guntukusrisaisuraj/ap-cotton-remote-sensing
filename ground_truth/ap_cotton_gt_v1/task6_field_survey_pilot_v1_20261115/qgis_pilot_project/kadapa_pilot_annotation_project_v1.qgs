@@ -1,0 +1,18 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="AP_Cotton_Kadapa_Pilot_T43PHS_Annotation_v1" version="3.44.15">
+  <title>AP Cotton Field Survey &amp; Boundary Annotation Pilot — YSR Kadapa (T43PHS, EPSG:32643)</title>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <authid>EPSG:32643</authid>
+      <description>WGS 84 / UTM zone 43N</description>
+      <projectionacronym>utm</projectionacronym>
+      <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+    </spatialrefsys>
+  </projectCrs>
+  <projectMetadata>
+    <identifier>kadapa_pilot_annotation_project_v1</identifier>
+    <title>YSR Kadapa Pilot Field Boundary &amp; Ground-Truth Collection Project</title>
+    <abstract>Configured for V2 74-Band Stack (KADAPA_PILOT_T43PHS_multitemporal_10m_stack.tif) and kadapa_pilot_field_boundaries_v1.gpkg. Keeps manual field boundaries strictly separate from verified crop labels.</abstract>
+  </projectMetadata>
+  <snapping-settings enabled="1" mode="2" type="2" tolerance="3.0" unit="1" intersection-snapping="1" avoid-overlap="1"/>
+</qgis>

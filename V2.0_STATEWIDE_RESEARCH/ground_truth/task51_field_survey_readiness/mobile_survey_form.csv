@@ -1,0 +1,1 @@
+survey_id,pilot_poly_id,field_id,latitude,longitude,gps_accuracy_m,survey_datetime,crop_category,crop_growth_stage,planting_period,boundary_track_file,photo_filenames,surveyor_id,consent_status,small_field_edge_limitation,evidence_notes

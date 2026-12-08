@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "note": "Task 93 and Task 107 datasets were read-only; no baseline files were modified.",
+  "task107_dir": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\datasets\\task107_lubbock_training_dataset"
+}

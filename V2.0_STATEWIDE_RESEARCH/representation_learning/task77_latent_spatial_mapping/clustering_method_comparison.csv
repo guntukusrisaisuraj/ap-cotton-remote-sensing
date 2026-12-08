@@ -1,0 +1,4 @@
+method,k,silhouette,davies_bouldin,calinski_harabasz
+KMeans_K4,4,0.2008,1.8531,4279.29
+KMeans_K6,6,0.1483,1.9113,3342.46
+KMeans_K8,8,0.1259,1.976,2829.34

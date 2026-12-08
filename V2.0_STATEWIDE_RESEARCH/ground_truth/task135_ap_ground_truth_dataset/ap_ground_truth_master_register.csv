@@ -1,0 +1,6 @@
+source,year,verified_cotton,verified_noncotton,status,pixel_training_eligible
+AP e-Panta / e-Crop,2024-25,0,0,INSTITUTIONAL_ACCESS_REQUIRED,False
+MNCFC FASAL / KrishiMapper,2024-25,0,0,INSTITUTIONAL_ACCESS_REQUIRED,False
+Task 125/131 Human Review Candidates,2024-25,0,0,2144_PENDING_HUMAN_REVIEW,False
+ESA WorldCereal 2021 (R075_C073),2021,0,0,"AUXILIARY_CROPLAND_MASK_ONLY (583,529 px)",False
+DES AP District Cotton Reference (26 listed),Reference Normal,0,0,MACRO_AGGREGATE_ONLY,False

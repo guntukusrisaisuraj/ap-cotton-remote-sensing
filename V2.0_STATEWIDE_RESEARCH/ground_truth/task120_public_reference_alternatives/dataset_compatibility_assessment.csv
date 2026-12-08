@@ -1,0 +1,5 @@
+dataset,covers_ap,includes_cotton,resolution,year
+ESA WorldCereal 2021 (10m),True,False,10m,2021
+"SICKLE (Cauvery Delta, Tamil Nadu)",False,False,10m S2 + S1 + L8,2018-2021
+AgriFieldNet India,False,False,10m S2,2021-2022
+MNCFC FASAL / NRSC Bhuvan,True,True,Field points / 10-30m,Multi-year

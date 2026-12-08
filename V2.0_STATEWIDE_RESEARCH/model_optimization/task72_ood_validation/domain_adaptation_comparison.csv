@@ -1,0 +1,4 @@
+approach,ap_labels_required,negative_transfer_risk
+Standardization / Robust Scaling,False,HIGH
+CORAL / PCA Alignment,False,MODERATE_TO_HIGH
+Self-Supervised Learning on AP Imagery,False,LOW_FOR_PRETRAINING_STILL_NEEDS_AP_LABELS_FOR_EVAL

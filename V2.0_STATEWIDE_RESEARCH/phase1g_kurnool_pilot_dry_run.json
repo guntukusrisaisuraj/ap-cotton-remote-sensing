@@ -1,0 +1,176 @@
+{
+  "dry_run_schema_version": "2.0.0-phase1g-kurnool-dry-run",
+  "status": "PILOT_DRY_RUN_PASSED",
+  "target_products": [
+    "EXP_AP_TILE_R0036_C0019_WINDOW_A_10m",
+    "EXP_AP_TILE_R0036_C0019_WINDOW_A_20m"
+  ],
+  "manifest_canonical_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+  "manifest_raw_file_sha256": "661513256de99710d48ab6fc424de8047076964d4b16451583b09225c4259a82",
+  "product_configurations": {
+    "EXP_AP_TILE_R0036_C0019_WINDOW_A_10m": {
+      "export_id": "EXP_AP_TILE_R0036_C0019_WINDOW_A_10m",
+      "tile_id": "AP_TILE_R0036_C0019",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "10m",
+      "dimensions": {
+        "width_px": 1122,
+        "height_px": 914,
+        "dimensions_ee": "1122x914"
+      },
+      "crs_transform": [
+        10.0,
+        0.0,
+        249360.0,
+        0.0,
+        -10.0,
+        1720420.0
+      ],
+      "crs": "EPSG:32644",
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "reflectance_scale_factor": 0.0001,
+      "reflectance_scaling_applied_once": true,
+      "masking_policy": {
+        "scl_retained_classes": [
+          4,
+          5
+        ],
+        "qa60_bits_masked": [
+          10,
+          11
+        ],
+        "collection_id": "COPERNICUS/S2_SR_HARMONIZED"
+      },
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false
+      },
+      "estimated_output_size": {
+        "volume_type": "ESTIMATED_FROM_DIMENSIONS_AND_DTYPE",
+        "is_measured_from_disk": false,
+        "dtypeassumed": "float32 (4 bytes/band/pixel)",
+        "total_bbox_pixels": 1025508,
+        "band_count": 4,
+        "uncompressed_bytes_estimate": 16408128,
+        "uncompressed_mb_estimate": 15.648,
+        "cog_compressed_bytes_estimate": 10730819,
+        "cog_compressed_mb_estimate": 10.234
+      },
+      "readiness_classification": "READY_FOR_EXPORT_PREPARATION"
+    },
+    "EXP_AP_TILE_R0036_C0019_WINDOW_A_20m": {
+      "export_id": "EXP_AP_TILE_R0036_C0019_WINDOW_A_20m",
+      "tile_id": "AP_TILE_R0036_C0019",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "20m",
+      "dimensions": {
+        "width_px": 561,
+        "height_px": 457,
+        "dimensions_ee": "561x457"
+      },
+      "crs_transform": [
+        20.0,
+        0.0,
+        249360.0,
+        0.0,
+        -20.0,
+        1720420.0
+      ],
+      "crs": "EPSG:32644",
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "reflectance_scale_factor": 0.0001,
+      "reflectance_scaling_applied_once": true,
+      "masking_policy": {
+        "scl_retained_classes": [
+          4,
+          5
+        ],
+        "qa60_bits_masked": [
+          10,
+          11
+        ],
+        "collection_id": "COPERNICUS/S2_SR_HARMONIZED"
+      },
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false
+      },
+      "estimated_output_size": {
+        "volume_type": "ESTIMATED_FROM_DIMENSIONS_AND_DTYPE",
+        "is_measured_from_disk": false,
+        "dtypeassumed": "float32 (4 bytes/band/pixel)",
+        "total_bbox_pixels": 256377,
+        "band_count": 6,
+        "uncompressed_bytes_estimate": 6153048,
+        "uncompressed_mb_estimate": 5.868,
+        "cog_compressed_bytes_estimate": 4065017,
+        "cog_compressed_mb_estimate": 3.877
+      },
+      "readiness_classification": "READY_FOR_EXPORT_PREPARATION"
+    }
+  },
+  "sqlite_approval_state": {
+    "manifest_approval_status": "AWAITING_APPROVAL",
+    "product_approval_statuses": {
+      "EXP_AP_TILE_R0036_C0019_WINDOW_A_10m": "AWAITING_APPROVAL",
+      "EXP_AP_TILE_R0036_C0019_WINDOW_A_20m": "AWAITING_APPROVAL"
+    },
+    "product_lifecycle_states": {
+      "EXP_AP_TILE_R0036_C0019_WINDOW_A_10m": "AWAITING_APPROVAL",
+      "EXP_AP_TILE_R0036_C0019_WINDOW_A_20m": "AWAITING_APPROVAL"
+    },
+    "sqlite_history_records_count": 2
+  },
+  "duplicate_check": {
+    "local_sqlite_duplicate_tasks": 0,
+    "active_sqlite_ee_task_ids": [],
+    "live_ee_accessible": false,
+    "live_ee_task_history_accessible": false,
+    "live_ee_probe_error": "TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError(\"HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "reason": "Live Earth Engine API is inaccessible in offline sandbox (name resolution failed for oauth2.googleapis.com). Task history inspection requires external authenticated PowerShell session.",
+    "assumption_of_no_duplicates_made": false
+  },
+  "safety_gates_validation": {
+    "gate_1_unconfirmed_dry_run_blocks_submission": true,
+    "gate_2_missing_approval_blocks_submission": true,
+    "gate_3_stale_checksum_blocks_submission": true,
+    "gate_4_offline_mode_cannot_call_live_ee": true,
+    "gate_5_zero_ee_tasks_submitted": true,
+    "gate_6_zero_downloads_performed": true,
+    "gate_7_zero_sqlite_approval_record_changes": true
+  },
+  "earth_engine_tasks_submitted": 0,
+  "downloads_performed": 0,
+  "sqlite_mutations_made": false,
+  "summary_recommendation": "Dry-run passed all verification gates. Both Kurnool Window A products are verified and ready for user approval and execution in an external authenticated PowerShell session."
+}

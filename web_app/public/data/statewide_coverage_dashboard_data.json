@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-12-01T13:02:43.512981+00:00",
+  "total_districts": 28,
+  "total_grid_cells": 1872,
+  "cells_with_local_imagery": 20,
+  "cells_pending_acquisition_approval": 1852,
+  "verified_field_boundaries": 0,
+  "verified_cotton_fields": 0,
+  "statewide_coverage_pct": 1.07,
+  "status": "PARTIAL_LOCAL_PILOT_20_OF_1872_CELLS_PENDING_APPROVAL"
+}

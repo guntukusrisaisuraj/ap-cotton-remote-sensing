@@ -1,0 +1,4 @@
+institution,recipient,email_verified,proposal_ready,supervisor_approval,submission_status,actual_submission_date,response_received,response_date,follow_up_required,collaboration_decision,evidence_reference
+ANGRAU,[UNVERIFIED],False,True,PENDING,NOT_SUBMITTED,,False,,True,PENDING,NONE
+APSAC,[UNVERIFIED],False,True,PENDING,NOT_SUBMITTED,,False,,True,PENDING,NONE
+ICAR_CICR,[UNVERIFIED],False,True,PENDING,NOT_SUBMITTED,,False,,True,PENDING,NONE

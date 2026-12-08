@@ -1,0 +1,83 @@
+{
+  "audit_version": "2.0.0-phase1e-manifest-integrity-audit",
+  "audit_timestamp_utc": "2026-11-10T12:40:00+00:00",
+  "manifest_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\geospatial\\outputs\\phase1e_export_manifest.json",
+  "manifest_id": "PHASE1E_AP_COTTON_V2_PILOT_MANIFEST_001",
+  "manifest_version": "2.0.0-phase1e",
+  "created_at_utc": "2026-11-10T12:09:06.341839+00:00",
+  "expected_manifest_sha256": "021f6ac740f36c2013f9dbd1942086db1fd0f20bc93464bd02b026488b76ac2f",
+  "recorded_manifest_sha256": "021f6ac740f36c2013f9dbd1942086db1fd0f20bc93464bd02b026488b76ac2f",
+  "recomputed_canonical_manifest_sha256": "021f6ac740f36c2013f9dbd1942086db1fd0f20bc93464bd02b026488b76ac2f",
+  "raw_file_bytes_sha256": "0fa164263ea93abd549d94e13f74b21a260d6a8810aa82795a4f6b5bfd696c18",
+  "canonical_sha256_matches_expected": true,
+  "canonical_sha256_matches_recorded": true,
+  "manifest_untampered": true,
+  "uniqueness_verification": {
+    "unique_export_ids_count": 20,
+    "unique_output_filenames_count": 20,
+    "duplicate_export_ids": [],
+    "duplicate_output_filenames": [],
+    "no_duplicate_product_ids_or_filenames": true
+  },
+  "product_counts": {
+    "manifest_json_export_products": 20,
+    "manifest_json_reference_full_window_products": 10,
+    "inventory_csv_rows": 20,
+    "sqlite_phase1_export_products_rows": 20,
+    "suitability_json_tiles": 5,
+    "suitability_json_primary_tile_windows": 10,
+    "ready_for_export_preparation_count": 18,
+    "review_required_count": 2,
+    "insufficient_observations_count": 0
+  },
+  "cross_file_consistency": {
+    "json_vs_csv_vs_sqlite_mismatches_count": 0,
+    "mismatches": [],
+    "all_20_products_consistent_across_json_csv_sqlite": true
+  },
+  "approval_and_submission_lock_verification": {
+    "manifest_approval_status": "AWAITING_APPROVAL",
+    "manifest_approved_by": null,
+    "manifest_approved_at_utc": null,
+    "manifest_approved_export_ids": [],
+    "sqlite_manifest_row": {
+      "manifest_id": "PHASE1E_AP_COTTON_V2_PILOT_MANIFEST_001",
+      "manifest_version": "2.0.0-phase1e",
+      "manifest_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\geospatial\\outputs\\phase1e_export_manifest.json",
+      "manifest_sha256": "021f6ac740f36c2013f9dbd1942086db1fd0f20bc93464bd02b026488b76ac2f",
+      "total_products": 20,
+      "ready_products": 18,
+      "approval_status": "AWAITING_APPROVAL",
+      "approved_by": null,
+      "approved_at_utc": null,
+      "approval_token_sha256": null,
+      "created_at_utc": "2026-11-10T11:39:15.890216+00:00"
+    },
+    "sqlite_products_awaiting_approval_count": 20,
+    "sqlite_products_approved_count": 0,
+    "sqlite_products_with_ee_task_id_count": 0,
+    "sqlite_legacy_export_tasks_live_submitted_count": 0,
+    "phase1f_registry_submitted_tasks_count": 0,
+    "exports_submitted_in_manifest": 0,
+    "tasks_created_in_manifest": 0,
+    "zero_ee_tasks_submitted_verified": true
+  },
+  "code_level_scientific_findings": {
+    "crs_and_grid_alignment": {
+      "grid_crs": "EPSG:6933",
+      "export_crs": "EPSG:32644",
+      "snapping_step_m": 20.0,
+      "nested_2_to_1_alignment_all_5_tiles": true
+    },
+    "sentinel2_sr_reflectance_scaling_and_dtype": {
+      "source_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "source_band_native_dtype_in_ee": "UINT16 (surface reflectance scaled by 10,000, i.e., scale_factor=0.0001)",
+      "ee_composite_reducer": "ee.ImageCollection.median() -> produces Float64/Double in Earth Engine when an even number of clear observations is averaged, or integer-valued Float64 when odd",
+      "explicit_divide_10000_applied_in_build_masked_composite_image": false,
+      "explicit_toFloat_or_toUint16_applied_in_build_masked_composite_image": false,
+      "explicit_unmask_nodata_applied_before_clip": false,
+      "volume_estimator_assumption": "float32 (4 bytes/band/pixel), total 214.87 MB uncompressed / 140.92 MB COG",
+      "technical_audit_note": "In `LiveEarthEngineBackendAdapter._build_masked_composite_image` (pilot_workflow.py:473-508), `col.map(_mask_scene).median().clip(ee_geom)` does not call `.toFloat()` or `.divide(10000.0)` or `.unmask(-9999.0)`. In Earth Engine, `.median()` on `UINT16` bands promotes the output band type to `double` (`float64`, 8 bytes/pixel) with values in the `[0, 10000]` DN scale and masked pixels exported as `NaN` (or GeoTIFF internal mask) unless `.toFloat()` is called. Furthermore, `validate_raster_product` (raster_validator.py:258-261) flags `NaN` values as an error if `src.nodata` is None! While this does not affect Phase 1E manifest readiness, it is a critical code finding documented in Section 5 of the audit report so that before Phase 1F submission, `_build_masked_composite_image` can cast `.toFloat()` (or `.unmask(-9999).toFloat()`) to match the manifest's `float32` and `-9999.0` NoData specification without altering the Phase 1E manifest JSON."
+    }
+  }
+}

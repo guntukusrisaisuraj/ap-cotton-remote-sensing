@@ -1,0 +1,9 @@
+item,estimated_qty,unit_cost,funds_approved,quotation_status
+GPS-enabled mobile devices,2,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Camera devices,2,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Power banks,2,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Local transportation,1,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Field personnel expenses,1,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Data storage and backup,1,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Printing and documentation,1,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION
+Optional high-resolution imagery,1,[ESTIMATED_UNIT_COST],False,MISSING_QUOTATION

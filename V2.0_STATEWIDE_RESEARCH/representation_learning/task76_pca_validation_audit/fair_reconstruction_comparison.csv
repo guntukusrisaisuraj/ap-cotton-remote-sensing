@@ -1,0 +1,6 @@
+model,train_mse_norm,val_mse_norm
+Training_Mean,1.0,1.2429
+PCA_16,0.024,0.0592
+PCA_32,0.0024,0.0119
+PCA_64,0.0001,0.0032
+Denoising_MLP_16_Clipped,0.0921,0.2187

@@ -1,0 +1,5 @@
+metric,value_ha,label
+Total AOI Area (ha),10000.0,AOI_TOTAL
+Valid Observation Area (ha),9959.57,VALID_DATA
+NoData Area (ha),40.43,NODATA
+Verified Cotton Acreage (ha),0.0,EXPLORATORY_CANDIDATE_AREA_NOT_CONFIRMED_COTTON_ACREAGE

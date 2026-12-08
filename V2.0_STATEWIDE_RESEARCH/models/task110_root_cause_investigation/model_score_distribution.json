@@ -1,0 +1,20 @@
+{
+  "train": {
+    "roc_auc": 0.9996212525338739,
+    "complement_roc_auc": 0.00037874746612610676,
+    "cotton_mean_score": 0.961525012689513,
+    "noncotton_mean_score": 0.015162387668485747
+  },
+  "val": {
+    "roc_auc": 0.26709569327018995,
+    "complement_roc_auc": 0.73290430672981,
+    "cotton_mean_score": 0.5626186347252198,
+    "noncotton_mean_score": 0.7974189084305902
+  },
+  "test": {
+    "roc_auc": 0.37048585071988,
+    "complement_roc_auc": 0.62951414928012,
+    "cotton_mean_score": 0.5277490908286664,
+    "noncotton_mean_score": 0.7146513606660795
+  }
+}

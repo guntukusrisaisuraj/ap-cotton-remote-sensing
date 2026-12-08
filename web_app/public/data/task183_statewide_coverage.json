@@ -1,0 +1,28 @@
+{
+  "readiness": {
+    "total_grid_cells": 1872,
+    "EXISTING_COMPLETE_STACK": 1,
+    "EXISTING_PARTIAL_STACK": 0,
+    "METADATA_AVAILABLE": 0,
+    "NOT_ASSESSED": 1871,
+    "status": "PARTIAL_STATEWIDE_COVERAGE_INVENTORY"
+  },
+  "plan": {
+    "phase_1_pilot": {
+      "cells": 1,
+      "description": "Existing R075_C073 94-band stack"
+    },
+    "phase_2_stratified_sample": {
+      "cells": 20,
+      "description": "Spatially stratified across AP agro-climatic zones"
+    },
+    "phase_3_regional_expansion": {
+      "cells": 100,
+      "description": "Major cotton-growing districts"
+    },
+    "phase_4_statewide": {
+      "cells": 1751,
+      "description": "Remaining statewide grid cells"
+    }
+  }
+}

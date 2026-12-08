@@ -1,0 +1,22 @@
+{
+  "W1": {
+    "description": "Sowing & Emergence",
+    "total_scenes_found": 24,
+    "best_estimated_cloud_free_pct": 93.59
+  },
+  "W2": {
+    "description": "Vegetative & Squaring",
+    "total_scenes_found": 24,
+    "best_estimated_cloud_free_pct": 91.73
+  },
+  "W3": {
+    "description": "Flowering & Boll Development",
+    "total_scenes_found": 24,
+    "best_estimated_cloud_free_pct": 99.95
+  },
+  "W4": {
+    "description": "Senescence & Picking",
+    "total_scenes_found": 31,
+    "best_estimated_cloud_free_pct": 99.99
+  }
+}

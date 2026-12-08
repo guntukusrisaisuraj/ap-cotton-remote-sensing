@@ -1,0 +1,2 @@
+district,source,note,status
+AP_MACRO_CONTEXT,AP DES,District totals are macro context only; not pixel-level ground truth,CONTEXT_ONLY

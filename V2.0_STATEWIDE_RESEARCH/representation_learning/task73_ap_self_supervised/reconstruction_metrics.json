@@ -1,0 +1,5 @@
+{
+  "dae_train_mse": 0.9618,
+  "dae_val_mse": 3775.4509,
+  "pca_val_mse": 3140.2278
+}

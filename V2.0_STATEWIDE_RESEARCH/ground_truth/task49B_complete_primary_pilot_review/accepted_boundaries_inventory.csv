@@ -1,0 +1,2 @@
+pilot_poly_id,area_ha,boundary_status,crop_identity,review_date,confidence_level,evidence_notes,evidence_status,training_eligibility
+POLY_01,0.16,ACCEPT_FIELD_BOUNDARY,COTTON (PENDING_EVIDENCE),2026-11-16T08:31:49+05:30,LOW,Boundary accepted by human reviewer; crop identity COTTON marked PENDING_EVIDENCE (no verified 2024-25 field/photo evidence).,PENDING_EVIDENCE,EXCLUDED

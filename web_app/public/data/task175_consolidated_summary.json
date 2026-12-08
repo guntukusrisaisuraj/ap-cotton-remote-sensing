@@ -1,0 +1,13 @@
+{
+  "total_candidates": 2144,
+  "boundary_quality_categories": {
+    "BOUNDARY_LOW_CONFIDENCE": 968,
+    "BOUNDARY_MEDIUM_CONFIDENCE": 880,
+    "BOUNDARY_HIGH_CONFIDENCE": 296
+  },
+  "merge_flags": 210,
+  "fragmentation_flags": 642,
+  "human_reviewed": 0,
+  "training_eligible": 0,
+  "status": "PASS_CONSOLIDATED_EXPLORATORY_PIPELINE"
+}

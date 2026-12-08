@@ -1,0 +1,44 @@
+{
+  "num_features": 31,
+  "model_feature_order_matches_schema": true,
+  "any_nan_or_inf": false,
+  "any_constant_band_train": false,
+  "vv_vh_ratio_features": [
+    {
+      "feature": "W1_VV_VH_ratio",
+      "train_min": 0.0,
+      "train_max": 311.77764892578125,
+      "train_std": 10.217474937438965,
+      "test_std": 3.4980244636535645,
+      "is_constant_train": false,
+      "has_nan_or_inf": false
+    },
+    {
+      "feature": "W2_VV_VH_ratio",
+      "train_min": 0.0,
+      "train_max": 348.8838195800781,
+      "train_std": 9.63654899597168,
+      "test_std": 2.7351768016815186,
+      "is_constant_train": false,
+      "has_nan_or_inf": false
+    },
+    {
+      "feature": "W3_VV_VH_ratio",
+      "train_min": 0.0,
+      "train_max": 472.27142333984375,
+      "train_std": 13.299468040466309,
+      "test_std": 4.136892795562744,
+      "is_constant_train": false,
+      "has_nan_or_inf": false
+    },
+    {
+      "feature": "W4_VV_VH_ratio",
+      "train_min": 0.0,
+      "train_max": 334.34307861328125,
+      "train_std": 10.086451530456543,
+      "test_std": 3.317044496536255,
+      "is_constant_train": false,
+      "has_nan_or_inf": false
+    }
+  ]
+}

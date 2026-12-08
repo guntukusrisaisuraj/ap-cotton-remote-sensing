@@ -1,0 +1,59 @@
+{
+  "test_data_only": true,
+  "all_tests_passed": true,
+  "cases": {
+    "missing_coordinates": {
+      "detected_errors": [
+        "MISSING_COORDINATES"
+      ],
+      "passed": true
+    },
+    "poor_gps_accuracy": {
+      "detected_errors": [
+        "POOR_GPS_ACCURACY"
+      ],
+      "passed": true
+    },
+    "duplicate_id": {
+      "detected_errors": [
+        "DUPLICATE_SURVEY_ID"
+      ],
+      "passed": true
+    },
+    "missing_photographs": {
+      "detected_errors": [
+        "MISSING_PHOTOGRAPHS"
+      ],
+      "passed": true
+    },
+    "invalid_geometry": {
+      "detected_errors": [
+        "INVALID_GEOMETRY"
+      ],
+      "passed": true
+    },
+    "missing_consent": {
+      "detected_errors": [
+        "MISSING_OR_DENIED_CONSENT"
+      ],
+      "passed": true
+    },
+    "unknown_crop_identity": {
+      "detected_errors": [
+        "UNKNOWN_CROP_IDENTITY"
+      ],
+      "passed": true
+    },
+    "incomplete_record": {
+      "detected_errors": [
+        "MISSING_SURVEY_ID",
+        "MISSING_COORDINATES",
+        "MISSING_GPS_ACCURACY",
+        "MISSING_OR_DENIED_CONSENT",
+        "MISSING_PHOTOGRAPHS",
+        "UNKNOWN_CROP_IDENTITY"
+      ],
+      "passed": true
+    }
+  }
+}

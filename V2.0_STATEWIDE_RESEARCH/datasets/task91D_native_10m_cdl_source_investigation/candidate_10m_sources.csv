@@ -1,0 +1,5 @@
+source,url,access_method,resolution_m,bounded_automated_possible
+USDA NASS 2024 10m National Archive,https://www.nass.usda.gov/Research_and_Science/Cropland/Release/datasets/2024_10m_cdls.zip,HTTP ZIP (~9.0 GB),10,False
+USDA CroplandCROS Portal,https://croplandcros.scinet.usda.gov/,Interactive Browser Export,10,False
+USDA CropScape GetCDLFile,https://nassgeodata.gmu.edu/axis2/services/CDLService/GetCDLFile,SOAP/HTTP API,30,True (30m only)
+Google Earth Engine USDA/NASS/CDL,https://developers.google.com/earth-engine/datasets/catalog/USDA_NASS_CDL,GEE Export,30,True (30m only)

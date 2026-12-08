@@ -1,0 +1,7 @@
+dataset_name,licence,access
+Xinjiang Cotton Spectral Dataset (2020),Project Baseline,LOCAL_AVAILABLE
+USDA NASS Cropland Data Layer (CDL),Public Domain (USDA NASS),OPEN_GEE_CATALOG
+AgriFieldNet India,CC-BY-4.0,LOCAL_AND_OPEN
+"Zenodo India 10,000 Crop Field Boundaries",CC-BY-4.0,LOCAL_AVAILABLE
+"SICKLE (IIIT-Delhi, WACV 2024)",Research-only (Request Form),REQUIRES_FORM_APPROVAL
+CropHarvest / Sen4AgriNet / ESA WorldCereal,Open / CC-BY,OPEN

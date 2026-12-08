@@ -1,0 +1,7 @@
+source_name,spatial_resolution,pilot_coverage_kadapa_nellore,access_requirements,license_and_research_use,download_or_view,suitability_for_field_boundaries
+"Sentinel-2 L2A (Copernicus / GEE)",10 m,"YES (100% of Kadapa T43PHS & Nellore T44PKU)",Open (already local 74-band stacks),"Copernicus Open Access (free academic/commercial)",Downloadable (local),MODERATE (good for >=0.4 ha; blurs narrow bunds)
+"Landsat Collection 2 (USGS)",30 m,"YES (100%)",Open,USGS Public Domain,Downloadable,UNSUITABLE (30m too coarse for smallholder bunds)
+"PlanetScope (Planet Education & Research Program)",3.0 m,"YES (global daily archive, subject to quota)",Free application with academic email,"Planet Education & Research (non-commercial academic)",Downloadable (quota),HIGH (3m resolves smallholder bunds & edges)
+"Airbus SPOT 6/7 (1.5 m) via ESA TPM",1.5 m,"YES (archive)",Commercial or ESA Third-Party Mission proposal,Restricted / Proposal-based,Downloadable upon approval,HIGH (1.5m used by Zenodo 7315090)
+"ISRO Bhuvan / NRSC (LISS-IV 5.8 m / Cartosat 1-2.5 m)",1.0 - 5.8 m,"YES (India)",View-only WMS or formal NRSC/DOS data request,NRSC/Govt of India terms,View-only / Institutional request,HIGH (if institutional download approved)
+"Maxar Open Data Program",0.3 - 0.5 m,"NO (disaster-event footprints only)",Open for listed disasters,CC-BY-NC 4.0,Downloadable (disaster areas only),NOT_APPLICABLE_TO_KADAPA_NELLORE_PILOTS

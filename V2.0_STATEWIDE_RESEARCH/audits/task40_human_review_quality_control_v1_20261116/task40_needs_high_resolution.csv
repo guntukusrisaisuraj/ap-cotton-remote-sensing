@@ -1,0 +1,1 @@
+polygon_id,source_polygon_id,reviewer_decision,reviewer_id,review_date,evidence_source,evidence_date,boundary_visibility,geometry_correctness,field_presence,confidence_level,reviewer_comments,accepted_for_segmentation,rejection_reason

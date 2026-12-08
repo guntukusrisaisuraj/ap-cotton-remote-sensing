@@ -1,0 +1,16 @@
+{
+  "dataset_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\fast_training\\cotton_all_usable_spectral_samples_2020.csv",
+  "total_rows": 2983,
+  "train_rows": 2386,
+  "test_rows": 597,
+  "train_class_counts": {
+    "other": 1021,
+    "cotton": 1365
+  },
+  "test_class_counts": {
+    "other": 256,
+    "cotton": 341
+  },
+  "random_state": 42,
+  "test_size": 0.2
+}

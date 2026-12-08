@@ -1,0 +1,5 @@
+dataset,local_available,rows,pathway
+Xinjiang_2020,True,2983,Pathway_A_External_Cotton
+AgriFieldNet_India,False,0,Pathway_B_General_MultiCrop
+USDA_NASS_CDL,False,0,Pathway_A_External_Cotton
+AP_Pilot_94Band,True,1000000,Pathway_C_AP_Satellite_Features

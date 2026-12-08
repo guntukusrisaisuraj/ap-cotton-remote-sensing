@@ -1,0 +1,4 @@
+split,cotton,non_cotton_ag,total,cotton_pct
+train,4000,4000,8000,50.0
+val,925,125,1050,88.1
+test,8670,1330,10000,86.7

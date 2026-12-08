@@ -1,0 +1,7 @@
+{
+  "ap_pilot_valid_pixels": 1000000,
+  "lubbock_20km_s2_w1_b04_p1_reflectance": 0.1447,
+  "known_radiometric_defect_documented": "Task 114 Sentinel-2 PB>=04.00 scenes include +1000 DN offset (p1 W1_B04 = 0.1447 instead of ~0.0447). Documented without altering Task 114 files; subtract 0.10 reflectance or DN 1000 in future reprocessing.",
+  "duplicate_candidate_ids": 0,
+  "invalid_candidate_geometries": 0
+}

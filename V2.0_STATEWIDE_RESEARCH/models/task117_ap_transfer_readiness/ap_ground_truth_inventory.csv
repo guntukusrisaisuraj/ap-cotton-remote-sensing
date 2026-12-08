@@ -1,0 +1,4 @@
+category,status,source,rows_in_coverage_report
+Verified Cotton Labels,INSUFFICIENT_OR_PENDING_HUMAN_REVIEW,d:\AgriFieldNet_Project\Crop_Datasets\Cotton\ap_cotton_master_system\ground_truth\ap_cotton_gt_v1\AP_GROUND_TRUTH_COVERAGE_REPORT.csv,26
+Verified Non-Cotton Crop Labels,INSUFFICIENT_OR_PENDING_HUMAN_REVIEW,d:\AgriFieldNet_Project\Crop_Datasets\Cotton\ap_cotton_master_system\ground_truth\ap_cotton_gt_v1\AP_GROUND_TRUTH_COVERAGE_REPORT.csv,26
+Pending-Evidence / Unreviewed Polygons,DO_NOT_USE_FOR_TRAINING,task30/task40/task82 human review packs,0

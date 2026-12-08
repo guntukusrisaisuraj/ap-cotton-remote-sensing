@@ -1,0 +1,36 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="AP_GRID_10K_R075_C073_Reference_Review" version="3.44.15">
+  <title>AP_GRID_10K_R075_C073 Manual Reference Polygon Review</title>
+  <projectCrs>
+    <spatialrefsys>
+      <authid>EPSG:6933</authid>
+    </spatialrefsys>
+  </projectCrs>
+  <maplayers>
+    <maplayer type="vector" geometry="Polygon">
+      <layername>primary_pilot_reference_review</layername>
+      <datasource>./primary_pilot_reference_review.gpkg|layername=reference_review</datasource>
+      <provider>ogr</provider>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon">
+      <layername>primary_pilot_overlay</layername>
+      <datasource>./primary_pilot_overlay.gpkg|layername=original_15_polygons</datasource>
+      <provider>ogr</provider>
+    </maplayer>
+    <maplayer type="raster">
+      <layername>W3_OCT_NOV_RGB</layername>
+      <datasource>./seasonal_visualization_layers/W3_OCT_NOV_RGB.tif</datasource>
+      <provider>gdal</provider>
+    </maplayer>
+    <maplayer type="raster">
+      <layername>W4_DEC_JAN_RGB</layername>
+      <datasource>./seasonal_visualization_layers/W4_DEC_JAN_RGB.tif</datasource>
+      <provider>gdal</provider>
+    </maplayer>
+    <maplayer type="raster">
+      <layername>74band_feature_stack</layername>
+      <datasource>../../controlled_acquisitions/task20_primary_pilot_R075_C073_20261115/AP_GRID_10K_R075_C073_74band_feature_stack.tif</datasource>
+      <provider>gdal</provider>
+    </maplayer>
+  </maplayers>
+</qgis>

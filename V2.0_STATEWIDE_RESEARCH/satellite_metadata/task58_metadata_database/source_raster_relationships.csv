@@ -1,0 +1,9 @@
+source_raster,collection_id,seasonal_window,composite_start_date,composite_end_date
+task20_s2_74band_stack,COPERNICUS/S2_SR_HARMONIZED,Early_Kharif,2024-06-01,2024-07-31
+task36_s1_20band_stack,COPERNICUS/S1_GRD,Early_Kharif,2024-06-01,2024-07-31
+task20_s2_74band_stack,COPERNICUS/S2_SR_HARMONIZED,Peak_Kharif,2024-08-01,2024-10-31
+task36_s1_20band_stack,COPERNICUS/S1_GRD,Peak_Kharif,2024-08-01,2024-10-31
+task20_s2_74band_stack,COPERNICUS/S2_SR_HARMONIZED,Late_Kharif_Harvest,2024-11-01,2025-01-31
+task36_s1_20band_stack,COPERNICUS/S1_GRD,Late_Kharif_Harvest,2024-11-01,2025-01-31
+task20_s2_74band_stack,COPERNICUS/S2_SR_HARMONIZED,Summer_Rabi,2025-02-01,2025-04-30
+task36_s1_20band_stack,COPERNICUS/S1_GRD,Summer_Rabi,2025-02-01,2025-04-30

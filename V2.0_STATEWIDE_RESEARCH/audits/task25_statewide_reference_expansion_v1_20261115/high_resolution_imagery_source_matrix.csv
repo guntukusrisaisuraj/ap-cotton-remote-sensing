@@ -1,0 +1,5 @@
+source,resolution_m,temporal_coverage,access_mechanism,suitability
+PlanetScope 3 m (Education & Research),3.0,Daily-to-weekly 2024-2025,Academic E&R Application (non-commercial),HIGH — best match for 2024-2025 verification of sub-hectare AP fields
+Airbus SPOT 1.5 m / 6 m Archive,1.5,Archive (pre-2022 source of Zenodo 7315090),Commercial / ESA Third Party Mission proposal,"MEDIUM — restricted licensing, limited 2024-2025 free access"
+NRSC / Bhuvan High-Res (LISS-IV / Cartosat),5.8,Periodic national coverage,Institutional / Academic request to NRSC,"MEDIUM — LISS-IV 5.8 m useful, requires formal institutional approval"
+Maxar Open Data,0.3,Disaster-event only,Public AWS S3,LOW — no routine agricultural coverage over AP pilot cells

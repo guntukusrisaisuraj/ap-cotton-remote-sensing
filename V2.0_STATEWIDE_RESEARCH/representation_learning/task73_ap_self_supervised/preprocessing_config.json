@@ -1,0 +1,5 @@
+{
+  "imputer": "median",
+  "scaler": "StandardScaler",
+  "fitted_on": "train_patches_only"
+}

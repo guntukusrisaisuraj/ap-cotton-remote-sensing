@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "partition": "train",
+        "row_block": 0,
+        "buffer_to_val_km": 5.0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "partition": "buffer_5km",
+        "row_block": 1
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "partition": "val",
+        "row_block": 2,
+        "buffer_to_train_km": 5.0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "partition": "test_reserved",
+        "row_block": 3
+      },
+      "geometry": null
+    }
+  ]
+}

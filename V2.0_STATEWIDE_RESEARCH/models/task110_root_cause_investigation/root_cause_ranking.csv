@@ -1,0 +1,4 @@
+rank,cause,severity,evidence
+1,Severe spatial non-stationarity / reversed feature-class relationships between train (north) and val/test,HIGH,"Train ROC-AUC=0.9996 vs Val ROC-AUC=0.2671, Test ROC-AUC=0.3705."
+2,"Extreme class imbalance & small non-cotton sample size in train/val (309 non-cotton in train, 149 in val)",HIGH,"Model predicts 99.5%+ cotton at threshold 0.10, yielding Test Balanced Accuracy = 0.5010."
+3,Train and Val are not spatially blocked from each other (both in northern rows),MEDIUM,Validation set cannot detect spatial overfitting to northern fields.

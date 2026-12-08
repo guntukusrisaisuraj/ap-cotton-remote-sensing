@@ -1,0 +1,6 @@
+{
+  "all_tests_passed": true,
+  "duplicate_caught": true,
+  "invalid_utc_caught": true,
+  "composite_date_inconsistency_caught": true
+}

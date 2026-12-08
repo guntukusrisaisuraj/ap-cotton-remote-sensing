@@ -1,0 +1,15 @@
+{
+  "gps_accuracy_max_m": 5.0,
+  "required_photos": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "closeup"
+  ],
+  "require_unique_survey_id": true,
+  "require_valid_coordinates": true,
+  "require_consent_status": true,
+  "small_field_rule": "If field cannot support a 20m interior point, record small_field_edge_limitation=True instead of inventing a coordinate.",
+  "promotion_rule": "Never auto-promote survey records to verified ground truth; require human evidence review."
+}

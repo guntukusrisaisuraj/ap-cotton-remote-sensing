@@ -1,0 +1,3 @@
+raster_stack,collection_id,scene_level_ids_recorded,mapping_status
+task20_s2_74band_stack,COPERNICUS/S2_SR_HARMONIZED,0,SOURCE_LINK_MISSING
+task36_s1_20band_stack,COPERNICUS/S1_GRD,0,SOURCE_LINK_MISSING

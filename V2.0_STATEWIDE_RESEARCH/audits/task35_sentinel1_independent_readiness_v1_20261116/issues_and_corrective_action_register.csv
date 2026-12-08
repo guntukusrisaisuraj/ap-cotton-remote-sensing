@@ -1,0 +1,2 @@
+issue_id,severity,description,action
+NONE_BLOCKING,INFO,All W1-W4 windows have >0 IW VV+VH scenes for both AOIs; 5/5 independent tests passed.,Ready for controlled Sentinel-1 acquisition upon user approval.

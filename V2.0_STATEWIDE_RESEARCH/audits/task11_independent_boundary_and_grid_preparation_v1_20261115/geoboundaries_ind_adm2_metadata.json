@@ -1,0 +1,10 @@
+{
+  "status": "SUCCESS",
+  "source_url": "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/",
+  "boundaryYearRepresented": "2021",
+  "boundaryISO": "IND",
+  "boundaryType": "ADM2",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "gjDownloadURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson",
+  "download_date_utc": "2026-11-15T14:05:40.268664+00:00"
+}

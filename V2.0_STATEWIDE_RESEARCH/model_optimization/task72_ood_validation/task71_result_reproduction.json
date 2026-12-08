@@ -1,0 +1,5 @@
+{
+  "ap_sample_size": 10000,
+  "ap_ood_pct": 100.0,
+  "ap_indist_pct": 0.0
+}

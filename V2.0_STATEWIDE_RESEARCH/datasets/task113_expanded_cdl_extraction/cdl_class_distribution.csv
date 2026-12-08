@@ -1,0 +1,36 @@
+cdl_code,pixel_count,hectares,binary_label,category
+2,905081,9050.81,1,Cotton
+122,844563,8445.63,255,Excluded
+176,769853,7698.53,255,Excluded
+123,508559,5085.59,255,Excluded
+121,505856,5058.56,255,Excluded
+124,217241,2172.41,255,Excluded
+4,49384,493.84,0,Eligible Non-Cotton Ag
+24,43375,433.75,0,Eligible Non-Cotton Ag
+111,31596,315.96,255,Excluded
+141,23459,234.59,255,Excluded
+131,19330,193.3,255,Excluded
+142,19217,192.17,255,Excluded
+152,18287,182.87,255,Excluded
+61,16066,160.66,255,Excluded
+1,12244,122.44,0,Eligible Non-Cotton Ag
+27,3076,30.76,0,Eligible Non-Cotton Ag
+36,2847,28.47,0,Eligible Non-Cotton Ag
+28,2337,23.37,0,Eligible Non-Cotton Ag
+74,2017,20.17,255,Excluded
+5,1668,16.68,0,Eligible Non-Cotton Ag
+29,827,8.27,0,Eligible Non-Cotton Ag
+222,643,6.43,255,Excluded
+195,565,5.65,255,Excluded
+37,539,5.39,0,Eligible Non-Cotton Ag
+53,401,4.01,0,Eligible Non-Cotton Ag
+6,277,2.77,0,Eligible Non-Cotton Ag
+205,246,2.46,255,Excluded
+59,112,1.12,0,Eligible Non-Cotton Ag
+190,97,0.97,255,Excluded
+143,72,0.72,255,Excluded
+69,54,0.54,255,Excluded
+67,51,0.51,255,Excluded
+68,31,0.31,255,Excluded
+43,26,0.26,0,Eligible Non-Cotton Ag
+236,3,0.03,255,Excluded

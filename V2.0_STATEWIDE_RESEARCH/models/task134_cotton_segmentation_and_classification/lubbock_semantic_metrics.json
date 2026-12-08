@@ -1,0 +1,49 @@
+{
+  "benchmark_region": "Lubbock, Texas 20x20km (NOT AP)",
+  "ap_test_labels_available": 0,
+  "ap_model_accuracy_claimed": false,
+  "models": [
+    {
+      "model": "RandomForest_Reg",
+      "benchmark": "LUBBOCK_20KM_EXTERNAL_ONLY",
+      "frozen_threshold": 0.5,
+      "test_accuracy": 0.8422,
+      "test_balanced_acc": 0.7661,
+      "test_macro_f1": 0.7164,
+      "test_cotton_iou": 0.827,
+      "test_noncotton_iou": 0.3583,
+      "test_mean_iou": 0.5926,
+      "test_cotton_dice": 0.9053,
+      "test_roc_auc": 0.8463,
+      "test_pr_auc": 0.9724
+    },
+    {
+      "model": "ExtraTrees_Reg",
+      "benchmark": "LUBBOCK_20KM_EXTERNAL_ONLY",
+      "frozen_threshold": 0.3,
+      "test_accuracy": 0.8791,
+      "test_balanced_acc": 0.7266,
+      "test_macro_f1": 0.7318,
+      "test_cotton_iou": 0.8701,
+      "test_noncotton_iou": 0.3633,
+      "test_mean_iou": 0.6167,
+      "test_cotton_dice": 0.9306,
+      "test_roc_auc": 0.8373,
+      "test_pr_auc": 0.9697
+    },
+    {
+      "model": "HistGradientBoosting_Reg",
+      "benchmark": "LUBBOCK_20KM_EXTERNAL_ONLY",
+      "frozen_threshold": 0.5,
+      "test_accuracy": 0.8367,
+      "test_balanced_acc": 0.7327,
+      "test_macro_f1": 0.6966,
+      "test_cotton_iou": 0.8228,
+      "test_noncotton_iou": 0.3249,
+      "test_mean_iou": 0.5738,
+      "test_cotton_dice": 0.9028,
+      "test_roc_auc": 0.8412,
+      "test_pr_auc": 0.971
+    }
+  ]
+}

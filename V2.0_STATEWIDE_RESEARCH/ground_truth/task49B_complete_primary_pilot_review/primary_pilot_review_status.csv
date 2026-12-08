@@ -1,0 +1,16 @@
+pilot_poly_id,area_ha,boundary_status,crop_identity,review_date,confidence_level,evidence_notes,evidence_status,training_eligibility
+POLY_01,0.16,ACCEPT_FIELD_BOUNDARY,COTTON (PENDING_EVIDENCE),2026-11-16T08:31:49+05:30,LOW,Boundary accepted by human reviewer; crop identity COTTON marked PENDING_EVIDENCE (no verified 2024-25 field/photo evidence).,PENDING_EVIDENCE,EXCLUDED
+POLY_02,0.0668,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:21:17+05:30,LOW,"Very small parcel (0.0668 ha, <7 Sentinel-2 10m pixels) with substantial mixed-pixel and boundary uncertainty; higher-resolution imagery and independent field verification required.",UNVERIFIED,EXCLUDED
+POLY_03,0.1252,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:23:46+05:30,LOW,"Small parcel (0.1252 ha, ~12.5 Sentinel-2 10m pixels) with potential mixed-pixel boundary effects; higher-resolution imagery or independent field evidence required.",UNVERIFIED,EXCLUDED
+POLY_04,0.3469,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:27:07+05:30,LOW,"Historical boundary (2019-2021, 0.3469 ha) not independently confirmed against 2024-25 imagery; no field-visit photos or high-resolution imagery available.",UNVERIFIED,EXCLUDED
+POLY_05,0.2025,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:28:58+05:30,LOW,"Historical boundary (2019-2021, 0.2025 ha) not independently verified against 2024-25 imagery; no field-visit photos or high-resolution imagery available.",UNVERIFIED,EXCLUDED
+POLY_06,0.0497,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:35:35+05:30,LOW,"Very small parcel (0.0497 ha); Sentinel-2 10m imagery has significant mixed-pixel limitations. No verified 2024-25 field-visit photos or sub-meter imagery available.",UNVERIFIED,EXCLUDED
+POLY_07,0.0982,NEEDS_HIGH_RESOLUTION,COTTON (PENDING_EVIDENCE),2026-11-16T16:37:43+05:30,LOW,"Historical boundary dates from 2019-2021. Small parcel of 0.0982 ha with mixed-pixel limitations at Sentinel-2 10m resolution. No verified 2024-25 field-visit photographs or sub-meter imagery. Further high-resolution verification is required.",PENDING_EVIDENCE,EXCLUDED
+POLY_08,0.1258,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:40:47+05:30,LOW,"Small parcel (0.1258 ha, ~12.6 Sentinel-2 10m pixels) with mixed-pixel effects; 2019-2021 boundary not independently verified for 2024-25. No field-visit photos, crop records, or sub-meter imagery.",UNVERIFIED,EXCLUDED
+POLY_09,0.0813,UNREVIEWED,UNKNOWN_UNVERIFIED,,,,UNVERIFIED,EXCLUDED
+POLY_10,0.3905,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:46:28+05:30,LOW,"Historical boundary (2019-2021, 0.3905 ha) not independently confirmed against 2024-25 field conditions; no field-visit photos, crop records, or sub-meter imagery available.",UNVERIFIED,EXCLUDED
+POLY_11,0.0722,NEEDS_HIGH_RESOLUTION,UNKNOWN_UNVERIFIED,2026-11-16T16:50:01+05:30,LOW,"Very small parcel (0.0722 ha, ~7.2 Sentinel-2 10m pixels) with mixed-pixel effects; 2019-2021 boundary not independently confirmed for 2024-25. No field-visit photos, crop records, or sub-meter imagery.",UNVERIFIED,EXCLUDED
+POLY_12,0.0718,UNREVIEWED,UNKNOWN_UNVERIFIED,,,,UNVERIFIED,EXCLUDED
+POLY_13,0.0753,UNREVIEWED,UNKNOWN_UNVERIFIED,,,,UNVERIFIED,EXCLUDED
+POLY_14,0.0905,UNREVIEWED,UNKNOWN_UNVERIFIED,,,,UNVERIFIED,EXCLUDED
+POLY_15,0.0886,UNREVIEWED,UNKNOWN_UNVERIFIED,,,,UNVERIFIED,EXCLUDED

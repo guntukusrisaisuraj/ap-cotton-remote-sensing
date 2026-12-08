@@ -1,0 +1,12 @@
+{
+  "aoi_id": "AP_GRID_10K_R041_C038",
+  "crs": "EPSG:6933",
+  "resolution_m": 10,
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "s2_bands": 74,
+  "s1_bands": 20,
+  "fused_bands": 94
+}

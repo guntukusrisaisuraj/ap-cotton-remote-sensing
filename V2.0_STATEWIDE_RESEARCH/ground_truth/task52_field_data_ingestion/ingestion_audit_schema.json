@@ -1,0 +1,12 @@
+{
+  "audit_fields": [
+    "survey_id",
+    "ingestion_timestamp",
+    "boundary_status",
+    "crop_status",
+    "training_eligibility",
+    "validation_errors",
+    "reviewer_id",
+    "decision_timestamp"
+  ]
+}

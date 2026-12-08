@@ -1,0 +1,11 @@
+{
+  "total_usable_samples": 2983,
+  "exact_4band_duplicates": 1,
+  "exact_coordinate_duplicates": 1,
+  "test_samples_with_exact_4band_match_in_train": 0,
+  "spatial_metadata_available": true,
+  "valid_coordinate_rows": 2983,
+  "spatial_autocorrelation_risk": "HIGH \u2014 random point split allows nearby points from the same field/cluster in both train and test.",
+  "preprocessing_leakage": "NONE \u2014 SimpleImputer(median) and StandardScaler fitted inside sklearn Pipelines on training fold only.",
+  "test_set_tuning": "NONE \u2014 all hyperparameter tuning performed via 5-fold StratifiedKFold on training partition only."
+}

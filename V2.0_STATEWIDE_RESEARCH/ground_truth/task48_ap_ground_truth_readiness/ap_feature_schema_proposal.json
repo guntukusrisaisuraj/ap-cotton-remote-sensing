@@ -1,0 +1,37 @@
+{
+  "schema_name": "ap_multitemporal_94band_v1",
+  "compatible_with_task47_13feature_model": false,
+  "task47_feature_count": 13,
+  "proposed_ap_band_count": 94,
+  "crs": "EPSG:32644 / EPSG:6933 (aligned to 10m Sentinel-2 grid)",
+  "sentinel2_spectral_bands": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "sentinel2_indices": [
+    "NDVI",
+    "EVI",
+    "NDWI",
+    "NDRE",
+    "SAVI"
+  ],
+  "sentinel1_sar_bands": [
+    "VV",
+    "VH",
+    "VV_VH_ratio"
+  ],
+  "temporal_windows": [
+    "kharif_early",
+    "kharif_peak",
+    "kharif_late"
+  ],
+  "missing_value_and_nodata": "Mask raster NoData (-9999 / NaN) before zonal/point extraction; impute only inside training-fold Pipeline."
+}

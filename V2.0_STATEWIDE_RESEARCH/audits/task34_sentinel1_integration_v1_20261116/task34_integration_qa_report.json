@@ -1,0 +1,7 @@
+{
+  "tests_run": 5,
+  "tests_passed": true,
+  "primary_aoi_total_s1_scenes": 19,
+  "secondary_aoi_total_s1_scenes": 20,
+  "protected_baseline_status": "PASS"
+}

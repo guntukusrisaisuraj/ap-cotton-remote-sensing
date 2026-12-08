@@ -1,0 +1,5 @@
+dataset,covers_ap,neighbouring_states,includes_cotton,includes_noncotton,year,resolution,label_type,license,access
+ESA WorldCereal 2021 (10m),True,True,False,True,2021,10m,Satellite-derived,CC BY 4.0,Public (Zenodo / GEE / Viewer)
+"SICKLE (Cauvery Delta, Tamil Nadu)",False,True,False,True,2018-2021,10m S2 + S1 + L8,Field-survey verified,Open Research,Public (GitHub: Depanshu-Sani/SICKLE)
+AgriFieldNet India,False,False,False,True,2021-2022,10m S2,Field-survey verified,CC BY 4.0,Public (Source Cooperative / MLHub)
+MNCFC FASAL / NRSC Bhuvan,True,True,True,True,Multi-year,Field points / 10-30m,Field points + Satellite-derived,Government / Restricted,Institutional approval required

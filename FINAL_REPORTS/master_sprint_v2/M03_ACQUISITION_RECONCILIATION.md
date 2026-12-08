@@ -1,0 +1,5 @@
+# M03 Acquisition Reconciliation
+
+- task-11819: RUNNING
+- Global QA: NOT_RUN
+- Live Queue: {'COMPLETE_VALIDATED': 3493, 'DOWNLOADING': 4, 'PARTIAL': 216, 'PENDING': 1854, 'RETRY_PENDING': 1288}

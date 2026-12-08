@@ -1,0 +1,11 @@
+{
+  "Pathway_A_4Band": [
+    "B2",
+    "B3",
+    "B4",
+    "B8"
+  ],
+  "Pathway_B_MultiTemporal_S2": "74-band seasonal S2 composites",
+  "Pathway_C_Fused_S1_S2": "94-band S1+S2 fused stack",
+  "strict_rule": "Never force 4-band datasets into 94-band schema."
+}

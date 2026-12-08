@@ -1,0 +1,28 @@
+{
+  "fields": [
+    "satellite",
+    "sensor",
+    "product_id",
+    "acquisition_datetime_utc",
+    "acquisition_date",
+    "collection_id",
+    "seasonal_window",
+    "composite_start",
+    "composite_end",
+    "cloud_percentage",
+    "orbit_direction",
+    "relative_orbit",
+    "polarization",
+    "source_raster",
+    "source_checksum",
+    "processing_datetime_utc",
+    "export_task_id",
+    "provenance_status"
+  ],
+  "provenance_statuses": [
+    "ORIGINAL_SOURCE_LINK_VERIFIED",
+    "HISTORICAL_CATALOG_CANDIDATE",
+    "PARTIALLY_RECONSTRUCTED",
+    "SOURCE_LINK_MISSING"
+  ]
+}

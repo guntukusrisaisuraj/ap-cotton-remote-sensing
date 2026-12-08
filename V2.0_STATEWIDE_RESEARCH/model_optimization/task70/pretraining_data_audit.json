@@ -1,0 +1,21 @@
+{
+  "source_rows": 2983,
+  "task46b_holdout_excluded": true,
+  "working_pool_rows": 2179,
+  "features": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "NDVI",
+    "NDWI",
+    "GNDVI",
+    "B8_B3_ratio",
+    "B4_B3_ratio",
+    "Brightness"
+  ],
+  "class_counts_pool": {
+    "other": 929,
+    "cotton": 1250
+  }
+}

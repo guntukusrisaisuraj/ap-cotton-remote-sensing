@@ -1,0 +1,4 @@
+band,code,meaning,notes
+classification,100,"Product-specific class present (e.g., temporarycrops, maize, irrigation)",Does NOT distinguish cotton
+classification,0,Other / background,Not verified non-cotton
+confidence,0..100,Model confidence percentage,Auxiliary quality indicator

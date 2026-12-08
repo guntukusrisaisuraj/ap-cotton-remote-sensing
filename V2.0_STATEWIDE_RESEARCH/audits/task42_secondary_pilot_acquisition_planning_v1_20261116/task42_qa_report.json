@@ -1,0 +1,7 @@
+{
+  "aoi_valid": true,
+  "s2_total_scenes": 24,
+  "s1_total_scenes": 20,
+  "readiness_decision": "READY_FOR_CONTROLLED_SECONDARY_ACQUISITION_AWAITING_USER_APPROVAL",
+  "protected_baseline_status": "PASS"
+}

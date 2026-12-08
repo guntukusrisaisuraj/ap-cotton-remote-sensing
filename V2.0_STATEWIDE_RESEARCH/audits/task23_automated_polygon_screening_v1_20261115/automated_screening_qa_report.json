@@ -1,0 +1,9 @@
+{
+  "task20_checksums_ok": true,
+  "polygons_screened": 15,
+  "category_counts": {
+    "HIGH_PRIORITY_FOR_MANUAL_REVIEW": 13,
+    "LOW_IMAGE_VISIBILITY": 2
+  },
+  "protected_baseline_status": "PASS"
+}

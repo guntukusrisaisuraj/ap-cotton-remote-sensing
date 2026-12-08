@@ -1,0 +1,7 @@
+{
+  "decision": "PARTIAL_AP_REFERENCE_ACCESS_REQUIRED",
+  "verified_ap_cotton_labels": 0,
+  "verified_ap_noncotton_labels": 0,
+  "unverified_candidate_records": "Pending human-review packs (excluded from supervised training)",
+  "external_region_reference_records": "Lubbock 2024 CDL (905,081 cotton px in 20km AOI) & Xinjiang"
+}

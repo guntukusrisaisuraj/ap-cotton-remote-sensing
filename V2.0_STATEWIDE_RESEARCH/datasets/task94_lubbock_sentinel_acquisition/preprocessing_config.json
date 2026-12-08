@@ -1,0 +1,7 @@
+{
+  "common_grid_crs": "EPSG:5070",
+  "resolution_m": 10,
+  "label_resampling": "nearest",
+  "s2_cloud_mask": "SCL_cloud_shadow_mask",
+  "s1_polarizations": ["VV", "VH"]
+}

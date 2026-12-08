@@ -1,0 +1,25 @@
+{
+  "kadapa": {
+    "pilot_id": "KADAPA_T43PHS",
+    "crs": "EPSG:32643",
+    "gpkg_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\audits\\task16_local_pilot_annotation_v1_20261115\\kadapa_t43phs_annotation_v1.gpkg",
+    "qgs_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\audits\\task16_local_pilot_annotation_v1_20261115\\kadapa_t43phs_annotation_v1.qgs",
+    "manual_accepted_count": 0,
+    "manual_rejected_count": 0,
+    "manual_uncertain_count": 0,
+    "manual_needs_high_res_count": 0,
+    "export_status": "BLOCKED_ZERO_ACCEPTED_POLYGONS"
+  },
+  "nellore": {
+    "pilot_id": "NELLORE_T44PKU",
+    "crs": "EPSG:32644",
+    "gpkg_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\audits\\task16_local_pilot_annotation_v1_20261115\\nellore_t44pku_annotation_v1.gpkg",
+    "qgs_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\audits\\task16_local_pilot_annotation_v1_20261115\\nellore_t44pku_annotation_v1.qgs",
+    "manual_accepted_count": 0,
+    "manual_rejected_count": 0,
+    "manual_uncertain_count": 0,
+    "manual_needs_high_res_count": 0,
+    "export_status": "BLOCKED_ZERO_ACCEPTED_POLYGONS"
+  },
+  "split_readiness": "NOT_READY_ZERO_ANNOTATIONS"
+}

@@ -1,0 +1,11 @@
+test_id,check,status,detail
+M03-01,Valid genuine Sentinel-2 canary,PASS,valid_pct=100.0
+M03-02,Corrupted GeoTIFF rejected,PASS,unreadable rejected
+M03-03,Wrong CRS rejected,PASS,EPSG:4326 rejected
+M03-04,Missing band (count=5) rejected,PASS,count=5 rejected
+M03-05,Wrong dtype (float32) rejected,PASS,float32 rejected
+M03-06,Incorrect NoData (0) rejected,PASS,nodata=0 rejected
+M03-07,Low valid pixels (50% < 80%) rejected,PASS,50% rejected
+M03-08,Duplicate scene detected via SHA-256,PASS,identical sha256
+M03-09,Checksum mismatch detected on modified raster,PASS,sha256 changed
+M03-10,M03 -> M05 48-feature handoff on genuine canary,PASS,features=48

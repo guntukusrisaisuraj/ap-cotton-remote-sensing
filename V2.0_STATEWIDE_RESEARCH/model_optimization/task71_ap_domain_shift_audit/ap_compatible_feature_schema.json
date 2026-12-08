@@ -1,0 +1,15 @@
+{
+  "compatible_4band_adapter": true,
+  "features": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "NDVI",
+    "NDWI",
+    "GNDVI",
+    "B8_B3_ratio",
+    "B4_B3_ratio",
+    "Brightness"
+  ]
+}

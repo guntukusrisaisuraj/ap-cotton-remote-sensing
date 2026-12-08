@@ -1,0 +1,10 @@
+{
+  "patch_size": 32,
+  "hidden_layers": [
+    64,
+    16,
+    64
+  ],
+  "seed": 42,
+  "device": "CPU (torch not installed in .venv_gis)"
+}

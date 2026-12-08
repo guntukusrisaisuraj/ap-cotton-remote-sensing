@@ -1,0 +1,46 @@
+{
+  "W1_JUN_JUL": {
+    "scene_count": 10,
+    "total_pixels": 1000000,
+    "valid_pixels": 998916,
+    "valid_pixel_percentage": 99.89,
+    "shape": [
+      1000,
+      1000
+    ],
+    "crs": "EPSG:6933"
+  },
+  "W2_AUG_SEP": {
+    "scene_count": 4,
+    "total_pixels": 1000000,
+    "valid_pixels": 965244,
+    "valid_pixel_percentage": 96.52,
+    "shape": [
+      1000,
+      1000
+    ],
+    "crs": "EPSG:6933"
+  },
+  "W3_OCT_NOV": {
+    "scene_count": 18,
+    "total_pixels": 1000000,
+    "valid_pixels": 994077,
+    "valid_pixel_percentage": 99.41,
+    "shape": [
+      1000,
+      1000
+    ],
+    "crs": "EPSG:6933"
+  },
+  "W4_DEC_JAN": {
+    "scene_count": 22,
+    "total_pixels": 1000000,
+    "valid_pixels": 997408,
+    "valid_pixel_percentage": 99.74,
+    "shape": [
+      1000,
+      1000
+    ],
+    "crs": "EPSG:6933"
+  }
+}

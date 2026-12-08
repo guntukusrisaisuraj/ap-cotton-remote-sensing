@@ -1,0 +1,20 @@
+{
+  "phenology_bands": [
+    "NDVI_max",
+    "NDVI_min",
+    "NDVI_amp",
+    "NDVI_std",
+    "NDVI_W2_minus_W1",
+    "NDVI_W3_minus_W2",
+    "NDMI_W2_minus_W1",
+    "VV_std",
+    "VH_std"
+  ],
+  "temporal_order": [
+    "W1_JUN_JUL",
+    "W2_AUG_SEP",
+    "W3_OCT_NOV",
+    "W4_DEC_JAN"
+  ],
+  "status": "PASS"
+}

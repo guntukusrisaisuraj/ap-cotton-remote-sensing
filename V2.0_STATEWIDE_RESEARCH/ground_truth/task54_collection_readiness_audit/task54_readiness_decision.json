@@ -1,0 +1,10 @@
+{
+  "overall_readiness_status": "BLOCKED_MISSING_INSTITUTIONAL_APPROVAL",
+  "secondary_blocker": "BLOCKED_MISSING_FIELD_ACCESS",
+  "software_and_protocols_ready": true,
+  "blockers": [
+    "No assigned institution, PI, or survey personnel",
+    "No landholder permissions or field-access arrangements",
+    "No scheduled survey dates or assigned physical GPS/camera hardware"
+  ]
+}

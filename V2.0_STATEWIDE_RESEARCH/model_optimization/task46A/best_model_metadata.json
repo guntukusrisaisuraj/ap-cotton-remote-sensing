@@ -1,0 +1,23 @@
+{
+  "best_model": "BalancedRandomForest",
+  "metrics": {
+    "model": "BalancedRandomForest",
+    "accuracy": 0.9095,
+    "precision": 0.9208,
+    "recall": 0.9208,
+    "f1_score": 0.9208,
+    "roc_auc": 0.9536,
+    "pr_auc": 0.9558,
+    "specificity": 0.8945,
+    "fpr": 0.1055,
+    "fnr": 0.0792,
+    "train_time_s": 2.12
+  },
+  "unavailable_packages": [
+    "xgboost",
+    "lightgbm",
+    "catboost",
+    "optuna"
+  ],
+  "spatial_validation_note": "Spatial KMeans (k=20) cluster split also evaluated below for generalization check."
+}

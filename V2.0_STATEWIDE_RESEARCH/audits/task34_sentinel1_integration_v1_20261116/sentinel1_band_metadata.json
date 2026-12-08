@@ -1,0 +1,16 @@
+{
+  "collection": "COPERNICUS/S1_GRD",
+  "mode": "IW",
+  "polarizations": [
+    "VV",
+    "VH"
+  ],
+  "features_per_window": [
+    "VV_DB",
+    "VH_DB",
+    "VV_VH_RATIO_LINEAR",
+    "VV_MINUS_VH_DB"
+  ],
+  "target_crs": "EPSG:6933",
+  "target_resolution_m": 10
+}

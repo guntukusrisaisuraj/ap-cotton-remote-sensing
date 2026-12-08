@@ -1,0 +1,4 @@
+risk_category,severity,effect,mitigation
+Climate & Crop Calendar,HIGH,Shifted sowing/harvest windows,Temporal alignment & local fine-tuning
+Spatial Resolution (30m CDL vs 10m AP),HIGH,Mixed pixels in small AP parcels,Feature-level pretraining only
+Sensor & Reflectance Scaling,MEDIUM,Distribution shift,Per-dataset z-score / reflectance check

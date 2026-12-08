@@ -1,0 +1,17 @@
+{
+  "ap_polygons_reassessed": 549,
+  "reference_dense_cells": 109,
+  "top_5_pilots": [
+    "AP_GRID_10K_R075_C073",
+    "AP_GRID_10K_R041_C038",
+    "AP_GRID_10K_R028_C021",
+    "AP_GRID_10K_R021_C014",
+    "AP_GRID_10K_R026_C004"
+  ],
+  "human_accepted": 0,
+  "human_rejected": 0,
+  "unreviewed": 549,
+  "tests_run": 1,
+  "tests_passed": true,
+  "protected_baseline_status": "PASS"
+}

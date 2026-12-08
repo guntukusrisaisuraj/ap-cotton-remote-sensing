@@ -1,0 +1,3 @@
+{
+  "imputer": "SimpleImputer(strategy='median')"
+}

@@ -1,0 +1,48 @@
+"""Geometry utilities package for AP Cotton V2.0."""
+from .geometry_utils import (
+    GeometryError,
+    validate_polygon_or_multipolygon,
+    transform_geometry_crs,
+    shapely_to_ee_geojson,
+    shapely_to_ee_geometry,
+    compute_tile_bounds,
+    compute_tile_areas,
+    calculate_district_intersections,
+    select_dominant_district,
+    check_ap_boundary_containment,
+    check_tile_overlaps,
+    load_authoritative_boundaries,
+)
+from .tile_grid_generator import (
+    TILES_LAYER_NAME,
+    DISTRICT_INTERSECTIONS_LAYER_NAME,
+    METADATA_LAYER_NAME,
+    DEFAULT_GPKG_OUTPUT_PATH,
+    DEFAULT_METADATA_JSON_PATH,
+    TileGridGenerationError,
+    generate_statewide_tile_grid,
+    validate_statewide_tile_grid,
+)
+
+__all__ = [
+    "GeometryError",
+    "validate_polygon_or_multipolygon",
+    "transform_geometry_crs",
+    "shapely_to_ee_geojson",
+    "shapely_to_ee_geometry",
+    "compute_tile_bounds",
+    "compute_tile_areas",
+    "calculate_district_intersections",
+    "select_dominant_district",
+    "check_ap_boundary_containment",
+    "check_tile_overlaps",
+    "load_authoritative_boundaries",
+    "TILES_LAYER_NAME",
+    "DISTRICT_INTERSECTIONS_LAYER_NAME",
+    "METADATA_LAYER_NAME",
+    "DEFAULT_GPKG_OUTPUT_PATH",
+    "DEFAULT_METADATA_JSON_PATH",
+    "TileGridGenerationError",
+    "generate_statewide_tile_grid",
+    "validate_statewide_tile_grid",
+]

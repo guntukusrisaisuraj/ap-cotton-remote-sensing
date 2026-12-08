@@ -1,0 +1,6 @@
+{
+  "decision": "PARTIALLY_READY_DATASET_LIMITATIONS",
+  "best_external_cotton_dataset": "USDA NASS CDL (US 30m, external pretraining only)",
+  "verified_ap_cotton_labels": 0,
+  "recommended_next_step": "Acquire genuine 2024-25 AP field-level cotton/non-cotton ground truth."
+}

@@ -1,0 +1,9 @@
+{
+  "target_hardware": "RTX 3050 (patch_size=256, mixed_precision=fp16, batch_size=4)",
+  "spatial_cv": "10km block GroupKFold with >=5km buffer",
+  "pretrained_backbones_allowed": [
+    "Lubbock 20km RF/ET methodological baseline",
+    "Xinjiang/SICKLE feature extractors (pretraining only)"
+  ],
+  "status": "READY_ON_RECEIPT_OF_VERIFIED_AP_LABELS"
+}

@@ -1,0 +1,10 @@
+{
+  "windows": {
+    "W1_JUN_JUL": "2024-06-01 to 2024-07-31 (Early/Mid vegetative)",
+    "W2_AUG_SEP": "2024-08-01 to 2024-09-30 (Peak boll/canopy)",
+    "W3_OCT_NOV": "2024-10-01 to 2024-11-30 (Senescence/harvest)",
+    "W4_DEC_JAN": "2024-12-01 to 2025-01-31 (Post-harvest)"
+  },
+  "cdl_reference_year": 2024,
+  "aligned": true
+}

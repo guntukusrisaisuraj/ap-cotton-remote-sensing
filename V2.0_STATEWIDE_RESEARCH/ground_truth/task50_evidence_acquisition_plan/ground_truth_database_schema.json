@@ -1,0 +1,45 @@
+{
+  "schema_version": "ap_gt_db_v1",
+  "tables": {
+    "field_polygons": [
+      "field_id",
+      "pilot_poly_id",
+      "geometry_wkt",
+      "crs",
+      "area_ha",
+      "boundary_verification_status"
+    ],
+    "survey_observations": [
+      "observation_id",
+      "field_id",
+      "latitude",
+      "longitude",
+      "gps_accuracy_m",
+      "observation_date",
+      "crop_class",
+      "crop_stage",
+      "crop_identity_status",
+      "evidence_confidence",
+      "training_eligibility"
+    ],
+    "field_photos": [
+      "photo_id",
+      "observation_id",
+      "direction",
+      "original_filename",
+      "timestamp",
+      "gps_lat",
+      "gps_lon"
+    ],
+    "reviewer_decisions": [
+      "decision_id",
+      "field_id",
+      "reviewer_id",
+      "decision_timestamp",
+      "boundary_status",
+      "crop_status",
+      "notes"
+    ]
+  },
+  "training_gate_rule": "training_eligibility == 'ELIGIBLE' ONLY when boundary_verification_status == 'ACCEPT_FIELD_BOUNDARY' AND crop_identity_status == 'VERIFIED_FIELD_EVIDENCE'."
+}

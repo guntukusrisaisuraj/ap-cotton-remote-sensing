@@ -1,0 +1,25 @@
+scene_id,acquisition_date,mgrs_tile,tile_cloud_pct,estimated_aoi_cloud_free_pct,image_availability,selection_rationale
+S2A_45QTA_20240610_0_L2A,2024-06-10,45QTA,6.41,93.59,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_44QRF_20240610_0_L2A,2024-06-10,44QRF,12.18,87.82,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_44QRF_20240625_0_L2A,2024-06-25,44QRF,25.58,74.42,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_45QTA_20240625_0_L2A,2024-06-25,45QTA,26.89,73.11,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_44QRF_20240615_0_L2A,2024-06-15,44QRF,34.31,65.69,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_45QTA_20240605_0_L2A,2024-06-05,45QTA,34.85,65.15,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_45QTA_20240615_0_L2A,2024-06-15,45QTA,42.62,57.38,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_44QRF_20240605_0_L2A,2024-06-05,44QRF,43.59,56.41,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_44QRF_20240620_0_L2A,2024-06-20,44QRF,43.8,56.2,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_45QTA_20240620_0_L2A,2024-06-20,45QTA,54.09,45.91,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_44QRF_20240705_0_L2A,2024-07-05,44QRF,83.12,16.88,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_45QTA_20240705_0_L2A,2024-07-05,45QTA,89.17,10.83,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_44QRF_20240730_0_L2A,2024-07-30,44QRF,90.03,9.97,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_45QTA_20240730_0_L2A,2024-07-30,45QTA,95.83,4.17,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_44QRF_20240720_0_L2A,2024-07-20,44QRF,98.6,1.4,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_45QTA_20240720_0_L2A,2024-07-20,45QTA,98.65,1.35,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_44QRF_20240725_0_L2A,2024-07-25,44QRF,99.91,0.09,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_45QTA_20240725_0_L2A,2024-07-25,45QTA,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_44QRF_20240715_0_L2A,2024-07-15,44QRF,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2B_45QTA_20240715_0_L2A,2024-07-15,45QTA,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_44QRF_20240710_0_L2A,2024-07-10,44QRF,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_45QTA_20240710_0_L2A,2024-07-10,45QTA,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_44QRF_20240630_0_L2A,2024-06-30,44QRF,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export
+S2A_45QTA_20240630_0_L2A,2024-06-30,45QTA,100.0,0.0,AVAILABLE_IN_COPERNICUS_S2_L2A,Queried via Sentinel-2 L2A STAC; AOI-level SCL masking required at export

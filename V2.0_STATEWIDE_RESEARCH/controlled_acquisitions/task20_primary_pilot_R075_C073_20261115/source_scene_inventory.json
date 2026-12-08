@@ -1,0 +1,272 @@
+[
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240605T044659_20240605T050220_T44QRF",
+    "cloudy_pixel_percentage": 43.585578
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240605T044659_20240605T050220_T45QTA",
+    "cloudy_pixel_percentage": 34.850273
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240610T044701_20240610T045844_T44QRF",
+    "cloudy_pixel_percentage": 12.17776
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240610T044701_20240610T045844_T45QTA",
+    "cloudy_pixel_percentage": 6.412069
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240615T044659_20240615T050221_T44QRF",
+    "cloudy_pixel_percentage": 34.311563
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240615T044659_20240615T050221_T45QTA",
+    "cloudy_pixel_percentage": 42.620423
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240620T044701_20240620T045312_T44QRF",
+    "cloudy_pixel_percentage": 43.801722
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240620T044701_20240620T045312_T45QTA",
+    "cloudy_pixel_percentage": 54.090208
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240625T044659_20240625T050130_T44QRF",
+    "cloudy_pixel_percentage": 25.584021
+  },
+  {
+    "window": "W1_JUN_JUL",
+    "scene_id": "20240625T044659_20240625T050130_T45QTA",
+    "cloudy_pixel_percentage": 26.893815
+  },
+  {
+    "window": "W2_AUG_SEP",
+    "scene_id": "20240918T044701_20240918T050317_T44QRF",
+    "cloudy_pixel_percentage": 22.009727
+  },
+  {
+    "window": "W2_AUG_SEP",
+    "scene_id": "20240918T044701_20240918T050317_T45QTA",
+    "cloudy_pixel_percentage": 22.627158
+  },
+  {
+    "window": "W2_AUG_SEP",
+    "scene_id": "20240928T044701_20240928T045503_T44QRF",
+    "cloudy_pixel_percentage": 8.537523
+  },
+  {
+    "window": "W2_AUG_SEP",
+    "scene_id": "20240928T044701_20240928T045503_T45QTA",
+    "cloudy_pixel_percentage": 8.274445
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241008T044701_20241008T045601_T44QRF",
+    "cloudy_pixel_percentage": 28.497472
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241008T044701_20241008T045601_T45QTA",
+    "cloudy_pixel_percentage": 21.18545
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241013T044659_20241013T050058_T44QRF",
+    "cloudy_pixel_percentage": 17.377944
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241013T044659_20241013T050058_T45QTA",
+    "cloudy_pixel_percentage": 18.120869
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241018T044811_20241018T045820_T44QRF",
+    "cloudy_pixel_percentage": 45.553461
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241018T044811_20241018T045820_T45QTA",
+    "cloudy_pixel_percentage": 50.623852
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241028T044911_20241028T045458_T44QRF",
+    "cloudy_pixel_percentage": 12.049379
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241028T044911_20241028T045458_T45QTA",
+    "cloudy_pixel_percentage": 16.541976
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241102T044849_20241102T045605_T44QRF",
+    "cloudy_pixel_percentage": 14.765584
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241102T044849_20241102T045605_T45QTA",
+    "cloudy_pixel_percentage": 16.575047
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241107T045011_20241107T045627_T44QRF",
+    "cloudy_pixel_percentage": 12.70033
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241107T045011_20241107T045627_T45QTA",
+    "cloudy_pixel_percentage": 17.057087
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241112T044929_20241112T045529_T44QRF",
+    "cloudy_pixel_percentage": 71.910775
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241112T044929_20241112T045529_T45QTA",
+    "cloudy_pixel_percentage": 74.832267
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241117T045101_20241117T050203_T44QRF",
+    "cloudy_pixel_percentage": 0.154419
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241117T045101_20241117T050203_T45QTA",
+    "cloudy_pixel_percentage": 0.05211
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241122T045029_20241122T045607_T44QRF",
+    "cloudy_pixel_percentage": 1.787904
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_id": "20241122T045029_20241122T045607_T45QTA",
+    "cloudy_pixel_percentage": 1.320901
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241207T045201_20241207T050111_T44QRF",
+    "cloudy_pixel_percentage": 48.309687
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241207T045201_20241207T050111_T45QTA",
+    "cloudy_pixel_percentage": 39.754453
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241212T045119_20241212T050133_T44QRF",
+    "cloudy_pixel_percentage": 32.129946
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241212T045119_20241212T050133_T45QTA",
+    "cloudy_pixel_percentage": 29.649815
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241222T045129_20241222T045912_T44QRF",
+    "cloudy_pixel_percentage": 45.455053
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241222T045129_20241222T045912_T45QTA",
+    "cloudy_pixel_percentage": 67.343903
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241227T045221_20241227T045528_T44QRF",
+    "cloudy_pixel_percentage": 0.060176
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20241227T045221_20241227T045528_T45QTA",
+    "cloudy_pixel_percentage": 0.006135
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250101T045119_20250101T050233_T44QRF",
+    "cloudy_pixel_percentage": 17.198579
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250101T045119_20250101T050233_T45QTA",
+    "cloudy_pixel_percentage": 14.662974
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250106T045201_20250106T050216_T44QRF",
+    "cloudy_pixel_percentage": 6.085604
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250106T045201_20250106T050216_T45QTA",
+    "cloudy_pixel_percentage": 6.381704
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250111T045059_20250111T050005_T44QRF",
+    "cloudy_pixel_percentage": 8.455542
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250111T045059_20250111T050005_T45QTA",
+    "cloudy_pixel_percentage": 19.320543
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250116T045131_20250116T050314_T44QRF",
+    "cloudy_pixel_percentage": 2.449398
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250116T045131_20250116T050314_T45QTA",
+    "cloudy_pixel_percentage": 5.028832
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250121T045019_20250121T050309_T44QRF",
+    "cloudy_pixel_percentage": 0.951148
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250121T045019_20250121T050309_T45QTA",
+    "cloudy_pixel_percentage": 12.375042
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250126T045121_20250126T050351_T44QRF",
+    "cloudy_pixel_percentage": 13.252348
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250126T045121_20250126T050351_T45QTA",
+    "cloudy_pixel_percentage": 14.943412
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250131T044939_20250131T045754_T44QRF",
+    "cloudy_pixel_percentage": 1.936682
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_id": "20250131T044939_20250131T045754_T45QTA",
+    "cloudy_pixel_percentage": 2.121815
+  }
+]

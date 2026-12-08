@@ -1,0 +1,11 @@
+{
+  "existing_10km_cdl_extent_km": [
+    10.75,
+    10.66
+  ],
+  "20x20km_spatial_split_feasible": true,
+  "30x30km_spatial_split_feasible": true,
+  "min_train_val_buffer_km": 5.0,
+  "southern_test_preserved": true,
+  "note": "Local CDL archive only covers 10x10 km; 20x20 km / 30x30 km CDL crop counts require downloading the wider Texas 2024 CDL tile."
+}

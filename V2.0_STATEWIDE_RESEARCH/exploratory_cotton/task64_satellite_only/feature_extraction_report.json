@@ -1,0 +1,13 @@
+{
+  "crs": "EPSG:6933",
+  "shape": [
+    1000,
+    1000
+  ],
+  "valid_pct": 99.6,
+  "pca_explained_variance": [
+    0.2397,
+    0.1875,
+    0.0903
+  ]
+}

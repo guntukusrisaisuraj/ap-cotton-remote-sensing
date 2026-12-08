@@ -1,0 +1,10 @@
+category,count,source
+Verified cotton observations,0,AP_GT_V1 / Task49C
+Verified non-cotton observations,0,AP_GT_V1 / Task49C
+Accepted field boundaries,1,Task49B/49C (POLY_01)
+Needs-high-resolution boundaries,9,Task49B/49C
+Unreviewed historical polygons (pilot),5,Task49B/49C
+Actual survey records received,0,Task52 ingestion
+Pending evidence reviews (crop),1,POLY_01 COTTON (PENDING_EVIDENCE)
+Rejected observations,0,Task49B/49C
+Eligible supervised training records,0,Task49C / Task53

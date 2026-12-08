@@ -1,0 +1,11 @@
+{
+  "total_samples": 2983,
+  "unique_10km_blocks": 349,
+  "unique_25km_blocks": 88,
+  "train_samples": 2179,
+  "buffer_excluded_samples_5km": 320,
+  "spatial_test_samples": 484,
+  "min_train_to_test_distance_km": 5.011,
+  "median_train_to_test_distance_km": 17.786,
+  "unavailable_bands_note": "Dataset contains only B2, B3, B4, B8. Red-edge, SWIR, and Sentinel-1 VV/VH are not present in this CSV."
+}

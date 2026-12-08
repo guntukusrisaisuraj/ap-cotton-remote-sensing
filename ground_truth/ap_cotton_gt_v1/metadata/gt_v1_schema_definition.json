@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "allowed_crop_classes": {
+    "Cotton": 1,
+    "Paddy": 2,
+    "Maize": 3,
+    "Chilli": 4,
+    "Groundnut": 5,
+    "Redgram": 6,
+    "Other crop": 7,
+    "Fallow": 8,
+    "Unknown / unverified": 0
+  },
+  "allowed_verification_statuses": [
+    "PRELIMINARY_REQUIRES_FIELD_CHECK",
+    "REJECTED_INVALID",
+    "SYNTHETIC_TEMPLATE_FIXTURE",
+    "UNVERIFIED_CANDIDATE",
+    "VERIFIED_FIELD_SURVEY",
+    "VERIFIED_GOVT_REGISTRY",
+    "VERIFIED_RESEARCH_STATION"
+  ],
+  "allowed_confidence_levels": [
+    "HIGH",
+    "LOW",
+    "MEDIUM",
+    "UNVERIFIED"
+  ],
+  "allowed_seasons": [
+    "ANNUAL",
+    "KHARIF",
+    "RABI",
+    "SUMMER_ZAID"
+  ],
+  "allowed_splits": [
+    "TEST",
+    "TRAIN",
+    "UNASSIGNED",
+    "VAL"
+  ],
+  "required_sample_columns": [
+    "sample_id",
+    "crop_class",
+    "crop_class_code",
+    "geometry_type",
+    "latitude",
+    "longitude",
+    "district_26",
+    "historical_district_13",
+    "mandal",
+    "village",
+    "crop_season",
+    "agricultural_year",
+    "sowing_or_observation_date",
+    "harvest_period",
+    "label_source",
+    "source_id",
+    "verification_method",
+    "verification_status",
+    "confidence_level",
+    "sentinel2_tile_id",
+    "acquisition_period_matched",
+    "spatial_block_10km_id",
+    "assigned_split",
+    "notes_supporting_evidence"
+  ],
+  "required_field_boundary_columns": [
+    "field_id",
+    "field_id_int",
+    "district_26",
+    "mandal",
+    "village",
+    "annotation_source",
+    "annotation_date",
+    "digitizer_id",
+    "reference_imagery",
+    "sentinel2_tile_id",
+    "boundary_quality_tier",
+    "area_m2",
+    "area_ha",
+    "perimeter_m",
+    "compactness_polsby_popper",
+    "linked_sample_id",
+    "crop_label_status",
+    "notes"
+  ],
+  "spatial_split_rules": {
+    "hierarchy": "Mandal -> 10km Equal-Area Block (EPSG:6933) -> Field Parcel",
+    "minimum_inter_split_buffer_m": 1000.0,
+    "minimum_intra_season_sample_separation_m": 30.0,
+    "minimum_polygon_area_m2": 100.0
+  }
+}

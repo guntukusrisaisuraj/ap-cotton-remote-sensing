@@ -1,0 +1,1121 @@
+{
+  "package_schema_version": "2.0.0-phase1f-authorization-package",
+  "package_id": "PHASE_1F_EXPORT_AUTHORIZATION_PACKAGE_001",
+  "status": "AUTHORIZATION_PACKAGE_READY_FOR_USER_REVIEW",
+  "created_at_utc": "2026-11-10T13:21:11.458840+00:00",
+  "manifest_id": "PHASE1E_AP_COTTON_V2_PILOT_MANIFEST_001",
+  "manifest_canonical_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+  "manifest_raw_file_sha256": "661513256de99710d48ab6fc424de8047076964d4b16451583b09225c4259a82",
+  "sqlite_registered_manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+  "sqlite_approval_status": "AWAITING_APPROVAL",
+  "summary": {
+    "total_manifest_products": 20,
+    "eligible_products_for_authorization": 18,
+    "excluded_products_requiring_review": 2,
+    "eligible_10m_count": 9,
+    "eligible_20m_count": 9,
+    "total_estimated_uncompressed_mb_eligible": 193.571,
+    "total_estimated_cog_mb_eligible": 126.947
+  },
+  "safety_enforcement_checklist": {
+    "explicit_product_level_authorization_required": true,
+    "manifest_checksum_integrity_verified": true,
+    "ready_for_export_preparation_status_enforced": true,
+    "valid_export_destination_verified": true,
+    "exact_dimensions_crs_transform_enforced": true,
+    "spectral_bands_dtype_nodata_enforced": true,
+    "duplicate_task_prevention_enabled": true,
+    "dry_run_default_unconfirmed_blocks_submission": true
+  },
+  "eligible_products": [
+    {
+      "export_id": "EXP_AP_TILE_R0036_C0019_WINDOW_A_10m",
+      "district": "Kurnool",
+      "tile_id": "AP_TILE_R0036_C0019",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "10m",
+      "dimensions": "1122x914",
+      "width_px": 1122,
+      "height_px": 914,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        249360.0,
+        0.0,
+        -10.0,
+        1720420.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1025508,
+        "uncompressed_bytes_estimate": 16408128,
+        "uncompressed_mb_estimate": 15.648,
+        "cog_compressed_bytes_estimate": 10730819,
+        "cog_compressed_mb_estimate": 10.234,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0036_C0019_WINDOW_A_20m",
+      "district": "Kurnool",
+      "tile_id": "AP_TILE_R0036_C0019",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "20m",
+      "dimensions": "561x457",
+      "width_px": 561,
+      "height_px": 457,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        249360.0,
+        0.0,
+        -20.0,
+        1720420.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 256377,
+        "uncompressed_bytes_estimate": 6153048,
+        "uncompressed_mb_estimate": 5.868,
+        "cog_compressed_bytes_estimate": 4065017,
+        "cog_compressed_mb_estimate": 3.877,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0036_C0019_WINDOW_B_10m",
+      "district": "Kurnool",
+      "tile_id": "AP_TILE_R0036_C0019",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "10m",
+      "dimensions": "1122x914",
+      "width_px": 1122,
+      "height_px": 914,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        249360.0,
+        0.0,
+        -10.0,
+        1720420.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1025508,
+        "uncompressed_bytes_estimate": 16408128,
+        "uncompressed_mb_estimate": 15.648,
+        "cog_compressed_bytes_estimate": 10730819,
+        "cog_compressed_mb_estimate": 10.234,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0036_C0019_WINDOW_B_20m",
+      "district": "Kurnool",
+      "tile_id": "AP_TILE_R0036_C0019",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "20m",
+      "dimensions": "561x457",
+      "width_px": 561,
+      "height_px": 457,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        249360.0,
+        0.0,
+        -20.0,
+        1720420.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 256377,
+        "uncompressed_bytes_estimate": 6153048,
+        "uncompressed_mb_estimate": 5.868,
+        "cog_compressed_bytes_estimate": 4065017,
+        "cog_compressed_mb_estimate": 3.877,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0046_C0034_WINDOW_A_10m",
+      "district": "Guntur",
+      "tile_id": "AP_TILE_R0046_C0034",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "10m",
+      "dimensions": "1114x908",
+      "width_px": 1114,
+      "height_px": 908,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        416500.0,
+        0.0,
+        -10.0,
+        1809300.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1011512,
+        "uncompressed_bytes_estimate": 16184192,
+        "uncompressed_mb_estimate": 15.434,
+        "cog_compressed_bytes_estimate": 10585261,
+        "cog_compressed_mb_estimate": 10.095,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0046_C0034_WINDOW_A_20m",
+      "district": "Guntur",
+      "tile_id": "AP_TILE_R0046_C0034",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "20m",
+      "dimensions": "557x454",
+      "width_px": 557,
+      "height_px": 454,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        416500.0,
+        0.0,
+        -20.0,
+        1809300.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 252878,
+        "uncompressed_bytes_estimate": 6069072,
+        "uncompressed_mb_estimate": 5.788,
+        "cog_compressed_bytes_estimate": 4010433,
+        "cog_compressed_mb_estimate": 3.825,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0046_C0034_WINDOW_B_10m",
+      "district": "Guntur",
+      "tile_id": "AP_TILE_R0046_C0034",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "10m",
+      "dimensions": "1114x908",
+      "width_px": 1114,
+      "height_px": 908,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        416500.0,
+        0.0,
+        -10.0,
+        1809300.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1011512,
+        "uncompressed_bytes_estimate": 16184192,
+        "uncompressed_mb_estimate": 15.434,
+        "cog_compressed_bytes_estimate": 10585261,
+        "cog_compressed_mb_estimate": 10.095,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0046_C0034_WINDOW_B_20m",
+      "district": "Guntur",
+      "tile_id": "AP_TILE_R0046_C0034",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "20m",
+      "dimensions": "557x454",
+      "width_px": 557,
+      "height_px": 454,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        416500.0,
+        0.0,
+        -20.0,
+        1809300.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 252878,
+        "uncompressed_bytes_estimate": 6069072,
+        "uncompressed_mb_estimate": 5.788,
+        "cog_compressed_bytes_estimate": 4010433,
+        "cog_compressed_mb_estimate": 3.825,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0025_C0001_WINDOW_A_10m",
+      "district": "Anantapur",
+      "tile_id": "AP_TILE_R0025_C0001",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "10m",
+      "dimensions": "1138x920",
+      "width_px": 1138,
+      "height_px": 920,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        47060.0,
+        0.0,
+        -10.0,
+        1624560.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1046960,
+        "uncompressed_bytes_estimate": 16751360,
+        "uncompressed_mb_estimate": 15.975,
+        "cog_compressed_bytes_estimate": 10953920,
+        "cog_compressed_mb_estimate": 10.446,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0025_C0001_WINDOW_A_20m",
+      "district": "Anantapur",
+      "tile_id": "AP_TILE_R0025_C0001",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "20m",
+      "dimensions": "569x460",
+      "width_px": 569,
+      "height_px": 460,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        47060.0,
+        0.0,
+        -20.0,
+        1624560.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 261740,
+        "uncompressed_bytes_estimate": 6281760,
+        "uncompressed_mb_estimate": 5.991,
+        "cog_compressed_bytes_estimate": 4148680,
+        "cog_compressed_mb_estimate": 3.956,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0025_C0001_WINDOW_B_10m",
+      "district": "Anantapur",
+      "tile_id": "AP_TILE_R0025_C0001",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "10m",
+      "dimensions": "1138x920",
+      "width_px": 1138,
+      "height_px": 920,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        47060.0,
+        0.0,
+        -10.0,
+        1624560.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1046960,
+        "uncompressed_bytes_estimate": 16751360,
+        "uncompressed_mb_estimate": 15.975,
+        "cog_compressed_bytes_estimate": 10953920,
+        "cog_compressed_mb_estimate": 10.446,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0025_C0001_WINDOW_B_20m",
+      "district": "Anantapur",
+      "tile_id": "AP_TILE_R0025_C0001",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "20m",
+      "dimensions": "569x460",
+      "width_px": 569,
+      "height_px": 460,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        47060.0,
+        0.0,
+        -20.0,
+        1624560.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 261740,
+        "uncompressed_bytes_estimate": 6281760,
+        "uncompressed_mb_estimate": 5.991,
+        "cog_compressed_bytes_estimate": 4148680,
+        "cog_compressed_mb_estimate": 3.956,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0037_C0028_WINDOW_B_10m",
+      "district": "Prakasam",
+      "tile_id": "AP_TILE_R0037_C0028",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "10m",
+      "dimensions": "1118x908",
+      "width_px": 1118,
+      "height_px": 908,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        349520.0,
+        0.0,
+        -10.0,
+        1728540.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1015144,
+        "uncompressed_bytes_estimate": 16242304,
+        "uncompressed_mb_estimate": 15.49,
+        "cog_compressed_bytes_estimate": 10623034,
+        "cog_compressed_mb_estimate": 10.131,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0037_C0028_WINDOW_B_20m",
+      "district": "Prakasam",
+      "tile_id": "AP_TILE_R0037_C0028",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "20m",
+      "dimensions": "559x454",
+      "width_px": 559,
+      "height_px": 454,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        349520.0,
+        0.0,
+        -20.0,
+        1728540.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 253786,
+        "uncompressed_bytes_estimate": 6090864,
+        "uncompressed_mb_estimate": 5.809,
+        "cog_compressed_bytes_estimate": 4024598,
+        "cog_compressed_mb_estimate": 3.838,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0001_C0015_WINDOW_A_10m",
+      "district": "Chittoor",
+      "tile_id": "AP_TILE_R0001_C0015",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "10m",
+      "dimensions": "1130x904",
+      "width_px": 1130,
+      "height_px": 904,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        201260.0,
+        0.0,
+        -10.0,
+        1407960.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1021520,
+        "uncompressed_bytes_estimate": 16344320,
+        "uncompressed_mb_estimate": 15.587,
+        "cog_compressed_bytes_estimate": 10689344,
+        "cog_compressed_mb_estimate": 10.194,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0001_C0015_WINDOW_A_20m",
+      "district": "Chittoor",
+      "tile_id": "AP_TILE_R0001_C0015",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "20m",
+      "dimensions": "565x452",
+      "width_px": 565,
+      "height_px": 452,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        201260.0,
+        0.0,
+        -20.0,
+        1407960.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 255380,
+        "uncompressed_bytes_estimate": 6129120,
+        "uncompressed_mb_estimate": 5.845,
+        "cog_compressed_bytes_estimate": 4049464,
+        "cog_compressed_mb_estimate": 3.862,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0001_C0015_WINDOW_B_10m",
+      "district": "Chittoor",
+      "tile_id": "AP_TILE_R0001_C0015",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "10m",
+      "dimensions": "1130x904",
+      "width_px": 1130,
+      "height_px": 904,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        201260.0,
+        0.0,
+        -10.0,
+        1407960.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1021520,
+        "uncompressed_bytes_estimate": 16344320,
+        "uncompressed_mb_estimate": 15.587,
+        "cog_compressed_bytes_estimate": 10689344,
+        "cog_compressed_mb_estimate": 10.194,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0001_C0015_WINDOW_B_20m",
+      "district": "Chittoor",
+      "tile_id": "AP_TILE_R0001_C0015",
+      "temporal_window": "WINDOW_B",
+      "product_resolution": "20m",
+      "dimensions": "565x452",
+      "width_px": 565,
+      "height_px": 452,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        201260.0,
+        0.0,
+        -20.0,
+        1407960.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "READY_FOR_EXPORT_PREPARATION",
+      "is_eligible_for_authorization": true,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 255380,
+        "uncompressed_bytes_estimate": 6129120,
+        "uncompressed_mb_estimate": 5.845,
+        "cog_compressed_bytes_estimate": 4049464,
+        "cog_compressed_mb_estimate": 3.862,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    }
+  ],
+  "excluded_products": [
+    {
+      "export_id": "EXP_AP_TILE_R0037_C0028_WINDOW_A_10m",
+      "district": "Prakasam",
+      "tile_id": "AP_TILE_R0037_C0028",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "10m",
+      "dimensions": "1118x908",
+      "width_px": 1118,
+      "height_px": 908,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        10.0,
+        0.0,
+        349520.0,
+        0.0,
+        -10.0,
+        1728540.0
+      ],
+      "spectral_bands": [
+        "B2",
+        "B3",
+        "B4",
+        "B8"
+      ],
+      "band_count": 4,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "REVIEW_REQUIRED",
+      "is_eligible_for_authorization": false,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 1015144,
+        "uncompressed_bytes_estimate": 16242304,
+        "uncompressed_mb_estimate": 15.49,
+        "cog_compressed_bytes_estimate": 10623034,
+        "cog_compressed_mb_estimate": 10.131,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    },
+    {
+      "export_id": "EXP_AP_TILE_R0037_C0028_WINDOW_A_20m",
+      "district": "Prakasam",
+      "tile_id": "AP_TILE_R0037_C0028",
+      "temporal_window": "WINDOW_A",
+      "product_resolution": "20m",
+      "dimensions": "559x454",
+      "width_px": 559,
+      "height_px": 454,
+      "crs": "EPSG:32644",
+      "crs_transform": [
+        20.0,
+        0.0,
+        349520.0,
+        0.0,
+        -20.0,
+        1728540.0
+      ],
+      "spectral_bands": [
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "B11",
+        "B12"
+      ],
+      "band_count": 6,
+      "data_type": "float32",
+      "nodata_value": -9999.0,
+      "manifest_sha256": "47bce5904b723448b44cfe335a036babc6a7981315726c07d227d756e9b0e576",
+      "readiness_status": "REVIEW_REQUIRED",
+      "is_eligible_for_authorization": false,
+      "destination_configuration": {
+        "destination_type": "GOOGLE_DRIVE",
+        "drive_folder": "AP_Cotton_V2_Sentinel2_Pilot",
+        "file_format": "GeoTIFF",
+        "format_options": {
+          "cloudOptimized": true,
+          "noData": -9999.0
+        },
+        "paid_gcp_bucket_used": false,
+        "configuration_status": "VALID_GOOGLE_DRIVE_FREE_TIER"
+      },
+      "estimated_export_size": {
+        "total_bbox_pixels": 253786,
+        "uncompressed_bytes_estimate": 6090864,
+        "uncompressed_mb_estimate": 5.809,
+        "cog_compressed_bytes_estimate": 4024598,
+        "cog_compressed_mb_estimate": 3.838,
+        "estimation_method": "Deterministic pixel count * bands * 4 bytes float32, with 0.65 DEFLATE compression estimate"
+      },
+      "lifecycle_state_current": "AWAITING_APPROVAL",
+      "approval_status_current": "AWAITING_APPROVAL",
+      "active_ee_task_id": null
+    }
+  ],
+  "authorization_instructions_for_user": [
+    "To approve these 18 products in a future interactive session:",
+    "1. Pass approved_export_ids containing only the 18 eligible product IDs.",
+    "2. Do NOT include EXP_AP_TILE_R0037_C0028_WINDOW_A_10m or 20m without explicit scientific override.",
+    "3. Ensure Earth Engine is authenticated in external PowerShell.",
+    "4. Both --enable-live-ee and --confirm-submit must be passed."
+  ]
+}

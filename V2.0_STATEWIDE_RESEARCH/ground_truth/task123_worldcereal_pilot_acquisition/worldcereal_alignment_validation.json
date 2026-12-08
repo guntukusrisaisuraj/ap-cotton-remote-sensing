@@ -1,0 +1,9 @@
+{
+  "crs": "EPSG:6933",
+  "shape": [
+    1000,
+    1000
+  ],
+  "resampling": "nearest",
+  "aligned_with_ap_94band": true
+}

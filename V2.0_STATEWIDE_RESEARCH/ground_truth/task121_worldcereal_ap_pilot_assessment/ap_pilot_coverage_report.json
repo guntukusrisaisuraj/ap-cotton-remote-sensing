@@ -1,0 +1,16 @@
+{
+  "pilot_grid": "AP_GRID_10K_R075_C073",
+  "bbox_wgs84": [
+    84.26068,
+    18.66225,
+    84.36433,
+    18.7449
+  ],
+  "crs": "EPSG:6933",
+  "shape": [
+    1000,
+    1000
+  ],
+  "direct_windowed_cog_available": false,
+  "action_taken": "Stopped at metadata verification per Task 121 rule; no large Zenodo AEZ archive downloaded."
+}

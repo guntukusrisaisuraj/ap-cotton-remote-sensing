@@ -1,0 +1,6 @@
+{
+  "pixels": 1000000,
+  "uncompressed_uint8_mb": 1.0,
+  "compressed_geotiff_est_mb": 0.25,
+  "estimated_export_seconds": 15
+}

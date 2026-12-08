@@ -1,0 +1,11 @@
+{
+  "historical_years_represented": [
+    "2024",
+    "2025"
+  ],
+  "seasonal_composites_recorded": 8,
+  "sentinel1_individual_scenes_recovered": 0,
+  "sentinel2_individual_scenes_recovered": 0,
+  "timestamps_fabricated": 0,
+  "status": "COMPOSITE_WINDOWS_VERIFIED_SCENE_TIMESTAMPS_MISSING"
+}

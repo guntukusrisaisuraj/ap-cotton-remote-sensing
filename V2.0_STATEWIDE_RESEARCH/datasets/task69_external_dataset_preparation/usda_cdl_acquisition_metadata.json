@@ -1,0 +1,8 @@
+{
+  "collection": "USDA/NASS/CDL",
+  "cotton_code": 2,
+  "resolution_m": 30,
+  "region": "United States",
+  "licence": "Public Domain",
+  "local_download_status": "METADATA_ONLY_NOT_DOWNLOADED"
+}

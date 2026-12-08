@@ -1,0 +1,10 @@
+{
+  "grid_cell": "AP_GRID_10K_R075_C073",
+  "total_polygons": 15,
+  "ACCEPT_FIELD_BOUNDARY": 1,
+  "REJECT_FIELD_BOUNDARY": 0,
+  "UNCERTAIN": 0,
+  "NEEDS_HIGH_RESOLUTION": 4,
+  "UNREVIEWED": 10,
+  "verified_cotton_training_labels": 0
+}

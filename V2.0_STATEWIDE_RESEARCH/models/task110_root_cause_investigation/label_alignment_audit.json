@@ -1,0 +1,45 @@
+{
+  "cdl_path": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\datasets\\task91B_lubbock_cdl_2024\\CDL_2024_clip_Lubbock_raw.tif",
+  "exists": true,
+  "crs_match": true,
+  "transform_match": false,
+  "shape_match": false,
+  "feature_shape": [
+    1066,
+    1075
+  ],
+  "cdl_shape": [
+    356,
+    359
+  ],
+  "unique_cdl_codes": {
+    "0": 359,
+    "1": 851,
+    "2": 15324,
+    "4": 204,
+    "5": 70,
+    "24": 78,
+    "28": 20,
+    "36": 71,
+    "37": 31,
+    "53": 5,
+    "59": 10,
+    "61": 90,
+    "67": 1,
+    "74": 5,
+    "111": 1142,
+    "121": 17828,
+    "122": 40185,
+    "123": 22328,
+    "124": 12594,
+    "131": 219,
+    "141": 777,
+    "142": 769,
+    "143": 2,
+    "152": 327,
+    "176": 14435,
+    "190": 2,
+    "195": 9,
+    "222": 68
+  }
+}

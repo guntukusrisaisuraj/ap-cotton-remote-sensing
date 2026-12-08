@@ -1,0 +1,5 @@
+{
+  "model": "DenoisingAutoencoder_MLP_16",
+  "labels_used": 0,
+  "status": "UNSUPERVISED_AP_REPRESENTATION"
+}

@@ -1,0 +1,10 @@
+{
+  "launch_decision": "BLOCKED_MULTIPLE_DEPENDENCIES",
+  "planned_observations": 150,
+  "actual_observations_collected": 0,
+  "blockers": [
+    "All 3 institutional proposals remain NOT_SUBMITTED",
+    "Supervisor approval, landholder permissions, and surveyor assignments are missing",
+    "Physical GNSS/camera hardware and survey dates are not assigned"
+  ]
+}

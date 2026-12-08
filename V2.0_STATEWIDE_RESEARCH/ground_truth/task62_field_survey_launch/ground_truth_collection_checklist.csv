@@ -1,0 +1,4 @@
+check,ready
+GPS accuracy <= 5m,True
+5 directional/close-up photos,True
+Consent & provenance logging,True

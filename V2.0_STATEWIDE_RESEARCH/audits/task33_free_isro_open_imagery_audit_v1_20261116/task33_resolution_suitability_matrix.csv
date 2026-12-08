@@ -1,0 +1,5 @@
+sensor,small_field_boundaries,seasonal_cotton_classification,historical_polygon_verification
+Sentinel-2 L2A (10m),PARTIAL (insufficient for <0.1 ha),SUITABLE,NEEDS_HIGH_RESOLUTION
+Sentinel-1 SAR (10m),UNSUITABLE (speckle),SUITABLE (cloud-free),UNSUITABLE
+Resourcesat LISS-III (23.5m),UNSUITABLE,COARSE_ONLY,UNSUITABLE
+Resourcesat AWiFS (56m),UNSUITABLE,REGIONAL_ONLY,UNSUITABLE

@@ -1,0 +1,30 @@
+{
+  "input_bands_required": [
+    "B2",
+    "B3",
+    "B4",
+    "B8"
+  ],
+  "engineered_feature_order": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "NDVI",
+    "NDWI",
+    "GNDVI",
+    "EVI",
+    "SAVI",
+    "RVI",
+    "B8_B3_ratio",
+    "B4_B3_ratio",
+    "Brightness"
+  ],
+  "num_features": 13,
+  "dtype": "float64",
+  "class_mapping": {
+    "0": "other",
+    "1": "cotton"
+  },
+  "default_threshold": 0.5
+}

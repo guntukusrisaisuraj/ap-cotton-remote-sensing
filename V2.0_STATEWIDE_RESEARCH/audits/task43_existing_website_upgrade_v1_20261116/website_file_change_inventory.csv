@@ -1,0 +1,5 @@
+file,change_type,description
+web_app/src/types.ts,MODIFIED,Added 'research' to ActivePage union
+web_app/src/components/Sidebar.tsx,MODIFIED,Added 'Research Platform' navigation item
+web_app/src/App.tsx,MODIFIED,Rendered ResearchPlatform when activePage === 'research'
+web_app/src/components/ResearchPlatform.tsx,CREATED,Implemented AP COTTON INTELLIGENCE 10-section research dashboard

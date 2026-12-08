@@ -1,0 +1,26 @@
+{
+  "total_features": 74,
+  "spectral_bands_per_window": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "indices_per_window": [
+    "NDVI",
+    "EVI",
+    "NDRE",
+    "NDWI",
+    "SAVI"
+  ],
+  "temporal_features": 14,
+  "nodata": -9999.0,
+  "spatial_resolution_m": 10,
+  "status": "VERIFIED_COMPATIBLE_WITH_TASK3_V2_PIPELINE"
+}

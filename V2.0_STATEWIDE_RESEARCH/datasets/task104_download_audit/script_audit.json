@@ -1,0 +1,8 @@
+{
+  "dry_run_default": true,
+  "requires_execute_flag": true,
+  "approved_scenes_only": true,
+  "vv_vh_only": true,
+  "disk_check_before_download": true,
+  "no_overwrite": true
+}

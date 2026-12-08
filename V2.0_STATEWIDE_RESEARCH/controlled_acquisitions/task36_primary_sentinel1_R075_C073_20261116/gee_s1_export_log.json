@@ -1,0 +1,26 @@
+[
+  {
+    "window": "W1_JUN_JUL",
+    "scene_count": 5,
+    "gee_task_id": "CJYGFBDRW7IQ6A4RWVR6CH4Y",
+    "gee_state": "READY"
+  },
+  {
+    "window": "W2_AUG_SEP",
+    "scene_count": 5,
+    "gee_task_id": "BRAOMGC3LK57OWCMHJW3KMND",
+    "gee_state": "READY"
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "scene_count": 4,
+    "gee_task_id": "WGS5K45MOE5LBCIX3UCVXJPX",
+    "gee_state": "READY"
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "scene_count": 5,
+    "gee_task_id": "AIMM3KM3FS34PA7PIU2AMMYC",
+    "gee_state": "READY"
+  }
+]

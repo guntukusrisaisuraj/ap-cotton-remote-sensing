@@ -1,0 +1,13 @@
+Module_ID,Module_Name,Baseline_Percentage,Final_Verified_Percentage,Points_Gained,Implementation_Status,Test_Evidence,Remaining_Blockers
+M01,Grid & District Foundation,100,100,0,COMPLETE,28-district AP grid intact,None
+M02,Statewide Acquisition Engine,95,95,0,OPERATIONAL,Master CLI 7/7 PASS,Global QA after task-11819 exits
+M03,Sentinel-2 Statewide Acquisition,60,60,0,IN_PROGRESS_TASK_11819,"Live queue: {'COMPLETE_VALIDATED': 3577, 'DOWNLOADING': 3, 'PARTIAL': 219, 'PENDING': 1854, 'PROCESSING': 1, 'RETRY_PENDING': 1201}",task-11819 running + 1854 PENDING + global QA NOT_RUN
+M04,Sentinel-1 SAR Auxiliary,70,70,0,SOFTWARE_READY_PILOT_ONLY,M04 3/3 PASS,Pilot-only uncalibrated DN
+M05,48-Feature S2 Extraction,95,95,0,OPERATIONAL,48-feat + 6 GLCM verified on canary,Statewide extraction after M03
+M06,Field-Boundary Ground Truth,80,80,0,SOFTWARE_READY_0_VERIFIED,M06 7/7 + intake 3/3 PASS,0 genuine verified boundaries
+M07,U-Net Field-Boundary Segmentation,80,80,0,TRAINING_NOT_READY,M07 7/7 + 3/3 PASS,0 verified masks; PyTorch/CUDA deferred
+M08,Cotton Ground Truth Collection,85,85,0,OPERATIONAL_0_VERIFIED,E2E-01/05 + /gt/export verified,0 genuine production cotton labels
+M09,Cotton Classification Pipeline,85,85,0,MODEL_NOT_TRAINED,E2E 6/6 PASS (48-feat+GLCM wired),0 genuine verified labels; MODEL_NOT_TRAINED
+M10,Field-Wise Acreage Estimation,90,95,5,SOFTWARE_READY_NOT_AVAILABLE,M10 5/5 + field/mandal/district/statewide hierarchy PASS,Requires trained M09 model; NOT_AVAILABLE
+M11,Scientific Validation Protocol,90,90,0,PROTOCOL_READY_NOT_VALIDATED,M11 5/5 + area_error MAE/RMSE/bias PASS,0 independent eval samples; SCIENTIFICALLY_VALIDATED=False
+M12,Web Application,100,100,0,COMPLETE_VERIFIED,"Port 8000 repaired (7/7 HTTP 200), live browser PASS, tsc+vite PASS",None (software complete)

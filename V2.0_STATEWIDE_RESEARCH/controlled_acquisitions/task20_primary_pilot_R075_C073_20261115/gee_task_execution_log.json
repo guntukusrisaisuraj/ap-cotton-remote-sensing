@@ -1,0 +1,110 @@
+[
+  {
+    "window": "W1_JUN_JUL",
+    "aoi_id": "AP_GRID_10K_R075_C073",
+    "date_range": "2024-06-01 to 2024-08-01",
+    "selected_scene_count": 10,
+    "output_bands": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "crs": "EPSG:6933",
+    "pixel_size_m": 10,
+    "expected_dimensions": [
+      1000,
+      1000
+    ],
+    "gee_task_id": "WFBJJDYKVYWZWD7HMWWSR76O",
+    "gee_state": "READY",
+    "description": "task20_AP_GRID_10K_R075_C073_W1_JUN_JUL_10m"
+  },
+  {
+    "window": "W2_AUG_SEP",
+    "aoi_id": "AP_GRID_10K_R075_C073",
+    "date_range": "2024-08-01 to 2024-10-01",
+    "selected_scene_count": 4,
+    "output_bands": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "crs": "EPSG:6933",
+    "pixel_size_m": 10,
+    "expected_dimensions": [
+      1000,
+      1000
+    ],
+    "gee_task_id": "XGWA77NYD4ECGUJPRYSMQ6K6",
+    "gee_state": "READY",
+    "description": "task20_AP_GRID_10K_R075_C073_W2_AUG_SEP_10m"
+  },
+  {
+    "window": "W3_OCT_NOV",
+    "aoi_id": "AP_GRID_10K_R075_C073",
+    "date_range": "2024-10-01 to 2024-12-01",
+    "selected_scene_count": 18,
+    "output_bands": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "crs": "EPSG:6933",
+    "pixel_size_m": 10,
+    "expected_dimensions": [
+      1000,
+      1000
+    ],
+    "gee_task_id": "YM6CRC65LZEEPRHQP3KRV5W7",
+    "gee_state": "READY",
+    "description": "task20_AP_GRID_10K_R075_C073_W3_OCT_NOV_10m"
+  },
+  {
+    "window": "W4_DEC_JAN",
+    "aoi_id": "AP_GRID_10K_R075_C073",
+    "date_range": "2024-12-01 to 2025-02-01",
+    "selected_scene_count": 22,
+    "output_bands": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "crs": "EPSG:6933",
+    "pixel_size_m": 10,
+    "expected_dimensions": [
+      1000,
+      1000
+    ],
+    "gee_task_id": "EU2BYDMQPWYL44MA7KUJ674B",
+    "gee_state": "READY",
+    "description": "task20_AP_GRID_10K_R075_C073_W4_DEC_JAN_10m"
+  }
+]

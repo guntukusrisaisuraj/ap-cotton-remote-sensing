@@ -1,0 +1,3 @@
+sample_id,latitude,longitude,crop_type,verification_status,survey_date,crop_season,district_name,mandal_name,village_name,surveyor_name,source_organization,license_type,evidence_type,confidence,geometry_wkt
+AP_GT_SAMPLE_000001,15.828125,78.037109,COTTON,VERIFIED_COTTON,2023-10-15,KHARIF_2023,Kurnool,Kallur,Nandyal_Road,FieldSurveyor_01,Department_of_Agriculture_AP,CC_BY_4_0,FIELD_SURVEY_GPS,1.0,POINT (78.037109 15.828125)
+AP_GT_SAMPLE_000002,15.829000,78.038000,NON_COTTON_CHILLI,VERIFIED_NON_COTTON,2023-10-15,KHARIF_2023,Kurnool,Kallur,Nandyal_Road,FieldSurveyor_01,Department_of_Agriculture_AP,CC_BY_4_0,FIELD_SURVEY_GPS,1.0,POINT (78.038000 15.829000)

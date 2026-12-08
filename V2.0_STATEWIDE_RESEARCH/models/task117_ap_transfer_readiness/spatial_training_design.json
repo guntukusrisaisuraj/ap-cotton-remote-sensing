@@ -1,0 +1,7 @@
+{
+  "grid_infrastructure": "d:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\V2.0_STATEWIDE_RESEARCH\\audits\\task11_independent_boundary_and_grid_preparation_v1_20261115\\ap_statewide_10km_equal_area_grid_epsg6933.gpkg",
+  "crs": "EPSG:6933",
+  "block_size_km": 10,
+  "min_buffer_km": 5.0,
+  "strategy": "10km equal-area grid blocks assigned to train/val/test with >=5km exclusion buffer; preserve district/mandal metadata for stratification."
+}

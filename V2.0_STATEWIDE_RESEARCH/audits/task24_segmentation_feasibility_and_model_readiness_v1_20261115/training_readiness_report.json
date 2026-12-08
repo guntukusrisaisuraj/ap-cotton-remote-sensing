@@ -1,0 +1,11 @@
+{
+  "final_status": "BLOCKED_INSUFFICIENT_REFERENCE_DATA",
+  "pilot_grid_id": "AP_GRID_10K_R075_C073",
+  "pilot_polygons_total": 15,
+  "pilot_polygons_manually_accepted": 0,
+  "pilot_polygons_gte_10px": 15,
+  "pilot_polygons_lt_10px": 0,
+  "ap_549_intersecting_cells": 109,
+  "recommended_split_strategy": "GRID_CELL_SPATIAL_BLOCK_SPLIT_EPSG6933",
+  "protected_baseline_status": "PASS"
+}

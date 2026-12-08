@@ -1,0 +1,9 @@
+dataset_id,source,region,sensor,resolution_m,period,band_schema,label_schema,licence,access_status,local_available,pathway,training_eligible,ap_validation_eligible
+DS_XINJIANG_2020,Local fast_training CSV,"Xinjiang, China",Sentinel-2,10,2020,"B2,B3,B4,B8","cotton,other (2983)",Project Baseline,LOCAL,True,Pathway_A_4Band,True,False
+DS_USDA_CDL,GEE USDA/NASS/CDL,United States,Landsat/S2/MODIS,30,Annual,External,Code 2 = Cotton,Public Domain,OPEN_GEE,False,Pathway_B_S2,True,False
+DS_AGRIFIELDNET,AgriFieldNet India,India,Sentinel-2,10,Multi-season,S2_Bands,Multi-crop (no cotton),CC-BY-4.0,LOCAL_OPEN,True,Pathway_B_S2,True,False
+DS_CROPHARVEST,CropHarvest,Global,S1+S2,10,Multi-year,S1+S2,Multi-crop,CC-BY-4.0,OPEN,False,Pathway_C_Fused,True,False
+DS_SEN4AGRINET,Sen4AgriNet,Europe,Sentinel-2,10,2019-2020,S2_10m_20m,Crop_Types,CC-BY-4.0,OPEN,False,Pathway_B_S2,True,False
+DS_WORLDCEREAL,ESA WorldCereal,Global,S1+S2,10,Multi-year,S1+S2,Cereals/Maize,Open,OPEN,False,Pathway_C_Fused,True,False
+DS_ZENODO_10K,Zenodo India 10k,India (549 AP),Boundary_Only,10,2019-2021,None,Boundary_Only (no crop),CC-BY-4.0,LOCAL,True,Boundary_Only,False,False
+DS_SICKLE,IIIT-Delhi SICKLE,India,S1+S2+L8,10,Multi-season,S1+S2+L8,UNVERIFIED_PENDING_ACCESS,Form_Required,PENDING_FORM,False,Pathway_C_Fused,False,False

@@ -1,0 +1,3 @@
+# Domain Adaptation Recommendation
+
+- **Decision:** `OOD_RESULT_CONFIRMED_SEVERE_SHIFT` | `BLOCKED_FOR_AP_INFERENCE` | `NOT_VALIDATED_FOR_ANDHRA_PRADESH`.

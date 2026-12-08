@@ -1,0 +1,4 @@
+model,benchmark,frozen_threshold,test_accuracy,test_balanced_acc,test_macro_f1,test_cotton_iou,test_noncotton_iou,test_mean_iou,test_cotton_dice,test_roc_auc,test_pr_auc
+RandomForest_Reg,LUBBOCK_20KM_EXTERNAL_ONLY,0.5,0.8422,0.7661,0.7164,0.827,0.3583,0.5926,0.9053,0.8463,0.9724
+ExtraTrees_Reg,LUBBOCK_20KM_EXTERNAL_ONLY,0.3,0.8791,0.7266,0.7318,0.8701,0.3633,0.6167,0.9306,0.8373,0.9697
+HistGradientBoosting_Reg,LUBBOCK_20KM_EXTERNAL_ONLY,0.5,0.8367,0.7327,0.6966,0.8228,0.3249,0.5738,0.9028,0.8412,0.971

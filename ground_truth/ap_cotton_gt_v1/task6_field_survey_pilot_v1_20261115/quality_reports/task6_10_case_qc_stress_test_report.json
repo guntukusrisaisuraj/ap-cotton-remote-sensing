@@ -1,0 +1,37 @@
+{
+  "fixture_label": "SYNTHETIC_QC_TEST_FIXTURE_ONLY__DO_NOT_USE_AS_GROUND_TRUTH",
+  "batch_validation_summary": {
+    "total_records_tested": 10,
+    "valid_reference_records_passed": 1,
+    "invalid_records_rejected": 9,
+    "failures_by_case": {
+      "QC_01_invalid_coordinates": 1,
+      "QC_02_duplicate_records": 2,
+      "QC_03_missing_photographs": 1,
+      "QC_04_unknown_or_unsupported_crop_label": 2,
+      "QC_06_wrong_crs": 0,
+      "QC_07_samples_outside_ap": 1,
+      "QC_08_incorrect_observation_date": 1,
+      "QC_09_unverified_in_verified_dataset": 1,
+      "PII_VIOLATION_farmer_pii_present": 0
+    }
+  },
+  "case_06_wrong_crs_test": {
+    "declared_crs": "EPSG:3857",
+    "wrong_crs_caught_count": 1
+  },
+  "case_05_and_10_polygon_and_mask_test": {
+    "QC_05_invalid_polygons_count": 2,
+    "QC_05_reasons": [
+      "QC_CASE05A_BOWTIE_POLY:INVALID_TOPOLOGY(Self-intersection[78.296 14.856])",
+      "QC_CASE05B_TINY_9M2_POLY:DEGENERATE_AREA(10.72m2<100m2)"
+    ],
+    "QC_10_mask_misaligned": true,
+    "QC_10_alignment_errors": [
+      "CRS_MISMATCH:mask=EPSG:32644!=ref=EPSG:32643",
+      "DIMENSION_MISMATCH:mask=(64,64)!=ref=(128,128)",
+      "AFFINE_TRANSFORM_MISMATCH:mask=| 20.00, 0.00, 200000.00|\n| 0.00,-20.00, 1601280.00|\n| 0.00, 0.00, 1.00|!=ref=| 10.00, 0.00, 854360.00|\n| 0.00,-10.00, 1645750.00|\n| 0.00, 0.00, 1.00|"
+    ]
+  },
+  "all_10_qc_cases_successfully_detected": true
+}

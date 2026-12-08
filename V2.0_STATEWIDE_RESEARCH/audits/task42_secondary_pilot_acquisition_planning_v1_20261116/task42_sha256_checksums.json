@@ -1,0 +1,42 @@
+{
+  "acquisition_preflight_checklist.md": {
+    "size_bytes": 180,
+    "sha256": "eb9f6f569ffec0392b6ffe021c32ce07b600f73e09a4cf84c9febdbbfe1ae50a"
+  },
+  "local_imagery_inventory.csv": {
+    "size_bytes": 214,
+    "sha256": "a2e134764c4397b111f8d05dd5605c58029b7c0e3503f2d4c1d4d8912a44f5c2"
+  },
+  "primary_secondary_configuration_comparison.md": {
+    "size_bytes": 180,
+    "sha256": "724fbacff4e3ed12fe3f52212e622c2be4e3fb3f7d7f535581bd567bb21c74b6"
+  },
+  "proposed_94band_configuration.json": {
+    "size_bytes": 193,
+    "sha256": "c617033eed64937a10a41a6b65998f88ab88a51b3cdff46002e64551c013087d"
+  },
+  "run_task42_secondary_planning.py": {
+    "size_bytes": 8122,
+    "sha256": "fb9e40a8ac36059b38c4deb457b86fc1572c760cd21ddc60ce7d70e9815395a7"
+  },
+  "secondary_aoi_geometry_validation.json": {
+    "size_bytes": 308,
+    "sha256": "24b84293f63aaa4e2e6f818ce4ced02286231e0d17d173a72ea185911cfc1356"
+  },
+  "sentinel1_availability_manifest.csv": {
+    "size_bytes": 280,
+    "sha256": "5249b5ac3a0b74a8270675bea84ea2201008256fad3f17bf231b586ab80489b7"
+  },
+  "sentinel2_availability_manifest.csv": {
+    "size_bytes": 211,
+    "sha256": "d95c8e3a23692dee0b59a751dcf50df422ec8ed4071830bce9bc70b821f1ab8c"
+  },
+  "storage_and_export_estimates.json": {
+    "size_bytes": 115,
+    "sha256": "cc2eb23fc2d5b228a548f5970c516b66eb81c5f82ed7c69a0e8ebaae8fff3a68"
+  },
+  "task42_qa_report.json": {
+    "size_bytes": 211,
+    "sha256": "a56c49af53dbd05d857eed8f68e760f5fa30b034f02610faef46840522eda75a"
+  }
+}

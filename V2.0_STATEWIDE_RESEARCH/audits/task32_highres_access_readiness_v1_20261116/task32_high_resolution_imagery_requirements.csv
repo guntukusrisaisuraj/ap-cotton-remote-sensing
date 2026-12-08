@@ -1,0 +1,7 @@
+parameter,requirement
+Spatial Resolution,3.0 m (PlanetScope)
+Spectral Bands,"Blue, Green, Red, NIR (4-band or 8-band)"
+AOI,AP_GRID_10K_R075_C073 (100 km²)
+Temporal Period,2024-06-01 to 2025-01-31
+Cloud Coverage,<= 10%
+Product Level,Orthorectified Surface Reflectance (L3B)

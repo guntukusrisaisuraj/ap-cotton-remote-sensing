@@ -1,0 +1,6 @@
+{
+  "s2_74band_est_mb": 300,
+  "s1_20band_est_mb": 80,
+  "fused_94band_est_mb": 380,
+  "gee_export_tasks": 8
+}

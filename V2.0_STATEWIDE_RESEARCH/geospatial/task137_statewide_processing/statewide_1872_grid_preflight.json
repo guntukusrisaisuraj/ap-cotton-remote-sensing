@@ -1,0 +1,9 @@
+{
+  "crs": "EPSG:6933",
+  "tile_size_km": 10,
+  "total_grid_cells": 1872,
+  "pilot_tiles_processed": [
+    "AP_GRID_10K_R075_C073"
+  ],
+  "statewide_export_status": "HELD_PENDING_APPROVAL_AND_AP_GROUND_TRUTH"
+}

@@ -1,0 +1,14 @@
+{
+  "ready_for_submission": false,
+  "missing_fields": [
+    "Institution name",
+    "University-issued email",
+    "PI/supervisor details"
+  ],
+  "ready_fields": [
+    "Research description",
+    "AOI information (AP_GRID_10K_R075_C073)",
+    "Intended imagery period (2024-25)",
+    "Data-use and publication plans"
+  ]
+}

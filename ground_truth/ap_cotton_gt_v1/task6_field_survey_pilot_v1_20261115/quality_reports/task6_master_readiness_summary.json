@@ -1,0 +1,76 @@
+{
+  "task_version": "task6_field_survey_pilot_v1_20261115",
+  "generated_at_utc": "2026-11-15T13:22:05.174467+00:00",
+  "phase1_reconciled_sources_count": 8,
+  "phase1_spatial_split_audit": {
+    "naive_mandal_components": 3,
+    "naive_mandal_max_share_pct": 41.67,
+    "refined_10km_block_components": 12,
+    "refined_10km_block_max_share_pct": 8.33,
+    "refined_all_8_classes_in_train_val_test": true,
+    "refined_min_inter_split_distance_m": 11404.68
+  },
+  "phase2_selected_pilot_district": {
+    "primary_pilot_district": "YSR Kadapa",
+    "primary_score_100": 94,
+    "co_primary_expansion_districts": [
+      "Kurnool",
+      "Guntur",
+      "Nandyal"
+    ]
+  },
+  "phase5_qgis_pilot_setup": {
+    "pilot_geopackage_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\ground_truth\\ap_cotton_gt_v1\\task6_field_survey_pilot_v1_20261115\\field_boundaries\\kadapa_pilot_field_boundaries_v1.gpkg",
+    "qgis_project_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\ground_truth\\ap_cotton_gt_v1\\task6_field_survey_pilot_v1_20261115\\qgis_pilot_project\\kadapa_pilot_annotation_project_v1.qgs",
+    "reference_v2_stack_path": "D:\\AgriFieldNet_Project\\Crop_Datasets\\Cotton\\ap_cotton_master_system\\geospatial\\outputs\\multitemporal_v2_20261115\\pilot_locations\\KADAPA_PILOT_T43PHS\\KADAPA_PILOT_T43PHS_multitemporal_10m_stack.tif",
+    "native_crs": "EPSG:32643",
+    "verified_field_boundaries_count": 0,
+    "verified_field_observations_count": 0,
+    "unverified_scouting_waypoints_count": 76
+  },
+  "phase6_qc_stress_test": {
+    "fixture_label": "SYNTHETIC_QC_TEST_FIXTURE_ONLY__DO_NOT_USE_AS_GROUND_TRUTH",
+    "batch_validation_summary": {
+      "total_records_tested": 10,
+      "valid_reference_records_passed": 1,
+      "invalid_records_rejected": 9,
+      "failures_by_case": {
+        "QC_01_invalid_coordinates": 1,
+        "QC_02_duplicate_records": 2,
+        "QC_03_missing_photographs": 1,
+        "QC_04_unknown_or_unsupported_crop_label": 2,
+        "QC_06_wrong_crs": 0,
+        "QC_07_samples_outside_ap": 1,
+        "QC_08_incorrect_observation_date": 1,
+        "QC_09_unverified_in_verified_dataset": 1,
+        "PII_VIOLATION_farmer_pii_present": 0
+      }
+    },
+    "case_06_wrong_crs_test": {
+      "declared_crs": "EPSG:3857",
+      "wrong_crs_caught_count": 1
+    },
+    "case_05_and_10_polygon_and_mask_test": {
+      "QC_05_invalid_polygons_count": 2,
+      "QC_05_reasons": [
+        "QC_CASE05A_BOWTIE_POLY:INVALID_TOPOLOGY(Self-intersection[78.296 14.856])",
+        "QC_CASE05B_TINY_9M2_POLY:DEGENERATE_AREA(10.72m2<100m2)"
+      ],
+      "QC_10_mask_misaligned": true,
+      "QC_10_alignment_errors": [
+        "CRS_MISMATCH:mask=EPSG:32644!=ref=EPSG:32643",
+        "DIMENSION_MISMATCH:mask=(64,64)!=ref=(128,128)",
+        "AFFINE_TRANSFORM_MISMATCH:mask=| 20.00, 0.00, 200000.00|\n| 0.00,-20.00, 1601280.00|\n| 0.00, 0.00, 1.00|!=ref=| 10.00, 0.00, 854360.00|\n| 0.00,-10.00, 1645750.00|\n| 0.00, 0.00, 1.00|"
+      ]
+    },
+    "all_10_qc_cases_successfully_detected": true
+  },
+  "actual_verified_ground_truth_counts": {
+    "verified_cotton_samples": 0,
+    "verified_non_cotton_samples": 0,
+    "verified_manual_field_polygons": 0,
+    "unverified_scouting_waypoints_in_kadapa_chip": 76,
+    "unverified_scouting_waypoints_in_kadapa_total": 127
+  },
+  "field_deployment_readiness": "READY_FOR_FIELD_DEPLOYMENT_AWAITING_PERMISSIONS_AND_SURVEY_EXECUTION"
+}

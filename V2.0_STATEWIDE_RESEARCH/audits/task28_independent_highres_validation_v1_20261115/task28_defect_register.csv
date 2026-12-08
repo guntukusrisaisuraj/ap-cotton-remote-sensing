@@ -1,0 +1,2 @@
+defect_id,severity,description,status
+NONE_CRITICAL,INFO,All 8 expanded unit tests passed on synthetic fixtures; no blocking defects found.,VERIFIED

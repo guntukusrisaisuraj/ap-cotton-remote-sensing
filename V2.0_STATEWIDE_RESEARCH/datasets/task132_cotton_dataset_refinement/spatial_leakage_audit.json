@@ -1,0 +1,6 @@
+{
+  "chip_stride_px": 256,
+  "overlapping_chips": 0,
+  "lubbock_partition_buffer_km": 5.0,
+  "cross_country_mixing_prohibited": true
+}
